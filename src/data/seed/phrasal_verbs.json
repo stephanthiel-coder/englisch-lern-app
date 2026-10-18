@@ -1,0 +1,2257 @@
+[
+  {
+    "id": "phr-figure-out",
+    "english": "to figure out",
+    "german": "herausfinden, verstehen, dahinterkommen",
+    "pos": "phrasal_verb",
+    "example": "I finally figured out how to use the new app.",
+    "exampleDe": "Ich habe endlich herausgefunden, wie man die neue App benutzt.",
+    "cloze": "figured out",
+    "usage": "figure sth out / figure out + what/how/why",
+    "collocations": [
+      "figure out a solution – eine Lösung finden"
+    ]
+  },
+  {
+    "id": "phr-find-out",
+    "english": "to find out",
+    "german": "herausfinden, erfahren",
+    "pos": "phrasal_verb",
+    "example": "When did you find out about the change?",
+    "exampleDe": "Wann hast du von der Änderung erfahren?",
+    "cloze": "find out",
+    "usage": "find out (about sth) / find out + that/what/if",
+    "collocations": [
+      "find out the truth – die Wahrheit herausfinden"
+    ]
+  },
+  {
+    "id": "phr-come-back",
+    "english": "to come back",
+    "german": "zurückkommen",
+    "pos": "phrasal_verb",
+    "example": "Come back whenever you want, we're open until nine.",
+    "exampleDe": "Komm einfach wieder, wann du willst, wir haben bis neun auf.",
+    "cloze": "Come back",
+    "usage": "come back (to + Ort)",
+    "collocations": [
+      "come back later – später wiederkommen"
+    ]
+  },
+  {
+    "id": "phr-go-on",
+    "english": "to go on",
+    "german": "weitermachen, weitergehen; passieren",
+    "pos": "phrasal_verb",
+    "example": "Sorry to interrupt, please go on.",
+    "exampleDe": "Entschuldige die Unterbrechung, sprich bitte weiter.",
+    "cloze": "go on",
+    "usage": "go on (with sth) / go on doing sth",
+    "note": "What's going on? = Was ist los? Auch als Aufforderung: Go on! = Na los!"
+  },
+  {
+    "id": "phr-pick-up",
+    "english": "to pick up",
+    "german": "abholen; aufheben",
+    "pos": "phrasal_verb",
+    "example": "Can you pick me up from the station at six?",
+    "exampleDe": "Kannst du mich um sechs vom Bahnhof abholen?",
+    "cloze": "pick me up",
+    "usage": "pick sb/sth up / pick up sb/sth (trennbar)",
+    "collocations": [
+      "pick up the phone – ans Telefon gehen",
+      "pick up a parcel – ein Paket abholen"
+    ]
+  },
+  {
+    "id": "phr-get-up",
+    "english": "to get up",
+    "german": "aufstehen",
+    "pos": "phrasal_verb",
+    "example": "We have to get up at five tomorrow.",
+    "exampleDe": "Wir müssen morgen um fünf aufstehen.",
+    "cloze": "get up",
+    "usage": "get up (nicht trennbar)",
+    "note": "Aus dem Bett aufstehen. Vom Stuhl aufstehen: stand up."
+  },
+  {
+    "id": "phr-look-for",
+    "english": "to look for",
+    "german": "suchen",
+    "pos": "phrasal_verb",
+    "example": "I'm looking for a pharmacy near here.",
+    "exampleDe": "Ich suche eine Apotheke hier in der Nähe.",
+    "cloze": "looking for",
+    "usage": "look for sb/sth (nicht trennbar)",
+    "note": "look for = suchen, find = finden. search ist formeller und steht meist mit for: search for sth."
+  },
+  {
+    "id": "phr-look-forward-to",
+    "english": "to look forward to",
+    "german": "sich freuen auf",
+    "pos": "phrasal_verb",
+    "example": "We're really looking forward to seeing you next week.",
+    "exampleDe": "Wir freuen uns sehr darauf, dich nächste Woche zu sehen.",
+    "cloze": "looking forward to",
+    "usage": "look forward to + Nomen/-ing",
+    "note": "Nach 'to' folgt die -ing-Form, nicht der Infinitiv."
+  },
+  {
+    "id": "phr-give-up",
+    "english": "to give up",
+    "german": "aufgeben; aufhören mit",
+    "pos": "phrasal_verb",
+    "example": "Don't give up, you're almost there.",
+    "exampleDe": "Gib nicht auf, du hast es fast geschafft.",
+    "cloze": "give up",
+    "usage": "give up / give sth up / give up doing sth",
+    "collocations": [
+      "give up smoking – das Rauchen aufgeben"
+    ]
+  },
+  {
+    "id": "phr-turn-on",
+    "english": "to turn on",
+    "german": "anschalten, einschalten",
+    "pos": "phrasal_verb",
+    "example": "Could you turn the light on? It's too dark in here.",
+    "exampleDe": "Könntest du das Licht anmachen? Es ist zu dunkel hier drin.",
+    "cloze": "turn the light on",
+    "usage": "turn sth on / turn on sth (trennbar)",
+    "note": "Pronomen steht in der Mitte: turn it on."
+  },
+  {
+    "id": "phr-turn-off",
+    "english": "to turn off",
+    "german": "ausschalten, abschalten",
+    "pos": "phrasal_verb",
+    "example": "Please turn off your phones during the meeting.",
+    "exampleDe": "Bitte schaltet während des Meetings eure Handys aus.",
+    "cloze": "turn off",
+    "usage": "turn sth off / turn off sth (trennbar)",
+    "collocations": [
+      "turn off the tap – den Wasserhahn zudrehen"
+    ]
+  },
+  {
+    "id": "phr-set-up",
+    "english": "to set up",
+    "german": "einrichten, aufbauen, gründen",
+    "pos": "phrasal_verb",
+    "example": "Have you set up your email on the new laptop yet?",
+    "exampleDe": "Hast du deine E-Mail schon auf dem neuen Laptop eingerichtet?",
+    "cloze": "set up",
+    "usage": "set sth up / set up sth (trennbar)",
+    "collocations": [
+      "set up a meeting – ein Treffen ansetzen",
+      "set up an account – ein Konto einrichten"
+    ]
+  },
+  {
+    "id": "phr-show-up",
+    "english": "to show up",
+    "german": "auftauchen, erscheinen",
+    "pos": "phrasal_verb",
+    "example": "He never showed up, so we left without him.",
+    "exampleDe": "Er ist nie aufgetaucht, also sind wir ohne ihn gegangen.",
+    "cloze": "showed up",
+    "usage": "show up (nicht trennbar, ohne Objekt)",
+    "note": "Umgangssprachlich; oft wenn jemand zu spät oder unerwartet kommt."
+  },
+  {
+    "id": "phr-run-out-of",
+    "english": "to run out of",
+    "german": "etwas nicht mehr haben, ausgehen",
+    "pos": "phrasal_verb",
+    "example": "We've run out of milk again.",
+    "exampleDe": "Uns ist schon wieder die Milch ausgegangen.",
+    "cloze": "run out of",
+    "usage": "run out of sth (Person als Subjekt) / sth runs out",
+    "collocations": [
+      "run out of time – keine Zeit mehr haben",
+      "run out of battery – Akku leer"
+    ]
+  },
+  {
+    "id": "phr-check-in",
+    "english": "to check in",
+    "german": "einchecken",
+    "pos": "phrasal_verb",
+    "example": "What time can we check in at the hotel?",
+    "exampleDe": "Um wie viel Uhr können wir im Hotel einchecken?",
+    "cloze": "check in",
+    "usage": "check in (at + Ort / for a flight)",
+    "collocations": [
+      "check in online – online einchecken"
+    ]
+  },
+  {
+    "id": "phr-check-out",
+    "english": "to check out",
+    "german": "auschecken; sich ansehen",
+    "pos": "phrasal_verb",
+    "example": "We have to check out by eleven, but we can leave our bags at reception.",
+    "exampleDe": "Wir müssen bis elf auschecken, aber wir können unser Gepäck an der Rezeption lassen.",
+    "cloze": "check out",
+    "usage": "check out (of a hotel) / check sth out (= sich etwas ansehen)",
+    "note": "Umgangssprachlich auch: 'Check this out!' = Schau dir das mal an!"
+  },
+  {
+    "id": "phr-work-out-exercise",
+    "english": "to work out (sport)",
+    "german": "trainieren, Sport machen",
+    "pos": "phrasal_verb",
+    "example": "I try to work out three times a week.",
+    "exampleDe": "Ich versuche, dreimal pro Woche zu trainieren.",
+    "cloze": "work out",
+    "usage": "work out (ohne Objekt)",
+    "note": "Besonders im Fitnessstudio oder zu Hause."
+  },
+  {
+    "id": "phr-work-out-solve",
+    "english": "to work out (a problem)",
+    "german": "lösen, ausrechnen, klappen",
+    "pos": "phrasal_verb",
+    "example": "Don't worry, it'll all work out in the end.",
+    "exampleDe": "Keine Sorge, am Ende klappt alles.",
+    "cloze": "work out",
+    "usage": "work sth out / sth works out",
+    "collocations": [
+      "work out the cost – die Kosten ausrechnen",
+      "work out a plan – einen Plan ausarbeiten"
+    ]
+  },
+  {
+    "id": "phr-hang-out",
+    "english": "to hang out",
+    "german": "abhängen, Zeit verbringen",
+    "pos": "phrasal_verb",
+    "example": "Do you want to hang out this weekend?",
+    "exampleDe": "Hast du Lust, am Wochenende was zusammen zu machen?",
+    "cloze": "hang out",
+    "usage": "hang out (with sb / at + Ort)",
+    "note": "Umgangssprachlich, locker."
+  },
+  {
+    "id": "phr-come-up-with",
+    "english": "to come up with",
+    "german": "sich ausdenken, auf etwas kommen",
+    "pos": "phrasal_verb",
+    "example": "Can anyone come up with a better idea?",
+    "exampleDe": "Fällt irgendjemandem eine bessere Idee ein?",
+    "cloze": "come up with",
+    "usage": "come up with sth (nicht trennbar)",
+    "collocations": [
+      "come up with a plan – einen Plan entwickeln",
+      "come up with an excuse – eine Ausrede erfinden"
+    ]
+  },
+  {
+    "id": "phr-deal-with",
+    "english": "to deal with",
+    "german": "sich kümmern um, umgehen mit",
+    "pos": "phrasal_verb",
+    "example": "I'll deal with the landlord, you just relax.",
+    "exampleDe": "Ich kümmere mich um den Vermieter, entspann du dich einfach.",
+    "cloze": "deal with",
+    "usage": "deal with sb/sth (nicht trennbar)",
+    "collocations": [
+      "deal with a problem – ein Problem angehen"
+    ]
+  },
+  {
+    "id": "phr-get-along-with",
+    "english": "to get along with",
+    "german": "sich verstehen mit, auskommen mit",
+    "pos": "phrasal_verb",
+    "example": "Do you get along with your new colleagues?",
+    "exampleDe": "Verstehst du dich mit deinen neuen Kollegen?",
+    "cloze": "get along with",
+    "usage": "get along with sb / we get along (well)",
+    "note": "Im britischen Englisch auch: get on with sb."
+  },
+  {
+    "id": "phr-put-off",
+    "english": "to put off",
+    "german": "verschieben, aufschieben",
+    "pos": "phrasal_verb",
+    "example": "We had to put the meeting off until next Monday.",
+    "exampleDe": "Wir mussten das Meeting auf nächsten Montag verschieben.",
+    "cloze": "put the meeting off",
+    "usage": "put sth off / put off doing sth (trennbar)",
+    "note": "Auch: put sb off = jemanden abschrecken."
+  },
+  {
+    "id": "phr-take-off-plane",
+    "english": "to take off (plane)",
+    "german": "abheben, starten",
+    "pos": "phrasal_verb",
+    "example": "Our flight takes off at half past seven.",
+    "exampleDe": "Unser Flug startet um halb acht.",
+    "cloze": "takes off",
+    "usage": "take off (ohne Objekt)",
+    "note": "Gegenteil: land."
+  },
+  {
+    "id": "phr-take-off-clothes",
+    "english": "to take off (clothes)",
+    "german": "ausziehen, abnehmen",
+    "pos": "phrasal_verb",
+    "example": "Take your coat off and make yourself at home.",
+    "exampleDe": "Zieh doch deinen Mantel aus und fühl dich wie zu Hause.",
+    "cloze": "Take your coat off",
+    "usage": "take sth off / take off sth (trennbar)",
+    "collocations": [
+      "take off your shoes – die Schuhe ausziehen"
+    ]
+  },
+  {
+    "id": "phr-end-up",
+    "english": "to end up",
+    "german": "landen, schließlich enden",
+    "pos": "phrasal_verb",
+    "example": "We got lost and ended up in a tiny village.",
+    "exampleDe": "Wir haben uns verfahren und sind in einem winzigen Dorf gelandet.",
+    "cloze": "ended up",
+    "usage": "end up + Ort / end up doing sth",
+    "collocations": [
+      "end up with – am Ende bei etwas landen"
+    ]
+  },
+  {
+    "id": "phr-carry-on",
+    "english": "to carry on",
+    "german": "weitermachen",
+    "pos": "phrasal_verb",
+    "example": "Just carry on with what you were doing, I can wait.",
+    "exampleDe": "Mach einfach mit dem weiter, was du gerade gemacht hast, ich kann warten.",
+    "cloze": "carry on",
+    "usage": "carry on (with sth) / carry on doing sth",
+    "note": "Ähnlich wie 'keep going', etwas neutraler."
+  },
+  {
+    "id": "phr-get-over",
+    "english": "to get over",
+    "german": "überwinden, verkraften, sich erholen von",
+    "pos": "phrasal_verb",
+    "example": "It took me weeks to get over that cold.",
+    "exampleDe": "Ich habe Wochen gebraucht, um diese Erkältung auszukurieren.",
+    "cloze": "get over",
+    "usage": "get over sth (nicht trennbar)",
+    "collocations": [
+      "get over a breakup – eine Trennung verkraften"
+    ]
+  },
+  {
+    "id": "phr-look-after",
+    "english": "to look after",
+    "german": "sich kümmern um, aufpassen auf",
+    "pos": "phrasal_verb",
+    "example": "Could you look after my dog while I'm away?",
+    "exampleDe": "Könntest du auf meinen Hund aufpassen, während ich weg bin?",
+    "cloze": "look after",
+    "usage": "look after sb/sth (nicht trennbar)",
+    "collocations": [
+      "look after yourself – auf sich selbst aufpassen"
+    ]
+  },
+  {
+    "id": "phr-catch-up",
+    "english": "to catch up",
+    "german": "aufholen; sich austauschen",
+    "pos": "phrasal_verb",
+    "example": "Let's grab a coffee and catch up soon.",
+    "exampleDe": "Lass uns bald einen Kaffee trinken und uns mal wieder austauschen.",
+    "cloze": "catch up",
+    "usage": "catch up (with sb) / catch up on sth",
+    "collocations": [
+      "catch up on sleep – Schlaf nachholen"
+    ]
+  },
+  {
+    "id": "phr-sort-out",
+    "english": "to sort out",
+    "german": "klären, regeln, sortieren",
+    "pos": "phrasal_verb",
+    "example": "Don't worry, I'll sort it out with the bank.",
+    "exampleDe": "Keine Sorge, ich regle das mit der Bank.",
+    "cloze": "sort it out",
+    "usage": "sort sth out / sort out sth (trennbar)",
+    "collocations": [
+      "sort out a problem – ein Problem lösen"
+    ]
+  },
+  {
+    "id": "phr-calm-down",
+    "english": "to calm down",
+    "german": "sich beruhigen",
+    "pos": "phrasal_verb",
+    "example": "Calm down, nothing bad is going to happen.",
+    "exampleDe": "Beruhige dich, es wird nichts Schlimmes passieren.",
+    "cloze": "Calm down",
+    "usage": "calm down / calm sb down",
+    "note": "Als Befehl kann es schroff wirken."
+  },
+  {
+    "id": "phr-cheer-up",
+    "english": "to cheer up",
+    "german": "aufmuntern; sich aufheitern",
+    "pos": "phrasal_verb",
+    "example": "Cheer up, the weather is supposed to get better tomorrow.",
+    "exampleDe": "Kopf hoch, morgen soll das Wetter besser werden.",
+    "cloze": "Cheer up",
+    "usage": "cheer up / cheer sb up"
+  },
+  {
+    "id": "phr-break-down",
+    "english": "to break down",
+    "german": "eine Panne haben, kaputtgehen",
+    "pos": "phrasal_verb",
+    "example": "Our car broke down on the motorway.",
+    "exampleDe": "Unser Auto hatte auf der Autobahn eine Panne.",
+    "cloze": "broke down",
+    "usage": "break down (ohne Objekt)",
+    "collocations": [
+      "break down in tears – in Tränen ausbrechen"
+    ],
+    "note": "Gilt für Autos und Maschinen, aber auch für Gespräche."
+  },
+  {
+    "id": "phr-drop-by",
+    "english": "to drop by",
+    "german": "vorbeikommen, kurz vorbeischauen",
+    "pos": "phrasal_verb",
+    "example": "Feel free to drop by if you're in the area.",
+    "exampleDe": "Komm gern kurz vorbei, wenn du in der Gegend bist.",
+    "cloze": "drop by",
+    "usage": "drop by (sb's place) / drop in / stop by"
+  },
+  {
+    "id": "phr-fill-in",
+    "english": "to fill in",
+    "german": "ausfüllen; einspringen",
+    "pos": "phrasal_verb",
+    "example": "Could you fill in this form, please?",
+    "exampleDe": "Könnten Sie bitte dieses Formular ausfüllen?",
+    "cloze": "fill in this form",
+    "usage": "fill in sth / fill sth in; fill in for sb = für jmd. einspringen",
+    "note": "Im amerikanischen Englisch meist 'fill out'."
+  },
+  {
+    "id": "phr-fill-out",
+    "english": "to fill out",
+    "german": "ausfüllen",
+    "pos": "phrasal_verb",
+    "example": "You need to fill out a customs declaration on the plane.",
+    "exampleDe": "Im Flugzeug musst du eine Zollerklärung ausfüllen.",
+    "cloze": "fill out a customs declaration",
+    "usage": "fill out sth / fill sth out",
+    "variant": "US"
+  },
+  {
+    "id": "phr-mess-up",
+    "english": "to mess up",
+    "german": "vermasseln, durcheinanderbringen",
+    "pos": "phrasal_verb",
+    "example": "I messed up the order, sorry.",
+    "exampleDe": "Ich habe die Bestellung vermasselt, tut mir leid.",
+    "cloze": "messed up",
+    "usage": "mess sth up / mess up (trennbar)",
+    "note": "Umgangssprachlich."
+  },
+  {
+    "id": "phr-wake-up",
+    "english": "to wake up",
+    "german": "aufwachen, aufwecken",
+    "pos": "phrasal_verb",
+    "example": "What time do you usually wake up on weekends?",
+    "exampleDe": "Um wie viel Uhr wachst du am Wochenende normalerweise auf?",
+    "cloze": "wake up",
+    "usage": "wake up / wake sb up (trennbar)"
+  },
+  {
+    "id": "phr-sit-down",
+    "english": "to sit down",
+    "german": "sich hinsetzen",
+    "pos": "phrasal_verb",
+    "example": "Come on, sit down and tell me everything.",
+    "exampleDe": "Komm, setz dich und erzähl mir alles.",
+    "cloze": "sit down",
+    "usage": "sit down (nicht trennbar)",
+    "note": "Zustand: be sitting. Vorgang: sit down."
+  },
+  {
+    "id": "phr-stand-up",
+    "english": "to stand up",
+    "german": "aufstehen, sich hinstellen",
+    "pos": "phrasal_verb",
+    "example": "Everyone stood up when she walked in.",
+    "exampleDe": "Alle standen auf, als sie hereinkam.",
+    "cloze": "stood up",
+    "usage": "stand up (nicht trennbar)",
+    "note": "Aus dem Bett aufstehen heißt dagegen get up."
+  },
+  {
+    "id": "phr-come-in",
+    "english": "to come in",
+    "german": "hereinkommen",
+    "pos": "phrasal_verb",
+    "example": "Come in, the door's open!",
+    "exampleDe": "Komm rein, die Tür ist offen!",
+    "cloze": "Come in",
+    "usage": "come in (to + Ort)"
+  },
+  {
+    "id": "phr-go-out",
+    "english": "to go out",
+    "german": "ausgehen, rausgehen",
+    "pos": "phrasal_verb",
+    "example": "Are you going out tonight or staying in?",
+    "exampleDe": "Gehst du heute Abend aus oder bleibst du zu Hause?",
+    "cloze": "going out",
+    "usage": "go out (with sb = mit jmd. gehen/zusammen sein)",
+    "collocations": [
+      "go out for dinner – essen gehen"
+    ]
+  },
+  {
+    "id": "phr-come-over",
+    "english": "to come over",
+    "german": "vorbeikommen, herüberkommen",
+    "pos": "phrasal_verb",
+    "example": "Why don't you come over for dinner on Friday?",
+    "exampleDe": "Warum kommst du nicht am Freitag zum Essen vorbei?",
+    "cloze": "come over",
+    "usage": "come over (to + Ort)",
+    "note": "Du lädst jemanden zu dir nach Hause ein."
+  },
+  {
+    "id": "phr-look-up",
+    "english": "to look up",
+    "german": "nachschlagen, nachsehen",
+    "pos": "phrasal_verb",
+    "example": "I'll look the address up before we leave.",
+    "exampleDe": "Ich schaue die Adresse nach, bevor wir losgehen.",
+    "cloze": "look the address up",
+    "usage": "look sth up / look up sth (trennbar)",
+    "collocations": [
+      "look up a word – ein Wort nachschlagen"
+    ]
+  },
+  {
+    "id": "phr-call-back",
+    "english": "to call back",
+    "german": "zurückrufen",
+    "pos": "phrasal_verb",
+    "example": "He's in a meeting, but he'll call you back this afternoon.",
+    "exampleDe": "Er ist in einem Meeting, aber er ruft dich heute Nachmittag zurück.",
+    "cloze": "call you back",
+    "usage": "call sb back / call back (trennbar)"
+  },
+  {
+    "id": "phr-give-back",
+    "english": "to give back",
+    "german": "zurückgeben",
+    "pos": "phrasal_verb",
+    "example": "Can you give me my charger back? I need it tonight.",
+    "exampleDe": "Kannst du mir mein Ladekabel zurückgeben? Ich brauche es heute Abend.",
+    "cloze": "give me my charger back",
+    "usage": "give sth back (to sb) / give sb sth back"
+  },
+  {
+    "id": "phr-throw-away",
+    "english": "to throw away",
+    "german": "wegwerfen",
+    "pos": "phrasal_verb",
+    "example": "Don't throw that away, it might still be useful.",
+    "exampleDe": "Wirf das nicht weg, vielleicht ist es noch nützlich.",
+    "cloze": "throw that away",
+    "usage": "throw sth away / throw away sth (trennbar)"
+  },
+  {
+    "id": "phr-try-on",
+    "english": "to try on",
+    "german": "anprobieren",
+    "pos": "phrasal_verb",
+    "example": "Can I try these jeans on in a different size?",
+    "exampleDe": "Kann ich diese Jeans in einer anderen Größe anprobieren?",
+    "cloze": "try these jeans on",
+    "usage": "try sth on / try on sth (trennbar)"
+  },
+  {
+    "id": "phr-turn-around",
+    "english": "to turn around",
+    "german": "umdrehen, umkehren",
+    "pos": "phrasal_verb",
+    "example": "We missed the exit, so we had to turn around.",
+    "exampleDe": "Wir haben die Ausfahrt verpasst und mussten umkehren.",
+    "cloze": "turn around",
+    "usage": "turn around / turn sth around",
+    "note": "Im UK oft auch 'turn round'."
+  },
+  {
+    "id": "phr-pick-out",
+    "english": "to pick out",
+    "german": "aussuchen, auswählen",
+    "pos": "phrasal_verb",
+    "example": "She picked out a gorgeous dress for the wedding.",
+    "exampleDe": "Sie hat sich ein tolles Kleid für die Hochzeit ausgesucht.",
+    "cloze": "picked out",
+    "usage": "pick sth out / pick out sth (trennbar)"
+  },
+  {
+    "id": "phr-put-on",
+    "english": "to put on",
+    "german": "anziehen, aufsetzen, auflegen",
+    "pos": "phrasal_verb",
+    "example": "Put on a jacket, it's freezing outside.",
+    "exampleDe": "Zieh eine Jacke an, draußen ist es eiskalt.",
+    "cloze": "Put on",
+    "usage": "put sth on / put on sth (trennbar)",
+    "collocations": [
+      "put on weight – zunehmen",
+      "put on music – Musik auflegen"
+    ]
+  },
+  {
+    "id": "phr-put-away",
+    "english": "to put away",
+    "german": "wegräumen",
+    "pos": "phrasal_verb",
+    "example": "Can you put the groceries away while I make dinner?",
+    "exampleDe": "Kannst du die Einkäufe wegräumen, während ich das Abendessen koche?",
+    "cloze": "put the groceries away",
+    "usage": "put sth away / put away sth (trennbar)"
+  },
+  {
+    "id": "phr-pay-back",
+    "english": "to pay back",
+    "german": "zurückzahlen",
+    "pos": "phrasal_verb",
+    "example": "I'll pay you back on Friday, I promise.",
+    "exampleDe": "Ich zahle es dir am Freitag zurück, versprochen.",
+    "cloze": "pay you back",
+    "usage": "pay sb back / pay sth back (trennbar)",
+    "collocations": [
+      "pay back a loan – einen Kredit zurückzahlen"
+    ]
+  },
+  {
+    "id": "phr-take-back",
+    "english": "to take back",
+    "german": "zurückbringen; zurücknehmen",
+    "pos": "phrasal_verb",
+    "example": "I'm taking these shoes back because they're too small.",
+    "exampleDe": "Ich bringe diese Schuhe zurück, weil sie zu klein sind.",
+    "cloze": "taking these shoes back",
+    "usage": "take sth back / take back sth (trennbar)",
+    "note": "Auch: 'I take it back' = Das nehme ich zurück."
+  },
+  {
+    "id": "phr-bring-up",
+    "english": "to bring up",
+    "german": "ansprechen, zur Sprache bringen; großziehen",
+    "pos": "phrasal_verb",
+    "example": "Maybe don't bring up politics at dinner.",
+    "exampleDe": "Sprich beim Abendessen vielleicht lieber nicht über Politik.",
+    "cloze": "bring up politics",
+    "usage": "bring up sth / bring sth up (trennbar)",
+    "collocations": [
+      "bring up a child – ein Kind großziehen"
+    ]
+  },
+  {
+    "id": "phr-bring-along",
+    "english": "to bring along",
+    "german": "mitbringen",
+    "pos": "phrasal_verb",
+    "example": "Feel free to bring a friend along to the party.",
+    "exampleDe": "Du kannst gern einen Freund zur Party mitbringen.",
+    "cloze": "bring a friend along",
+    "usage": "bring sb/sth along (trennbar)"
+  },
+  {
+    "id": "phr-point-out",
+    "english": "to point out",
+    "german": "hinweisen auf, aufzeigen",
+    "pos": "phrasal_verb",
+    "example": "She pointed out that the deadline had already passed.",
+    "exampleDe": "Sie wies darauf hin, dass die Frist schon abgelaufen war.",
+    "cloze": "pointed out",
+    "usage": "point out sth / point sth out / point out that ..."
+  },
+  {
+    "id": "phr-turn-down",
+    "english": "to turn down",
+    "german": "ablehnen, abweisen; leiser stellen",
+    "pos": "phrasal_verb",
+    "example": "He turned down the job because the salary was too low.",
+    "exampleDe": "Er hat den Job abgelehnt, weil das Gehalt zu niedrig war.",
+    "cloze": "turned down",
+    "usage": "turn sth/sb down / turn down sth (trennbar)",
+    "collocations": [
+      "turn down an offer – ein Angebot ablehnen",
+      "turn the music down – die Musik leiser machen"
+    ]
+  },
+  {
+    "id": "phr-turn-up",
+    "english": "to turn up",
+    "german": "lauter stellen; auftauchen",
+    "pos": "phrasal_verb",
+    "example": "Could you turn the music up a bit?",
+    "exampleDe": "Könntest du die Musik ein bisschen lauter machen?",
+    "cloze": "turn the music up",
+    "usage": "turn sth up (trennbar); turn up = erscheinen",
+    "note": "Gegenteil: turn down (leiser stellen)."
+  },
+  {
+    "id": "phr-hold-on",
+    "english": "to hold on",
+    "german": "warten, einen Moment; festhalten",
+    "pos": "phrasal_verb",
+    "example": "Hold on a second, I'll just grab my jacket.",
+    "exampleDe": "Moment mal, ich hol nur schnell meine Jacke.",
+    "cloze": "Hold on",
+    "usage": "hold on (a second/minute)",
+    "note": "Am Telefon: 'Can you hold on?' = Bleiben Sie bitte dran."
+  },
+  {
+    "id": "phr-hurry-up",
+    "english": "to hurry up",
+    "german": "sich beeilen",
+    "pos": "phrasal_verb",
+    "example": "Hurry up, we're going to miss the train!",
+    "exampleDe": "Beeil dich, wir verpassen den Zug!",
+    "cloze": "Hurry up",
+    "usage": "hurry up / hurry sb up"
+  },
+  {
+    "id": "phr-slow-down",
+    "english": "to slow down",
+    "german": "langsamer werden, langsamer machen",
+    "pos": "phrasal_verb",
+    "example": "Could you slow down a bit? I can't follow you.",
+    "exampleDe": "Könntest du etwas langsamer sprechen? Ich kann dir nicht folgen.",
+    "cloze": "slow down",
+    "usage": "slow down / slow sb/sth down"
+  },
+  {
+    "id": "phr-speed-up",
+    "english": "to speed up",
+    "german": "beschleunigen, schneller machen",
+    "pos": "phrasal_verb",
+    "example": "Is there any way to speed up the process?",
+    "exampleDe": "Gibt es eine Möglichkeit, den Vorgang zu beschleunigen?",
+    "cloze": "speed up the process",
+    "usage": "speed up / speed sth up"
+  },
+  {
+    "id": "phr-log-in",
+    "english": "to log in",
+    "german": "einloggen, anmelden",
+    "pos": "phrasal_verb",
+    "example": "I can't log in, it says my password is wrong.",
+    "exampleDe": "Ich kann mich nicht einloggen, da steht, mein Passwort ist falsch.",
+    "cloze": "log in",
+    "usage": "log in (to sth) / log into sth",
+    "note": "Auch: log on, sign in."
+  },
+  {
+    "id": "phr-log-out",
+    "english": "to log out",
+    "german": "ausloggen, abmelden",
+    "pos": "phrasal_verb",
+    "example": "Don't forget to log out when you use a public computer.",
+    "exampleDe": "Vergiss nicht, dich abzumelden, wenn du einen öffentlichen Computer benutzt.",
+    "cloze": "log out",
+    "usage": "log out (of sth)",
+    "note": "Auch: sign out, log off."
+  },
+  {
+    "id": "phr-sign-up",
+    "english": "to sign up",
+    "german": "sich anmelden, sich eintragen",
+    "pos": "phrasal_verb",
+    "example": "I signed up for a yoga class near my office.",
+    "exampleDe": "Ich habe mich für einen Yogakurs in der Nähe meines Büros angemeldet.",
+    "cloze": "signed up",
+    "usage": "sign up (for sth)",
+    "collocations": [
+      "sign up for a newsletter – einen Newsletter abonnieren"
+    ]
+  },
+  {
+    "id": "phr-back-up",
+    "english": "to back up",
+    "german": "sichern; unterstützen; rückwärts fahren",
+    "pos": "phrasal_verb",
+    "example": "Have you backed up your photos recently?",
+    "exampleDe": "Hast du in letzter Zeit deine Fotos gesichert?",
+    "cloze": "backed up",
+    "usage": "back sth up / back up sth (trennbar)",
+    "collocations": [
+      "back up a file – eine Datei sichern"
+    ]
+  },
+  {
+    "id": "phr-count-on",
+    "english": "to count on",
+    "german": "sich verlassen auf, zählen auf",
+    "pos": "phrasal_verb",
+    "example": "You can always count on me if you need help.",
+    "exampleDe": "Du kannst dich immer auf mich verlassen, wenn du Hilfe brauchst.",
+    "cloze": "count on",
+    "usage": "count on sb/sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-depend-on",
+    "english": "to depend on",
+    "german": "abhängen von, ankommen auf",
+    "pos": "phrasal_verb",
+    "example": "It depends on the weather, so let's decide tomorrow.",
+    "exampleDe": "Das hängt vom Wetter ab, also lass uns morgen entscheiden.",
+    "cloze": "depends on",
+    "usage": "depend on sb/sth",
+    "note": "'It depends.' = Kommt drauf an."
+  },
+  {
+    "id": "phr-run-into",
+    "english": "to run into",
+    "german": "zufällig treffen",
+    "pos": "phrasal_verb",
+    "example": "Guess who I ran into at the supermarket today!",
+    "exampleDe": "Rate mal, wen ich heute im Supermarkt getroffen habe!",
+    "cloze": "ran into",
+    "usage": "run into sb (nicht trennbar)",
+    "note": "Auch: bump into. Kann auch 'auf ein Problem stoßen' heißen."
+  },
+  {
+    "id": "phr-bump-into",
+    "english": "to bump into",
+    "german": "zufällig treffen; anstoßen",
+    "pos": "phrasal_verb",
+    "example": "I bumped into your sister at the gym yesterday.",
+    "exampleDe": "Ich bin gestern im Fitnessstudio zufällig deiner Schwester begegnet.",
+    "cloze": "bumped into",
+    "usage": "bump into sb/sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-come-across",
+    "english": "to come across",
+    "german": "zufällig stoßen auf, begegnen",
+    "pos": "phrasal_verb",
+    "example": "I came across some old photos while cleaning the attic.",
+    "exampleDe": "Beim Aufräumen des Dachbodens bin ich auf alte Fotos gestoßen.",
+    "cloze": "came across",
+    "usage": "come across sth/sb (nicht trennbar)",
+    "note": "Auch: 'come across as' = wirken wie."
+  },
+  {
+    "id": "phr-get-back",
+    "english": "to get back",
+    "german": "zurückkommen, zurückbekommen",
+    "pos": "phrasal_verb",
+    "example": "What time did you get back last night?",
+    "exampleDe": "Wann bist du gestern Abend zurückgekommen?",
+    "cloze": "get back",
+    "usage": "get back (to + Ort) / get sth back",
+    "collocations": [
+      "get back to sb – sich bei jmd. zurückmelden"
+    ]
+  },
+  {
+    "id": "phr-get-in",
+    "english": "to get in",
+    "german": "einsteigen; hineinkommen; ankommen",
+    "pos": "phrasal_verb",
+    "example": "Get in, I'll drive you home.",
+    "exampleDe": "Steig ein, ich fahre dich nach Hause.",
+    "cloze": "Get in",
+    "usage": "get in (a car/taxi) / get into sth",
+    "note": "Für Auto und Taxi: get in. Für Bus, Zug, Flugzeug: get on."
+  },
+  {
+    "id": "phr-get-out",
+    "english": "to get out",
+    "german": "aussteigen; herauskommen",
+    "pos": "phrasal_verb",
+    "example": "We got out of the taxi right in front of the hotel.",
+    "exampleDe": "Wir sind direkt vor dem Hotel aus dem Taxi gestiegen.",
+    "cloze": "got out of",
+    "usage": "get out (of sth)"
+  },
+  {
+    "id": "phr-get-off",
+    "english": "to get off",
+    "german": "aussteigen; absteigen",
+    "pos": "phrasal_verb",
+    "example": "You need to get off at the next stop.",
+    "exampleDe": "Du musst an der nächsten Haltestelle aussteigen.",
+    "cloze": "get off",
+    "usage": "get off (the bus/train/plane)",
+    "note": "Gegenteil: get on."
+  },
+  {
+    "id": "phr-get-on",
+    "english": "to get on",
+    "german": "einsteigen (Bus, Zug, Flugzeug)",
+    "pos": "phrasal_verb",
+    "example": "We got on the wrong train and ended up in Leeds.",
+    "exampleDe": "Wir sind in den falschen Zug gestiegen und in Leeds gelandet.",
+    "cloze": "got on",
+    "usage": "get on (the bus/train/plane)",
+    "note": "Für Auto und Taxi: get in."
+  },
+  {
+    "id": "phr-get-away",
+    "english": "to get away",
+    "german": "wegkommen, verreisen, entkommen",
+    "pos": "phrasal_verb",
+    "example": "I really need to get away for a few days.",
+    "exampleDe": "Ich muss unbedingt für ein paar Tage mal weg.",
+    "cloze": "get away",
+    "usage": "get away (from sth) / a getaway",
+    "collocations": [
+      "get away from it all – dem Alltag entfliehen"
+    ]
+  },
+  {
+    "id": "phr-get-by",
+    "english": "to get by",
+    "german": "zurechtkommen, über die Runden kommen",
+    "pos": "phrasal_verb",
+    "example": "My Spanish is basic, but I can get by.",
+    "exampleDe": "Mein Spanisch ist einfach, aber ich komme damit zurecht.",
+    "cloze": "get by",
+    "usage": "get by (on / with sth)",
+    "collocations": [
+      "get by on a small salary – mit wenig Geld auskommen"
+    ]
+  },
+  {
+    "id": "phr-get-through",
+    "english": "to get through",
+    "german": "durchkommen, überstehen",
+    "pos": "phrasal_verb",
+    "example": "I tried calling you all day but couldn't get through.",
+    "exampleDe": "Ich habe den ganzen Tag versucht, dich anzurufen, bin aber nicht durchgekommen.",
+    "cloze": "get through",
+    "usage": "get through (to sb) / get through sth",
+    "collocations": [
+      "get through a tough time – eine schwere Zeit überstehen"
+    ]
+  },
+  {
+    "id": "phr-get-together",
+    "english": "to get together",
+    "german": "sich treffen, zusammenkommen",
+    "pos": "phrasal_verb",
+    "example": "We should get together for lunch sometime.",
+    "exampleDe": "Wir sollten uns mal zum Mittagessen treffen.",
+    "cloze": "get together",
+    "usage": "get together (with sb)",
+    "note": "Das Nomen: a get-together = ein zwangloses Treffen."
+  },
+  {
+    "id": "phr-go-back",
+    "english": "to go back",
+    "german": "zurückgehen, zurückfahren",
+    "pos": "phrasal_verb",
+    "example": "Do you want to go back to the hotel first?",
+    "exampleDe": "Willst du erst zurück ins Hotel gehen?",
+    "cloze": "go back",
+    "usage": "go back (to + Ort)"
+  },
+  {
+    "id": "phr-go-away",
+    "english": "to go away",
+    "german": "weggehen, verreisen",
+    "pos": "phrasal_verb",
+    "example": "We're going away for the weekend, so I won't be online.",
+    "exampleDe": "Wir fahren übers Wochenende weg, also bin ich nicht online.",
+    "cloze": "going away",
+    "usage": "go away (for + Zeit)",
+    "note": "Als Aufforderung ('Go away!') ist es unhöflich."
+  },
+  {
+    "id": "phr-go-over",
+    "english": "to go over",
+    "german": "durchgehen, überprüfen",
+    "pos": "phrasal_verb",
+    "example": "Let's go over the plan one more time before the meeting.",
+    "exampleDe": "Gehen wir den Plan vor dem Meeting noch einmal durch.",
+    "cloze": "go over the plan",
+    "usage": "go over sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-go-through",
+    "english": "to go through",
+    "german": "durchmachen; durchgehen",
+    "pos": "phrasal_verb",
+    "example": "She's going through a tough time at work right now.",
+    "exampleDe": "Sie macht gerade eine schwere Zeit bei der Arbeit durch.",
+    "cloze": "going through",
+    "usage": "go through sth (nicht trennbar)",
+    "collocations": [
+      "go through security – durch die Sicherheitskontrolle gehen"
+    ]
+  },
+  {
+    "id": "phr-go-with",
+    "english": "to go with",
+    "german": "passen zu; nehmen",
+    "pos": "phrasal_verb",
+    "example": "Does this tie go with my shirt?",
+    "exampleDe": "Passt diese Krawatte zu meinem Hemd?",
+    "cloze": "go with",
+    "usage": "go with sth",
+    "note": "Auch: 'I'll go with the fish.' = Ich nehme den Fisch."
+  },
+  {
+    "id": "phr-go-off",
+    "english": "to go off",
+    "german": "klingeln, losgehen; schlecht werden",
+    "pos": "phrasal_verb",
+    "example": "My alarm didn't go off this morning, so I overslept.",
+    "exampleDe": "Mein Wecker hat heute Morgen nicht geklingelt, also habe ich verschlafen.",
+    "cloze": "go off",
+    "usage": "go off (ohne Objekt)",
+    "note": "Bei Essen: Die Milch ist schlecht geworden = The milk has gone off."
+  },
+  {
+    "id": "phr-grow-up",
+    "english": "to grow up",
+    "german": "aufwachsen, erwachsen werden",
+    "pos": "phrasal_verb",
+    "example": "I grew up in a small town near Munich.",
+    "exampleDe": "Ich bin in einer Kleinstadt in der Nähe von München aufgewachsen.",
+    "cloze": "grew up",
+    "usage": "grow up (in + Ort)",
+    "note": "'Grow up!' = Werd erwachsen!"
+  },
+  {
+    "id": "phr-hand-in",
+    "english": "to hand in",
+    "german": "abgeben, einreichen",
+    "pos": "phrasal_verb",
+    "example": "The report has to be handed in by Friday noon.",
+    "exampleDe": "Der Bericht muss bis Freitagmittag abgegeben werden.",
+    "cloze": "handed in",
+    "usage": "hand sth in / hand in sth (trennbar)",
+    "collocations": [
+      "hand in your notice – kündigen"
+    ]
+  },
+  {
+    "id": "phr-hand-out",
+    "english": "to hand out",
+    "german": "austeilen, verteilen",
+    "pos": "phrasal_verb",
+    "example": "Could you hand these out before the talk starts?",
+    "exampleDe": "Könntest du die verteilen, bevor der Vortrag anfängt?",
+    "cloze": "hand these out",
+    "usage": "hand sth out / hand out sth (trennbar)",
+    "note": "Das Nomen: a handout = Handout, Unterlage."
+  },
+  {
+    "id": "phr-hang-up",
+    "english": "to hang up",
+    "german": "auflegen; aufhängen",
+    "pos": "phrasal_verb",
+    "example": "She got angry and hung up on me.",
+    "exampleDe": "Sie wurde wütend und hat einfach aufgelegt.",
+    "cloze": "hung up",
+    "usage": "hang up (on sb) / hang sth up",
+    "note": "'Hang up on sb' = jmd. einfach auflegen."
+  },
+  {
+    "id": "phr-head-out",
+    "english": "to head out",
+    "german": "aufbrechen, losgehen",
+    "pos": "phrasal_verb",
+    "example": "We're heading out in ten minutes, are you ready?",
+    "exampleDe": "Wir brechen in zehn Minuten auf, bist du so weit?",
+    "cloze": "heading out",
+    "usage": "head out (to + Ort)",
+    "note": "Locker; auch: head back = sich auf den Rückweg machen."
+  },
+  {
+    "id": "phr-keep-up",
+    "english": "to keep up",
+    "german": "weitermachen, durchhalten; Schritt halten",
+    "pos": "phrasal_verb",
+    "example": "Keep up the good work, everyone!",
+    "exampleDe": "Weiter so, Leute!",
+    "cloze": "Keep up",
+    "usage": "keep sth up / keep up sth (trennbar)",
+    "collocations": [
+      "keep up the good work – weiter so"
+    ]
+  },
+  {
+    "id": "phr-keep-up-with",
+    "english": "to keep up with",
+    "german": "Schritt halten mit",
+    "pos": "phrasal_verb",
+    "example": "You walk so fast, I can't keep up with you.",
+    "exampleDe": "Du gehst so schnell, ich kann nicht mit dir Schritt halten.",
+    "cloze": "keep up with you",
+    "usage": "keep up with sb/sth (nicht trennbar)",
+    "collocations": [
+      "keep up with the news – auf dem Laufenden bleiben"
+    ]
+  },
+  {
+    "id": "phr-keep-on",
+    "english": "to keep on",
+    "german": "weitermachen, immer weiter",
+    "pos": "phrasal_verb",
+    "example": "He kept on talking even though nobody was listening.",
+    "exampleDe": "Er redete einfach weiter, obwohl ihm niemand zuhörte.",
+    "cloze": "kept on talking",
+    "usage": "keep on doing sth",
+    "note": "Betont, dass etwas hartnäckig oder nervig weitergeht."
+  },
+  {
+    "id": "phr-let-down",
+    "english": "to let down",
+    "german": "enttäuschen, im Stich lassen",
+    "pos": "phrasal_verb",
+    "example": "I'm sorry I let you down yesterday.",
+    "exampleDe": "Es tut mir leid, dass ich dich gestern enttäuscht habe.",
+    "cloze": "let you down",
+    "usage": "let sb down (trennbar)",
+    "note": "Das Nomen: a letdown = eine Enttäuschung."
+  },
+  {
+    "id": "phr-let-in",
+    "english": "to let in",
+    "german": "hereinlassen",
+    "pos": "phrasal_verb",
+    "example": "Could you let the cat in? She's been outside all morning.",
+    "exampleDe": "Kannst du die Katze reinlassen? Sie ist schon den ganzen Morgen draußen.",
+    "cloze": "let the cat in",
+    "usage": "let sb/sth in (trennbar)"
+  },
+  {
+    "id": "phr-look-around",
+    "english": "to look around",
+    "german": "sich umsehen",
+    "pos": "phrasal_verb",
+    "example": "Can I help you? – No thanks, I'm just looking around.",
+    "exampleDe": "Kann ich Ihnen helfen? – Nein danke, ich schaue mich nur um.",
+    "cloze": "looking around",
+    "usage": "look around (sth)",
+    "note": "Typisch im Geschäft: 'Just looking around.'"
+  },
+  {
+    "id": "phr-look-out",
+    "english": "to look out",
+    "german": "aufpassen, Vorsicht",
+    "pos": "phrasal_verb",
+    "example": "Look out! There's a bike coming!",
+    "exampleDe": "Vorsicht! Da kommt ein Fahrrad!",
+    "cloze": "Look out",
+    "usage": "look out (for sb/sth)",
+    "note": "Gleichbedeutend mit 'watch out'."
+  },
+  {
+    "id": "phr-look-into",
+    "english": "to look into",
+    "german": "prüfen, untersuchen",
+    "pos": "phrasal_verb",
+    "example": "I'll look into it and get back to you tomorrow.",
+    "exampleDe": "Ich schaue mir das an und melde mich morgen bei dir.",
+    "cloze": "look into it",
+    "usage": "look into sth (nicht trennbar)",
+    "note": "Im Job sehr häufig, wenn man etwas prüfen will."
+  },
+  {
+    "id": "phr-look-through",
+    "english": "to look through",
+    "german": "durchsehen, durchblättern",
+    "pos": "phrasal_verb",
+    "example": "I looked through my emails but couldn't find the invoice.",
+    "exampleDe": "Ich habe meine E-Mails durchgesehen, aber die Rechnung nicht gefunden.",
+    "cloze": "looked through",
+    "usage": "look through sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-make-up-invent",
+    "english": "to make up (a story)",
+    "german": "sich ausdenken, erfinden",
+    "pos": "phrasal_verb",
+    "example": "Is that true or did you just make it up?",
+    "exampleDe": "Stimmt das, oder hast du dir das gerade ausgedacht?",
+    "cloze": "make it up",
+    "usage": "make sth up / make up sth (trennbar)",
+    "collocations": [
+      "make up an excuse – eine Ausrede erfinden"
+    ]
+  },
+  {
+    "id": "phr-make-up-reconcile",
+    "english": "to make up (after a fight)",
+    "german": "sich versöhnen",
+    "pos": "phrasal_verb",
+    "example": "They had a fight but made up the next day.",
+    "exampleDe": "Sie hatten Streit, haben sich aber am nächsten Tag wieder vertragen.",
+    "cloze": "made up",
+    "usage": "make up (with sb)"
+  },
+  {
+    "id": "phr-make-up-for",
+    "english": "to make up for",
+    "german": "wiedergutmachen, ausgleichen",
+    "pos": "phrasal_verb",
+    "example": "Let me make up for it by buying you dinner.",
+    "exampleDe": "Lass mich das wiedergutmachen und dich zum Essen einladen.",
+    "cloze": "make up for it",
+    "usage": "make up for sth (nicht trennbar)",
+    "collocations": [
+      "make up for lost time – verlorene Zeit aufholen"
+    ]
+  },
+  {
+    "id": "phr-miss-out",
+    "english": "to miss out",
+    "german": "etwas verpassen",
+    "pos": "phrasal_verb",
+    "example": "Come with us, you don't want to miss out!",
+    "exampleDe": "Komm mit, du willst das doch nicht verpassen!",
+    "cloze": "miss out",
+    "usage": "miss out (on sth)",
+    "note": "FOMO = fear of missing out."
+  },
+  {
+    "id": "phr-move-in",
+    "english": "to move in",
+    "german": "einziehen",
+    "pos": "phrasal_verb",
+    "example": "When are you moving in? Have you got the keys yet?",
+    "exampleDe": "Wann ziehst du ein? Hast du die Schlüssel schon?",
+    "cloze": "moving in",
+    "usage": "move in (to + Ort / with sb)"
+  },
+  {
+    "id": "phr-move-out",
+    "english": "to move out",
+    "german": "ausziehen",
+    "pos": "phrasal_verb",
+    "example": "My roommate is moving out at the end of the month.",
+    "exampleDe": "Meine Mitbewohnerin zieht Ende des Monats aus.",
+    "cloze": "moving out",
+    "usage": "move out (of + Ort)"
+  },
+  {
+    "id": "phr-move-on",
+    "english": "to move on",
+    "german": "weitermachen; abschließen; weiterziehen",
+    "pos": "phrasal_verb",
+    "example": "It's time to move on and focus on the next project.",
+    "exampleDe": "Es ist Zeit, das hinter uns zu lassen und uns auf das nächste Projekt zu konzentrieren.",
+    "cloze": "move on",
+    "usage": "move on (to sth / from sth)"
+  },
+  {
+    "id": "phr-pass-out",
+    "english": "to pass out",
+    "german": "ohnmächtig werden, umkippen",
+    "pos": "phrasal_verb",
+    "example": "It was so hot that a few people passed out.",
+    "exampleDe": "Es war so heiß, dass ein paar Leute umgekippt sind.",
+    "cloze": "passed out",
+    "usage": "pass out (ohne Objekt)",
+    "note": "Auch 'faint'; pass out ist umgangssprachlicher. Auch: pass out sth = austeilen."
+  },
+  {
+    "id": "phr-pass-away",
+    "english": "to pass away",
+    "german": "versterben, sterben (höflich)",
+    "pos": "phrasal_verb",
+    "example": "My grandfather passed away last spring.",
+    "exampleDe": "Mein Großvater ist letzten Frühling gestorben.",
+    "cloze": "passed away",
+    "usage": "pass away (ohne Objekt)",
+    "note": "Höflicher, einfühlsamer Ausdruck für 'die'."
+  },
+  {
+    "id": "phr-pay-off",
+    "english": "to pay off",
+    "german": "sich auszahlen; abbezahlen",
+    "pos": "phrasal_verb",
+    "example": "All that hard work finally paid off.",
+    "exampleDe": "All die harte Arbeit hat sich schließlich ausgezahlt.",
+    "cloze": "paid off",
+    "usage": "pay off (ohne Objekt) / pay off a debt",
+    "collocations": [
+      "pay off a loan – einen Kredit abbezahlen"
+    ]
+  },
+  {
+    "id": "phr-pull-over",
+    "english": "to pull over",
+    "german": "rechts ranfahren, anhalten",
+    "pos": "phrasal_verb",
+    "example": "Can you pull over here? I think I'm going to be sick.",
+    "exampleDe": "Kannst du hier rechts ranfahren? Mir wird, glaube ich, schlecht.",
+    "cloze": "pull over",
+    "usage": "pull over (ohne Objekt) / pull sb over"
+  },
+  {
+    "id": "phr-pull-out",
+    "english": "to pull out",
+    "german": "herausziehen; aussteigen; ausscheren",
+    "pos": "phrasal_verb",
+    "example": "Two of the main sponsors pulled out at the last minute.",
+    "exampleDe": "Zwei der Hauptsponsoren sind in letzter Minute abgesprungen.",
+    "cloze": "pulled out",
+    "usage": "pull out (of sth) / pull sth out"
+  },
+  {
+    "id": "phr-put-up-with",
+    "english": "to put up with",
+    "german": "aushalten, ertragen, sich abfinden mit",
+    "pos": "phrasal_verb",
+    "example": "I don't know how she puts up with all that noise.",
+    "exampleDe": "Ich weiß nicht, wie sie diesen ganzen Lärm erträgt.",
+    "cloze": "puts up with",
+    "usage": "put up with sb/sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-put-together",
+    "english": "to put together",
+    "german": "zusammenstellen, zusammenbauen",
+    "pos": "phrasal_verb",
+    "example": "It took us two hours to put the wardrobe together.",
+    "exampleDe": "Wir haben zwei Stunden gebraucht, um den Kleiderschrank zusammenzubauen.",
+    "cloze": "put the wardrobe together",
+    "usage": "put sth together / put together sth (trennbar)",
+    "collocations": [
+      "put together a presentation – eine Präsentation erstellen"
+    ]
+  },
+  {
+    "id": "phr-put-down",
+    "english": "to put down",
+    "german": "hinlegen, abstellen",
+    "pos": "phrasal_verb",
+    "example": "Put that down, it's really hot!",
+    "exampleDe": "Stell das ab, das ist total heiß!",
+    "cloze": "Put that down",
+    "usage": "put sth down / put down sth (trennbar)",
+    "note": "'Put sb down' = jmd. herabsetzen."
+  },
+  {
+    "id": "phr-put-back",
+    "english": "to put back",
+    "german": "zurücklegen, zurückstellen",
+    "pos": "phrasal_verb",
+    "example": "Please put the book back where you found it.",
+    "exampleDe": "Bitte stell das Buch dorthin zurück, wo du es gefunden hast.",
+    "cloze": "put the book back",
+    "usage": "put sth back (trennbar)"
+  },
+  {
+    "id": "phr-reach-out",
+    "english": "to reach out",
+    "german": "sich melden, Kontakt aufnehmen",
+    "pos": "phrasal_verb",
+    "example": "Feel free to reach out if you have any questions.",
+    "exampleDe": "Melde dich gern, wenn du Fragen hast.",
+    "cloze": "reach out",
+    "usage": "reach out (to sb)",
+    "note": "Im Büroenglisch sehr häufig, besonders US."
+  },
+  {
+    "id": "phr-ring-up",
+    "english": "to ring up",
+    "german": "anrufen",
+    "pos": "phrasal_verb",
+    "example": "I'll ring them up tomorrow and ask about the price.",
+    "exampleDe": "Ich rufe morgen bei ihnen an und frage nach dem Preis.",
+    "cloze": "ring them up",
+    "usage": "ring sb up (trennbar)",
+    "variant": "UK",
+    "note": "Im amerikanischen Englisch eher 'call'."
+  },
+  {
+    "id": "phr-run-away",
+    "english": "to run away",
+    "german": "weglaufen, abhauen",
+    "pos": "phrasal_verb",
+    "example": "The dog ran away when it heard the fireworks.",
+    "exampleDe": "Der Hund ist weggelaufen, als er das Feuerwerk hörte.",
+    "cloze": "ran away",
+    "usage": "run away (from sb/sth)"
+  },
+  {
+    "id": "phr-run-over",
+    "english": "to run over",
+    "german": "überfahren; überlaufen",
+    "pos": "phrasal_verb",
+    "example": "Slow down, you almost ran over that cat!",
+    "exampleDe": "Fahr langsamer, du hättest fast die Katze überfahren!",
+    "cloze": "ran over",
+    "usage": "run sb/sth over / run over sb (trennbar)",
+    "note": "Auch: 'the meeting ran over' = das Meeting hat überzogen."
+  },
+  {
+    "id": "phr-rule-out",
+    "english": "to rule out",
+    "german": "ausschließen",
+    "pos": "phrasal_verb",
+    "example": "The doctor ruled out a serious problem.",
+    "exampleDe": "Der Arzt hat ein ernstes Problem ausgeschlossen.",
+    "cloze": "ruled out",
+    "usage": "rule sth out / rule out sth (trennbar)",
+    "collocations": [
+      "rule out the possibility – die Möglichkeit ausschließen"
+    ]
+  },
+  {
+    "id": "phr-save-up",
+    "english": "to save up",
+    "german": "sparen, ansparen",
+    "pos": "phrasal_verb",
+    "example": "I'm saving up for a new bike.",
+    "exampleDe": "Ich spare auf ein neues Fahrrad.",
+    "cloze": "saving up",
+    "usage": "save up (for sth)"
+  },
+  {
+    "id": "phr-see-off",
+    "english": "to see off",
+    "german": "verabschieden, zum Bahnhof/Flughafen begleiten",
+    "pos": "phrasal_verb",
+    "example": "My parents came to the airport to see me off.",
+    "exampleDe": "Meine Eltern sind zum Flughafen gekommen, um mich zu verabschieden.",
+    "cloze": "see me off",
+    "usage": "see sb off (trennbar)"
+  },
+  {
+    "id": "phr-send-back",
+    "english": "to send back",
+    "german": "zurückschicken",
+    "pos": "phrasal_verb",
+    "example": "The jacket didn't fit, so I sent it back.",
+    "exampleDe": "Die Jacke passte nicht, also habe ich sie zurückgeschickt.",
+    "cloze": "sent it back",
+    "usage": "send sth back (trennbar)"
+  },
+  {
+    "id": "phr-send-out",
+    "english": "to send out",
+    "german": "verschicken, aussenden",
+    "pos": "phrasal_verb",
+    "example": "We sent out the invitations two weeks ago.",
+    "exampleDe": "Wir haben die Einladungen vor zwei Wochen verschickt.",
+    "cloze": "sent out",
+    "usage": "send out sth / send sth out (trennbar)"
+  },
+  {
+    "id": "phr-set-off",
+    "english": "to set off",
+    "german": "aufbrechen, losfahren; auslösen",
+    "pos": "phrasal_verb",
+    "example": "We set off early to avoid the traffic.",
+    "exampleDe": "Wir sind früh losgefahren, um dem Verkehr zu entgehen.",
+    "cloze": "set off",
+    "usage": "set off (for + Ort) / set sth off",
+    "note": "Auch: 'set off the alarm' = den Alarm auslösen."
+  },
+  {
+    "id": "phr-settle-down",
+    "english": "to settle down",
+    "german": "sich beruhigen; sesshaft werden",
+    "pos": "phrasal_verb",
+    "example": "Okay everyone, settle down, we're about to start.",
+    "exampleDe": "Okay, alle mal bitte ruhig, wir fangen gleich an.",
+    "cloze": "settle down",
+    "usage": "settle down / settle sb down",
+    "note": "Auch: eine Familie gründen, sich niederlassen."
+  },
+  {
+    "id": "phr-shut-down",
+    "english": "to shut down",
+    "german": "herunterfahren; schließen",
+    "pos": "phrasal_verb",
+    "example": "My laptop shut down in the middle of my presentation.",
+    "exampleDe": "Mein Laptop ist mitten in meiner Präsentation heruntergefahren.",
+    "cloze": "shut down",
+    "usage": "shut down / shut sth down",
+    "collocations": [
+      "shut down a business – einen Betrieb schließen"
+    ]
+  },
+  {
+    "id": "phr-shut-up",
+    "english": "to shut up",
+    "german": "den Mund halten, still sein",
+    "pos": "phrasal_verb",
+    "example": "He just wouldn't shut up about his new car.",
+    "exampleDe": "Er hörte einfach nicht auf, von seinem neuen Auto zu reden.",
+    "cloze": "shut up",
+    "usage": "shut up / shut sb up",
+    "note": "Als Befehl ('Shut up!') sehr unhöflich, nur unter Freunden im Spaß."
+  },
+  {
+    "id": "phr-show-off",
+    "english": "to show off",
+    "german": "angeben, vorzeigen",
+    "pos": "phrasal_verb",
+    "example": "He's always showing off his new watch.",
+    "exampleDe": "Er gibt ständig mit seiner neuen Uhr an.",
+    "cloze": "showing off",
+    "usage": "show off / show sth off (trennbar)",
+    "note": "Das Nomen: a show-off = ein Angeber."
+  },
+  {
+    "id": "phr-show-around",
+    "english": "to show around",
+    "german": "herumführen, zeigen",
+    "pos": "phrasal_verb",
+    "example": "Let me show you around the office.",
+    "exampleDe": "Ich zeige dir mal das Büro.",
+    "cloze": "show you around",
+    "usage": "show sb around (sth)"
+  },
+  {
+    "id": "phr-sleep-in",
+    "english": "to sleep in",
+    "german": "ausschlafen",
+    "pos": "phrasal_verb",
+    "example": "I'm going to sleep in tomorrow, no alarm!",
+    "exampleDe": "Ich werde morgen ausschlafen, kein Wecker!",
+    "cloze": "sleep in",
+    "usage": "sleep in (ohne Objekt)",
+    "note": "Nicht mit 'oversleep' (verschlafen) verwechseln."
+  },
+  {
+    "id": "phr-slip-up",
+    "english": "to slip up",
+    "german": "einen Fehler machen, patzen",
+    "pos": "phrasal_verb",
+    "example": "I slipped up and sent the email to the wrong person.",
+    "exampleDe": "Mir ist ein Fehler passiert, ich habe die E-Mail an die falsche Person geschickt.",
+    "cloze": "slipped up",
+    "usage": "slip up (ohne Objekt)",
+    "note": "Das Nomen: a slip-up = ein Patzer."
+  },
+  {
+    "id": "phr-stand-out",
+    "english": "to stand out",
+    "german": "auffallen, herausstechen",
+    "pos": "phrasal_verb",
+    "example": "Her red coat really stands out in the crowd.",
+    "exampleDe": "Ihr roter Mantel fällt in der Menge richtig auf.",
+    "cloze": "stands out",
+    "usage": "stand out (from/among sb)"
+  },
+  {
+    "id": "phr-stay-up",
+    "english": "to stay up",
+    "german": "aufbleiben",
+    "pos": "phrasal_verb",
+    "example": "We stayed up until three talking about everything.",
+    "exampleDe": "Wir sind bis drei Uhr aufgeblieben und haben über alles geredet.",
+    "cloze": "stayed up",
+    "usage": "stay up (late)",
+    "collocations": [
+      "stay up late – lange aufbleiben"
+    ]
+  },
+  {
+    "id": "phr-stay-in",
+    "english": "to stay in",
+    "german": "zu Hause bleiben",
+    "pos": "phrasal_verb",
+    "example": "I'd rather stay in tonight and watch a film.",
+    "exampleDe": "Ich bleibe heute Abend lieber zu Hause und schaue einen Film.",
+    "cloze": "stay in",
+    "usage": "stay in (ohne Objekt)",
+    "note": "Gegenteil: go out."
+  },
+  {
+    "id": "phr-stick-to",
+    "english": "to stick to",
+    "german": "sich halten an, bleiben bei",
+    "pos": "phrasal_verb",
+    "example": "Let's stick to the plan and not change anything now.",
+    "exampleDe": "Halten wir uns an den Plan und ändern jetzt nichts mehr.",
+    "cloze": "stick to the plan",
+    "usage": "stick to sth (nicht trennbar)",
+    "collocations": [
+      "stick to a budget – sich an ein Budget halten"
+    ]
+  },
+  {
+    "id": "phr-stop-by",
+    "english": "to stop by",
+    "german": "kurz vorbeikommen",
+    "pos": "phrasal_verb",
+    "example": "I'll stop by the shop on my way home.",
+    "exampleDe": "Ich gehe auf dem Heimweg kurz im Laden vorbei.",
+    "cloze": "stop by",
+    "usage": "stop by (sth / sb's place)",
+    "note": "Vor allem amerikanisch; auch: drop by, pop in."
+  },
+  {
+    "id": "phr-switch-off",
+    "english": "to switch off",
+    "german": "ausschalten; abschalten",
+    "pos": "phrasal_verb",
+    "example": "I need to switch off after a long day at work.",
+    "exampleDe": "Nach einem langen Arbeitstag muss ich erst mal abschalten.",
+    "cloze": "switch off",
+    "usage": "switch sth off / switch off (trennbar)",
+    "note": "Auch geistig abschalten. Gegenteil: switch on."
+  },
+  {
+    "id": "phr-take-care-of",
+    "english": "to take care of",
+    "german": "sich kümmern um, erledigen",
+    "pos": "phrasal_verb",
+    "example": "Don't worry about the bill, I'll take care of it.",
+    "exampleDe": "Mach dir wegen der Rechnung keine Sorgen, ich kümmere mich darum.",
+    "cloze": "take care of it",
+    "usage": "take care of sb/sth (nicht trennbar)",
+    "collocations": [
+      "take care of yourself – auf sich aufpassen"
+    ]
+  },
+  {
+    "id": "phr-take-out",
+    "english": "to take out",
+    "german": "herausnehmen; ausführen; mitnehmen (Essen)",
+    "pos": "phrasal_verb",
+    "example": "Could you take the rubbish out before you leave?",
+    "exampleDe": "Könntest du den Müll rausbringen, bevor du gehst?",
+    "cloze": "take the rubbish out",
+    "usage": "take sth out / take out sth (trennbar)",
+    "collocations": [
+      "take out a loan – einen Kredit aufnehmen",
+      "take out cash – Geld abheben"
+    ]
+  },
+  {
+    "id": "phr-take-over",
+    "english": "to take over",
+    "german": "übernehmen",
+    "pos": "phrasal_verb",
+    "example": "Can you take over for me? I need a quick break.",
+    "exampleDe": "Kannst du für mich übernehmen? Ich brauche eine kurze Pause.",
+    "cloze": "take over",
+    "usage": "take over (from sb) / take sth over",
+    "collocations": [
+      "take over a company – ein Unternehmen übernehmen"
+    ]
+  },
+  {
+    "id": "phr-take-up",
+    "english": "to take up",
+    "german": "anfangen mit (Hobby); einnehmen (Platz, Zeit)",
+    "pos": "phrasal_verb",
+    "example": "She took up running after she turned forty.",
+    "exampleDe": "Sie hat mit dem Laufen angefangen, nachdem sie vierzig geworden war.",
+    "cloze": "took up running",
+    "usage": "take up sth / take sth up (trennbar)",
+    "collocations": [
+      "take up a lot of space – viel Platz einnehmen"
+    ]
+  },
+  {
+    "id": "phr-take-down",
+    "english": "to take down",
+    "german": "notieren; abnehmen, abbauen",
+    "pos": "phrasal_verb",
+    "example": "Let me take down your number in case I need to call.",
+    "exampleDe": "Ich notiere mir deine Nummer, falls ich anrufen muss.",
+    "cloze": "take down your number",
+    "usage": "take sth down / take down sth (trennbar)"
+  },
+  {
+    "id": "phr-tell-off",
+    "english": "to tell off",
+    "german": "ausschimpfen, zurechtweisen",
+    "pos": "phrasal_verb",
+    "example": "The teacher told him off for being late again.",
+    "exampleDe": "Der Lehrer hat ihn ausgeschimpft, weil er schon wieder zu spät kam.",
+    "cloze": "told him off",
+    "usage": "tell sb off (for sth) (trennbar)",
+    "variant": "UK",
+    "note": "Im amerikanischen Englisch eher 'yell at sb' oder 'chew sb out'."
+  },
+  {
+    "id": "phr-think-over",
+    "english": "to think over",
+    "german": "überdenken, sich überlegen",
+    "pos": "phrasal_verb",
+    "example": "Let me think it over and let you know on Monday.",
+    "exampleDe": "Lass mich darüber nachdenken, ich gebe dir am Montag Bescheid.",
+    "cloze": "think it over",
+    "usage": "think sth over / think over sth (trennbar)"
+  },
+  {
+    "id": "phr-throw-up",
+    "english": "to throw up",
+    "german": "sich übergeben, erbrechen",
+    "pos": "phrasal_verb",
+    "example": "The kids all felt sick, and one of them threw up in the car.",
+    "exampleDe": "Den Kindern war schlecht, und eines hat sich im Auto übergeben.",
+    "cloze": "threw up",
+    "usage": "throw up (ohne Objekt)",
+    "note": "Umgangssprachlich; höflicher: be sick (UK)."
+  },
+  {
+    "id": "phr-tidy-up",
+    "english": "to tidy up",
+    "german": "aufräumen",
+    "pos": "phrasal_verb",
+    "example": "Can you tidy up your room before Grandma comes over?",
+    "exampleDe": "Kannst du dein Zimmer aufräumen, bevor Oma vorbeikommt?",
+    "cloze": "tidy up",
+    "usage": "tidy up / tidy sth up (trennbar)",
+    "note": "Im amerikanischen Englisch meist 'clean up' oder 'straighten up'."
+  },
+  {
+    "id": "phr-try-out",
+    "english": "to try out",
+    "german": "ausprobieren",
+    "pos": "phrasal_verb",
+    "example": "I'd love to try out that new Thai place on Main Street.",
+    "exampleDe": "Ich würde gern das neue Thai-Restaurant in der Main Street ausprobieren.",
+    "cloze": "try out",
+    "usage": "try sth out / try out sth (trennbar)"
+  },
+  {
+    "id": "phr-turn-into",
+    "english": "to turn into",
+    "german": "werden zu, sich verwandeln in",
+    "pos": "phrasal_verb",
+    "example": "What started as a joke turned into a real business.",
+    "exampleDe": "Was als Witz anfing, wurde zu einem richtigen Geschäft.",
+    "cloze": "turned into",
+    "usage": "turn into sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-turn-out",
+    "english": "to turn out",
+    "german": "sich herausstellen, ausgehen",
+    "pos": "phrasal_verb",
+    "example": "It turned out that he had been right all along.",
+    "exampleDe": "Es stellte sich heraus, dass er die ganze Zeit recht gehabt hatte.",
+    "cloze": "turned out",
+    "usage": "turn out + that / turn out (to be) + Adj.",
+    "note": "Auch: 'Everything turned out fine.' = Am Ende ist alles gut gegangen."
+  },
+  {
+    "id": "phr-use-up",
+    "english": "to use up",
+    "german": "aufbrauchen, verbrauchen",
+    "pos": "phrasal_verb",
+    "example": "Who used up all the hot water?",
+    "exampleDe": "Wer hat das ganze heiße Wasser verbraucht?",
+    "cloze": "used up",
+    "usage": "use sth up / use up sth (trennbar)"
+  },
+  {
+    "id": "phr-wait-up",
+    "english": "to wait up",
+    "german": "aufbleiben und warten",
+    "pos": "phrasal_verb",
+    "example": "Don't wait up for me, I'll be home late.",
+    "exampleDe": "Bleib nicht meinetwegen wach, ich komme spät nach Hause.",
+    "cloze": "wait up",
+    "usage": "wait up (for sb)"
+  },
+  {
+    "id": "phr-walk-out",
+    "english": "to walk out",
+    "german": "hinausgehen, einfach gehen",
+    "pos": "phrasal_verb",
+    "example": "He got so angry that he just walked out of the meeting.",
+    "exampleDe": "Er wurde so wütend, dass er einfach aus dem Meeting gegangen ist.",
+    "cloze": "walked out",
+    "usage": "walk out (of sth) / walk out on sb = jmd. verlassen"
+  },
+  {
+    "id": "phr-warm-up",
+    "english": "to warm up",
+    "german": "aufwärmen; warm werden",
+    "pos": "phrasal_verb",
+    "example": "I'll warm up the soup while you set the table.",
+    "exampleDe": "Ich wärme die Suppe auf, während du den Tisch deckst.",
+    "cloze": "warm up the soup",
+    "usage": "warm up / warm sth up (trennbar)",
+    "collocations": [
+      "warm up before a run – sich vor dem Laufen aufwärmen"
+    ]
+  },
+  {
+    "id": "phr-wash-up",
+    "english": "to wash up",
+    "german": "abwaschen, spülen",
+    "pos": "phrasal_verb",
+    "example": "I'll cook if you wash up afterwards.",
+    "exampleDe": "Ich koche, wenn du danach abwäschst.",
+    "cloze": "wash up",
+    "usage": "wash up (ohne Objekt) / do the washing-up",
+    "variant": "UK",
+    "note": "Im US-Englisch: do the dishes. 'Wash up' kann dort auch 'sich waschen' heißen."
+  },
+  {
+    "id": "phr-watch-out",
+    "english": "to watch out",
+    "german": "aufpassen, sich in Acht nehmen",
+    "pos": "phrasal_verb",
+    "example": "Watch out for the step, it's quite slippery.",
+    "exampleDe": "Pass auf die Stufe auf, sie ist ziemlich rutschig.",
+    "cloze": "Watch out",
+    "usage": "watch out (for sb/sth)"
+  },
+  {
+    "id": "phr-wear-out",
+    "english": "to wear out",
+    "german": "abnutzen, verschleißen; erschöpfen",
+    "pos": "phrasal_verb",
+    "example": "These shoes wore out after just one summer.",
+    "exampleDe": "Diese Schuhe waren nach nur einem Sommer durchgelaufen.",
+    "cloze": "wore out",
+    "usage": "wear out / wear sth out / wear sb out",
+    "note": "'I'm worn out' = Ich bin total erledigt."
+  },
+  {
+    "id": "phr-write-down",
+    "english": "to write down",
+    "german": "aufschreiben, notieren",
+    "pos": "phrasal_verb",
+    "example": "Let me write down the address so I don't forget.",
+    "exampleDe": "Ich schreibe mir die Adresse auf, damit ich sie nicht vergesse.",
+    "cloze": "write down the address",
+    "usage": "write sth down / write down sth (trennbar)"
+  },
+  {
+    "id": "phr-work-on",
+    "english": "to work on",
+    "german": "arbeiten an",
+    "pos": "phrasal_verb",
+    "example": "What are you working on at the moment?",
+    "exampleDe": "Woran arbeitest du im Moment?",
+    "cloze": "working on",
+    "usage": "work on sth (nicht trennbar)",
+    "collocations": [
+      "work on a project – an einem Projekt arbeiten"
+    ]
+  },
+  {
+    "id": "phr-add-up",
+    "english": "to add up",
+    "german": "zusammenrechnen; Sinn ergeben",
+    "pos": "phrasal_verb",
+    "example": "Those small costs really add up over a year.",
+    "exampleDe": "Diese kleinen Kosten summieren sich übers Jahr wirklich.",
+    "cloze": "add up",
+    "usage": "add up / add sth up (trennbar)",
+    "note": "'It doesn't add up' = Das ergibt keinen Sinn."
+  },
+  {
+    "id": "phr-ask-out",
+    "english": "to ask out",
+    "german": "zu einem Date einladen",
+    "pos": "phrasal_verb",
+    "example": "He finally got the courage to ask her out.",
+    "exampleDe": "Er hat endlich den Mut gefunden, sie um ein Date zu bitten.",
+    "cloze": "ask her out",
+    "usage": "ask sb out (trennbar)"
+  },
+  {
+    "id": "phr-ask-around",
+    "english": "to ask around",
+    "german": "herumfragen, sich umhören",
+    "pos": "phrasal_verb",
+    "example": "I'll ask around and see if anyone knows a good plumber.",
+    "exampleDe": "Ich höre mich um, ob jemand einen guten Klempner kennt.",
+    "cloze": "ask around",
+    "usage": "ask around (ohne Objekt)"
+  },
+  {
+    "id": "phr-back-out",
+    "english": "to back out",
+    "german": "einen Rückzieher machen, abspringen",
+    "pos": "phrasal_verb",
+    "example": "You can't back out now, we've already paid.",
+    "exampleDe": "Du kannst jetzt keinen Rückzieher mehr machen, wir haben schon bezahlt.",
+    "cloze": "back out",
+    "usage": "back out (of sth)"
+  },
+  {
+    "id": "phr-blow-up",
+    "english": "to blow up",
+    "german": "explodieren; aufblasen; ausrasten",
+    "pos": "phrasal_verb",
+    "example": "We need to blow up about fifty balloons for the party.",
+    "exampleDe": "Wir müssen für die Party etwa fünfzig Luftballons aufblasen.",
+    "cloze": "blow up",
+    "usage": "blow up / blow sth up (trennbar)",
+    "note": "Auch: 'He blew up at me' = Er ist mich total angefahren."
+  },
+  {
+    "id": "phr-break-up",
+    "english": "to break up",
+    "german": "Schluss machen, sich trennen",
+    "pos": "phrasal_verb",
+    "example": "Did you hear that Sam and Lisa broke up?",
+    "exampleDe": "Hast du gehört, dass Sam und Lisa sich getrennt haben?",
+    "cloze": "broke up",
+    "usage": "break up (with sb)",
+    "note": "Auch: 'You're breaking up' am Telefon = Die Verbindung ist schlecht."
+  },
+  {
+    "id": "phr-build-up",
+    "english": "to build up",
+    "german": "aufbauen, ansammeln",
+    "pos": "phrasal_verb",
+    "example": "It takes time to build up your strength after an illness.",
+    "exampleDe": "Es braucht Zeit, nach einer Krankheit wieder zu Kräften zu kommen.",
+    "cloze": "build up your strength",
+    "usage": "build up sth / build sth up (trennbar)"
+  },
+  {
+    "id": "phr-burn-out",
+    "english": "to burn out",
+    "german": "ausbrennen, sich verausgaben",
+    "pos": "phrasal_verb",
+    "example": "If you keep working like this, you'll burn out.",
+    "exampleDe": "Wenn du so weiterarbeitest, brennst du aus.",
+    "cloze": "burn out",
+    "usage": "burn out / burn yourself out",
+    "note": "Das Nomen: burnout."
+  },
+  {
+    "id": "phr-call-off",
+    "english": "to call off",
+    "german": "absagen, abblasen",
+    "pos": "phrasal_verb",
+    "example": "They called off the match because of the rain.",
+    "exampleDe": "Sie haben das Spiel wegen des Regens abgesagt.",
+    "cloze": "called off",
+    "usage": "call off sth / call sth off (trennbar)"
+  },
+  {
+    "id": "phr-call-up",
+    "english": "to call up",
+    "german": "anrufen",
+    "pos": "phrasal_verb",
+    "example": "I called up the airline to change my booking.",
+    "exampleDe": "Ich habe bei der Fluggesellschaft angerufen, um meine Buchung zu ändern.",
+    "cloze": "called up",
+    "usage": "call sb up / call up sb (trennbar)",
+    "variant": "US",
+    "note": "Wird auch im UK verstanden, aber 'ring' oder 'call' ist dort üblicher."
+  },
+  {
+    "id": "phr-care-for",
+    "english": "to care for",
+    "german": "sich kümmern um, pflegen; mögen",
+    "pos": "phrasal_verb",
+    "example": "She cares for her elderly mother at home.",
+    "exampleDe": "Sie pflegt ihre betagte Mutter zu Hause.",
+    "cloze": "cares for",
+    "usage": "care for sb/sth (nicht trennbar)",
+    "note": "'I don't care for it' = Ich mag das nicht so (förmlich)."
+  },
+  {
+    "id": "phr-carry-out",
+    "english": "to carry out",
+    "german": "durchführen, ausführen",
+    "pos": "phrasal_verb",
+    "example": "The team carried out a survey among our customers.",
+    "exampleDe": "Das Team hat unter unseren Kunden eine Umfrage durchgeführt.",
+    "cloze": "carried out",
+    "usage": "carry out sth / carry sth out (trennbar)",
+    "collocations": [
+      "carry out research – forschen",
+      "carry out an order – einen Auftrag ausführen"
+    ]
+  },
+  {
+    "id": "phr-cut-down-on",
+    "english": "to cut down on",
+    "german": "einschränken, reduzieren",
+    "pos": "phrasal_verb",
+    "example": "I'm trying to cut down on sugar.",
+    "exampleDe": "Ich versuche, weniger Zucker zu essen.",
+    "cloze": "cut down on",
+    "usage": "cut down on sth (nicht trennbar)",
+    "collocations": [
+      "cut down on coffee – weniger Kaffee trinken"
+    ]
+  },
+  {
+    "id": "phr-cut-off",
+    "english": "to cut off",
+    "german": "abschneiden; abtrennen; unterbrechen",
+    "pos": "phrasal_verb",
+    "example": "Sorry, we got cut off. Where were we?",
+    "exampleDe": "Entschuldigung, wir wurden getrennt. Wo waren wir stehen geblieben?",
+    "cloze": "got cut off",
+    "usage": "cut off sth / cut sth off / be cut off",
+    "collocations": [
+      "cut off the power – den Strom abstellen"
+    ]
+  },
+  {
+    "id": "phr-cut-out",
+    "english": "to cut out",
+    "german": "ausschneiden; weglassen",
+    "pos": "phrasal_verb",
+    "example": "My doctor told me to cut out salt completely.",
+    "exampleDe": "Mein Arzt hat mir geraten, Salz komplett wegzulassen.",
+    "cloze": "cut out salt",
+    "usage": "cut out sth / cut sth out (trennbar)"
+  },
+  {
+    "id": "phr-dress-up",
+    "english": "to dress up",
+    "german": "sich schick machen; verkleiden",
+    "pos": "phrasal_verb",
+    "example": "Do we have to dress up for the dinner?",
+    "exampleDe": "Müssen wir uns für das Abendessen schick machen?",
+    "cloze": "dress up",
+    "usage": "dress up / dress up as sb",
+    "note": "Gegenteil: dress down."
+  },
+  {
+    "id": "phr-drop-off",
+    "english": "to drop off",
+    "german": "absetzen, abgeben",
+    "pos": "phrasal_verb",
+    "example": "I can drop you off at the station on my way.",
+    "exampleDe": "Ich kann dich auf dem Weg am Bahnhof absetzen.",
+    "cloze": "drop you off",
+    "usage": "drop sb/sth off / drop off sb/sth (trennbar)",
+    "note": "Auch: 'drop off' = einnicken."
+  },
+  {
+    "id": "phr-drop-out",
+    "english": "to drop out",
+    "german": "abbrechen, aussteigen",
+    "pos": "phrasal_verb",
+    "example": "He dropped out of university after the first year.",
+    "exampleDe": "Er hat das Studium nach dem ersten Jahr abgebrochen.",
+    "cloze": "dropped out",
+    "usage": "drop out (of sth)"
+  },
+  {
+    "id": "phr-eat-out",
+    "english": "to eat out",
+    "german": "auswärts essen, essen gehen",
+    "pos": "phrasal_verb",
+    "example": "We haven't eaten out much since the kids were born.",
+    "exampleDe": "Wir gehen nicht mehr oft essen, seit die Kinder da sind.",
+    "cloze": "eaten out",
+    "usage": "eat out (ohne Objekt)",
+    "note": "Gegenteil: eat in."
+  },
+  {
+    "id": "phr-fall-apart",
+    "english": "to fall apart",
+    "german": "auseinanderfallen, zusammenbrechen",
+    "pos": "phrasal_verb",
+    "example": "My old suitcase is falling apart.",
+    "exampleDe": "Mein alter Koffer fällt langsam auseinander.",
+    "cloze": "falling apart",
+    "usage": "fall apart (ohne Objekt)",
+    "note": "Auch bildlich: 'Their plan fell apart.'"
+  },
+  {
+    "id": "phr-fall-behind",
+    "english": "to fall behind",
+    "german": "zurückfallen, in Rückstand geraten",
+    "pos": "phrasal_verb",
+    "example": "I've fallen behind with my emails this week.",
+    "exampleDe": "Ich bin diese Woche mit meinen E-Mails in Rückstand geraten.",
+    "cloze": "fallen behind",
+    "usage": "fall behind (with sth)",
+    "collocations": [
+      "fall behind schedule – hinter dem Zeitplan zurückliegen"
+    ]
+  },
+  {
+    "id": "phr-fall-for",
+    "english": "to fall for",
+    "german": "sich verlieben in; hereinfallen auf",
+    "pos": "phrasal_verb",
+    "example": "I can't believe I fell for that scam.",
+    "exampleDe": "Ich kann nicht glauben, dass ich auf diese Betrugsmasche hereingefallen bin.",
+    "cloze": "fell for",
+    "usage": "fall for sb/sth (nicht trennbar)"
+  },
+  {
+    "id": "phr-fit-in",
+    "english": "to fit in",
+    "german": "dazugehören, sich einfügen; hineinpassen",
+    "pos": "phrasal_verb",
+    "example": "It took me a while to fit in at my new school.",
+    "exampleDe": "Es hat eine Weile gedauert, bis ich mich an meiner neuen Schule eingelebt habe.",
+    "cloze": "fit in",
+    "usage": "fit in (sth) / fit sb in = jmd. einschieben",
+    "note": "Auch: 'I can fit you in at 3.' = Ich kann Sie um 3 dazwischenschieben."
+  },
+  {
+    "id": "phr-follow-up",
+    "english": "to follow up",
+    "german": "nachfassen, weiterverfolgen",
+    "pos": "phrasal_verb",
+    "example": "I'll follow up with you next week about the proposal.",
+    "exampleDe": "Ich melde mich nächste Woche wegen des Vorschlags noch mal bei dir.",
+    "cloze": "follow up",
+    "usage": "follow up (on/with sth/sb)",
+    "note": "Das Nomen: a follow-up = Nachfassen, Folgetermin."
+  },
+  {
+    "id": "phr-stick-around",
+    "english": "to stick around",
+    "german": "in der Nähe bleiben, dableiben",
+    "pos": "phrasal_verb",
+    "example": "Can you stick around after the meeting? I need your input.",
+    "exampleDe": "Kannst du nach dem Meeting noch bleiben? Ich brauche deine Meinung.",
+    "cloze": "stick around",
+    "usage": "stick around (ohne Objekt)",
+    "note": "Umgangssprachlich."
+  },
+  {
+    "id": "phr-chill-out",
+    "english": "to chill out",
+    "german": "entspannen, sich beruhigen",
+    "pos": "phrasal_verb",
+    "example": "After the exam, we just chilled out on the sofa all day.",
+    "exampleDe": "Nach der Prüfung haben wir den ganzen Tag einfach auf dem Sofa gechillt.",
+    "cloze": "chilled out",
+    "usage": "chill out (ohne Objekt)",
+    "note": "Sehr umgangssprachlich. 'Chill out!' = Reg dich ab!"
+  },
+  {
+    "id": "phr-come-along",
+    "english": "to come along",
+    "german": "mitkommen; vorankommen",
+    "pos": "phrasal_verb",
+    "example": "We're going to the beach. Do you want to come along?",
+    "exampleDe": "Wir fahren an den Strand. Willst du mitkommen?",
+    "cloze": "come along",
+    "usage": "come along (with sb)",
+    "note": "Auch: 'How's the project coming along?' = Wie läuft das Projekt?"
+  },
+  {
+    "id": "phr-come-on",
+    "english": "to come on",
+    "german": "komm schon; los",
+    "pos": "phrasal_verb",
+    "example": "Come on, we'll be late if we don't leave now!",
+    "exampleDe": "Los jetzt, wir kommen zu spät, wenn wir nicht sofort gehen!",
+    "cloze": "Come on",
+    "usage": "come on! (Aufforderung)",
+    "note": "Auch: Come on! = Ach komm!, Das meinst du nicht ernst."
+  },
+  {
+    "id": "phr-give-away",
+    "english": "to give away",
+    "german": "verschenken; verraten",
+    "pos": "phrasal_verb",
+    "example": "We're giving away our old sofa if anyone wants it.",
+    "exampleDe": "Wir verschenken unser altes Sofa, falls es jemand will.",
+    "cloze": "giving away",
+    "usage": "give sth away / give away sth (trennbar)",
+    "note": "'Give away a secret' = ein Geheimnis verraten."
+  },
+  {
+    "id": "phr-lie-down",
+    "english": "to lie down",
+    "german": "sich hinlegen",
+    "pos": "phrasal_verb",
+    "example": "I have a headache, I'm going to lie down for a bit.",
+    "exampleDe": "Ich habe Kopfschmerzen, ich lege mich ein bisschen hin.",
+    "cloze": "lie down",
+    "usage": "lie down (ohne Objekt)",
+    "note": "Nicht mit 'lay' (legen) verwechseln."
+  },
+  {
+    "id": "phr-hold-up",
+    "english": "to hold up",
+    "german": "aufhalten, verzögern",
+    "pos": "phrasal_verb",
+    "example": "Sorry I'm late, I got held up in traffic.",
+    "exampleDe": "Entschuldige die Verspätung, ich bin im Verkehr aufgehalten worden.",
+    "cloze": "held up",
+    "usage": "hold sb/sth up / be held up",
+    "note": "Das Nomen: a hold-up = Verzögerung (oder Überfall)."
+  },
+  {
+    "id": "phr-switch-on",
+    "english": "to switch on",
+    "german": "anschalten, einschalten",
+    "pos": "phrasal_verb",
+    "example": "Can you switch the heating on? I'm freezing.",
+    "exampleDe": "Kannst du die Heizung anmachen? Mir ist eiskalt.",
+    "cloze": "switch the heating on",
+    "usage": "switch sth on / switch on sth (trennbar)"
+  },
+  {
+    "id": "phr-wrap-up",
+    "english": "to wrap up",
+    "german": "abschließen, zum Ende bringen; einpacken",
+    "pos": "phrasal_verb",
+    "example": "Let's wrap up the meeting, we've run out of time.",
+    "exampleDe": "Lasst uns das Meeting abschließen, wir haben keine Zeit mehr.",
+    "cloze": "wrap up",
+    "usage": "wrap up sth / wrap sth up (trennbar)",
+    "collocations": [
+      "wrap up warm – sich warm einpacken"
+    ]
+  },
+  {
+    "id": "phr-open-up",
+    "english": "to open up",
+    "german": "sich öffnen; aufschließen",
+    "pos": "phrasal_verb",
+    "example": "It took him a while to open up about his problems.",
+    "exampleDe": "Es hat eine Weile gedauert, bis er sich über seine Probleme geöffnet hat.",
+    "cloze": "open up",
+    "usage": "open up (to sb / about sth)",
+    "note": "Auch: 'The shop opens up at nine.' = Der Laden macht um neun auf."
+  },
+  {
+    "id": "phr-clean-up",
+    "english": "to clean up",
+    "german": "aufräumen, sauber machen",
+    "pos": "phrasal_verb",
+    "example": "Who's going to clean up after the party?",
+    "exampleDe": "Wer räumt nach der Party auf?",
+    "cloze": "clean up",
+    "usage": "clean up / clean sth up (trennbar)"
+  },
+  {
+    "id": "phr-pop-in",
+    "english": "to pop in",
+    "german": "kurz reinschauen",
+    "pos": "phrasal_verb",
+    "example": "I'll pop in and say hello on my way home.",
+    "exampleDe": "Ich schaue auf dem Heimweg kurz rein und sage Hallo.",
+    "cloze": "pop in",
+    "usage": "pop in (to + Ort / for + Zeit)",
+    "note": "Vor allem britisch, sehr locker."
+  },
+  {
+    "id": "phr-take-after",
+    "english": "to take after",
+    "german": "ähneln, nach jemandem kommen",
+    "pos": "phrasal_verb",
+    "example": "You really take after your mother, don't you?",
+    "exampleDe": "Du kommst wirklich nach deiner Mutter, oder?",
+    "cloze": "take after",
+    "usage": "take after sb (nicht trennbar)",
+    "note": "Nur bei Verwandten, im Charakter oder Aussehen."
+  }
+]

@@ -1,0 +1,1656 @@
+[
+  {
+    "id": "col-make-a-decision",
+    "english": "to make a decision",
+    "german": "eine Entscheidung treffen",
+    "pos": "collocation",
+    "example": "We need to make a decision by Friday.",
+    "exampleDe": "Wir müssen bis Freitag eine Entscheidung treffen.",
+    "cloze": "make",
+    "usage": "nicht: take/do a decision"
+  },
+  {
+    "id": "col-make-a-mistake",
+    "english": "to make a mistake",
+    "german": "einen Fehler machen",
+    "pos": "collocation",
+    "example": "Don't worry about it – everyone makes mistakes.",
+    "exampleDe": "Mach dir keinen Kopf – Fehler macht jeder.",
+    "cloze": "makes",
+    "usage": "nicht: do a mistake"
+  },
+  {
+    "id": "col-make-progress",
+    "english": "to make progress",
+    "german": "Fortschritte machen",
+    "pos": "collocation",
+    "example": "She's made a lot of progress since January.",
+    "exampleDe": "Sie hat seit Januar viele Fortschritte gemacht.",
+    "cloze": "made",
+    "note": "'progress' ist unzählbar: nicht 'progresses'."
+  },
+  {
+    "id": "col-make-money",
+    "english": "to make money",
+    "german": "Geld verdienen",
+    "pos": "collocation",
+    "example": "You won't make much money in that job.",
+    "exampleDe": "In dem Job verdienst du nicht viel Geld.",
+    "cloze": "make",
+    "note": "Fürs Gehalt sagt man auch 'earn': 'How much do you earn?'"
+  },
+  {
+    "id": "col-make-an-effort",
+    "english": "to make an effort",
+    "german": "sich Mühe geben",
+    "pos": "collocation",
+    "example": "He really made an effort to be friendly.",
+    "exampleDe": "Er hat sich wirklich bemüht, freundlich zu sein.",
+    "cloze": "made"
+  },
+  {
+    "id": "col-make-a-phone-call",
+    "english": "to make a phone call",
+    "german": "telefonieren, einen Anruf machen",
+    "pos": "collocation",
+    "example": "Can I make a quick phone call before we leave?",
+    "exampleDe": "Kann ich kurz telefonieren, bevor wir gehen?",
+    "cloze": "make",
+    "note": "Im Englischen: 'make a call', nicht 'do a call'."
+  },
+  {
+    "id": "col-do-the-dishes",
+    "english": "to do the dishes",
+    "german": "das Geschirr spülen",
+    "pos": "collocation",
+    "example": "Who's doing the dishes tonight?",
+    "exampleDe": "Wer spült heute Abend das Geschirr?",
+    "cloze": "doing",
+    "note": "Im UK auch: 'do the washing-up'."
+  },
+  {
+    "id": "col-do-someone-a-favour",
+    "english": "to do someone a favour",
+    "german": "jemandem einen Gefallen tun",
+    "pos": "collocation",
+    "example": "Do me a favour and turn the music down a bit.",
+    "exampleDe": "Tu mir einen Gefallen und mach die Musik ein bisschen leiser.",
+    "cloze": "Do",
+    "note": "US: 'favor'."
+  },
+  {
+    "id": "col-do-your-best",
+    "english": "to do your best",
+    "german": "sein Bestes geben",
+    "pos": "collocation",
+    "example": "Just do your best – that's all anyone can ask.",
+    "exampleDe": "Gib einfach dein Bestes, mehr kann niemand verlangen.",
+    "cloze": "do"
+  },
+  {
+    "id": "col-do-business",
+    "english": "to do business",
+    "german": "Geschäfte machen",
+    "pos": "collocation",
+    "example": "They've been doing business with us for years.",
+    "exampleDe": "Sie machen schon seit Jahren Geschäfte mit uns.",
+    "cloze": "doing"
+  },
+  {
+    "id": "col-make-a-suggestion",
+    "english": "to make a suggestion",
+    "german": "einen Vorschlag machen",
+    "pos": "collocation",
+    "example": "Can I make a suggestion? Let's start earlier.",
+    "exampleDe": "Darf ich einen Vorschlag machen? Fangen wir früher an.",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-an-appointment",
+    "english": "to make an appointment",
+    "german": "einen Termin vereinbaren",
+    "pos": "collocation",
+    "example": "I'd like to make an appointment for next week.",
+    "exampleDe": "Ich möchte gern einen Termin für nächste Woche vereinbaren.",
+    "cloze": "make",
+    "note": "Beim Arzt/Friseur. Geschäftlich eher 'schedule a meeting'."
+  },
+  {
+    "id": "col-make-a-reservation",
+    "english": "to make a reservation",
+    "german": "reservieren, einen Tisch buchen",
+    "pos": "collocation",
+    "example": "Have you made a reservation for tonight?",
+    "exampleDe": "Haben Sie für heute Abend reserviert?",
+    "cloze": "made",
+    "note": "UK auch: 'book a table'."
+  },
+  {
+    "id": "col-make-sense",
+    "english": "to make sense",
+    "german": "Sinn ergeben",
+    "pos": "collocation",
+    "example": "That doesn't make any sense to me.",
+    "exampleDe": "Das ergibt für mich keinen Sinn.",
+    "cloze": "make",
+    "usage": "nicht: have sense"
+  },
+  {
+    "id": "col-make-a-difference",
+    "english": "to make a difference",
+    "german": "einen Unterschied machen",
+    "pos": "collocation",
+    "example": "One small change can make a big difference.",
+    "exampleDe": "Eine kleine Änderung kann einen großen Unterschied machen.",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-a-living",
+    "english": "to make a living",
+    "german": "seinen Lebensunterhalt verdienen",
+    "pos": "collocation",
+    "example": "How does she make a living as a painter?",
+    "exampleDe": "Wie verdient sie als Malerin ihren Lebensunterhalt?",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-a-fuss",
+    "english": "to make a fuss",
+    "german": "Theater machen, viel Aufhebens machen",
+    "pos": "collocation",
+    "example": "Please don't make a fuss, it's only a scratch.",
+    "exampleDe": "Mach bitte kein Theater, es ist nur ein Kratzer.",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-friends",
+    "english": "to make friends",
+    "german": "Freunde finden, Freundschaften schließen",
+    "pos": "collocation",
+    "example": "It took him a while to make friends at the new school.",
+    "exampleDe": "Es hat eine Weile gedauert, bis er an der neuen Schule Freunde gefunden hat.",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-a-complaint",
+    "english": "to make a complaint",
+    "german": "sich beschweren, eine Beschwerde einreichen",
+    "pos": "collocation",
+    "example": "I'd like to make a complaint about the noise.",
+    "exampleDe": "Ich möchte mich über den Lärm beschweren.",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-a-promise",
+    "english": "to make a promise",
+    "german": "ein Versprechen geben",
+    "pos": "collocation",
+    "example": "Don't make a promise you can't keep.",
+    "exampleDe": "Versprich nichts, was du nicht halten kannst.",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-an-offer",
+    "english": "to make an offer",
+    "german": "ein Angebot machen",
+    "pos": "collocation",
+    "example": "They made us an offer we couldn't refuse.",
+    "exampleDe": "Sie haben uns ein Angebot gemacht, das wir nicht ablehnen konnten.",
+    "cloze": "made"
+  },
+  {
+    "id": "col-make-a-point",
+    "english": "to make a point",
+    "german": "ein Argument anbringen, einen Punkt ansprechen",
+    "pos": "collocation",
+    "example": "She made a good point about the budget.",
+    "exampleDe": "Sie hat zum Budget einen wichtigen Punkt angesprochen.",
+    "cloze": "made"
+  },
+  {
+    "id": "col-make-room",
+    "english": "to make room",
+    "german": "Platz machen",
+    "pos": "collocation",
+    "example": "Can you move your bag and make room for one more?",
+    "exampleDe": "Kannst du deine Tasche wegnehmen und Platz für noch jemanden machen?",
+    "cloze": "make"
+  },
+  {
+    "id": "col-make-the-bed",
+    "english": "to make the bed",
+    "german": "das Bett machen",
+    "pos": "collocation",
+    "example": "Kids, make your beds before breakfast.",
+    "exampleDe": "Kinder, macht vor dem Frühstück eure Betten.",
+    "cloze": "make",
+    "note": "Aber: 'do the laundry', 'do the housework'."
+  },
+  {
+    "id": "col-do-the-laundry",
+    "english": "to do the laundry",
+    "german": "Wäsche waschen",
+    "pos": "collocation",
+    "example": "I still have to do the laundry tonight.",
+    "exampleDe": "Ich muss heute Abend noch Wäsche waschen.",
+    "cloze": "do"
+  },
+  {
+    "id": "col-do-homework",
+    "english": "to do homework",
+    "german": "Hausaufgaben machen",
+    "pos": "collocation",
+    "example": "Have you done your homework yet?",
+    "exampleDe": "Hast du schon deine Hausaufgaben gemacht?",
+    "cloze": "done",
+    "note": "'homework' ist unzählbar: nicht 'homeworks'."
+  },
+  {
+    "id": "col-do-the-shopping",
+    "english": "to do the shopping",
+    "german": "einkaufen",
+    "pos": "collocation",
+    "example": "I'll do the shopping on my way home.",
+    "exampleDe": "Ich gehe auf dem Heimweg einkaufen.",
+    "cloze": "do",
+    "note": "US eher 'go grocery shopping'."
+  },
+  {
+    "id": "col-do-the-cooking",
+    "english": "to do the cooking",
+    "german": "kochen (zuständig sein)",
+    "pos": "collocation",
+    "example": "My husband does most of the cooking.",
+    "exampleDe": "Mein Mann kocht meistens.",
+    "cloze": "does"
+  },
+  {
+    "id": "col-do-damage",
+    "english": "to do damage",
+    "german": "Schaden anrichten",
+    "pos": "collocation",
+    "example": "The storm did a lot of damage to the roof.",
+    "exampleDe": "Der Sturm hat am Dach großen Schaden angerichtet.",
+    "cloze": "did"
+  },
+  {
+    "id": "col-do-good",
+    "english": "to do good",
+    "german": "Gutes tun, nützen",
+    "pos": "collocation",
+    "example": "A short walk will do you good.",
+    "exampleDe": "Ein kurzer Spaziergang wird dir guttun.",
+    "cloze": "do"
+  },
+  {
+    "id": "col-do-a-course",
+    "english": "to do a course",
+    "german": "einen Kurs machen",
+    "pos": "collocation",
+    "example": "She's doing an evening course in photography.",
+    "exampleDe": "Sie macht einen Abendkurs in Fotografie.",
+    "cloze": "doing"
+  },
+  {
+    "id": "col-do-research",
+    "english": "to do research",
+    "german": "recherchieren, forschen",
+    "pos": "collocation",
+    "example": "Do some research before you book anything.",
+    "exampleDe": "Recherchier erst ein bisschen, bevor du etwas buchst.",
+    "cloze": "Do",
+    "note": "'research' ist unzählbar."
+  },
+  {
+    "id": "col-do-a-job",
+    "english": "to do a job",
+    "german": "eine Arbeit erledigen, (gute) Arbeit leisten",
+    "pos": "collocation",
+    "example": "He did a great job on the website.",
+    "exampleDe": "Er hat bei der Website tolle Arbeit geleistet.",
+    "cloze": "did"
+  },
+  {
+    "id": "col-do-exercise",
+    "english": "to do exercise",
+    "german": "Sport treiben",
+    "pos": "collocation",
+    "example": "I try to do some exercise every morning.",
+    "exampleDe": "Ich versuche, jeden Morgen etwas Sport zu machen.",
+    "cloze": "do",
+    "note": "'exercise' ist hier unzählbar. Für 'Sport machen' sagt man meist 'exercise' oder 'work out' – nicht 'make sport'."
+  },
+  {
+    "id": "col-take-a-break",
+    "english": "to take a break",
+    "german": "eine Pause machen",
+    "pos": "collocation",
+    "example": "Let's take a break and grab a coffee.",
+    "exampleDe": "Machen wir eine Pause und holen uns einen Kaffee.",
+    "cloze": "take",
+    "note": "UK auch: 'have a break'."
+  },
+  {
+    "id": "col-take-a-seat",
+    "english": "to take a seat",
+    "german": "Platz nehmen",
+    "pos": "collocation",
+    "example": "Please take a seat. The doctor will be right with you.",
+    "exampleDe": "Bitte nehmen Sie Platz. Der Arzt kommt gleich.",
+    "cloze": "take",
+    "note": "Höflich; auch 'have a seat'."
+  },
+  {
+    "id": "col-take-a-photo",
+    "english": "to take a photo",
+    "german": "ein Foto machen",
+    "pos": "collocation",
+    "example": "Could you take a photo of us, please?",
+    "exampleDe": "Könnten Sie bitte ein Foto von uns machen?",
+    "cloze": "take",
+    "usage": "nicht: make a photo"
+  },
+  {
+    "id": "col-take-a-shower",
+    "english": "to take a shower",
+    "german": "duschen",
+    "pos": "collocation",
+    "example": "He takes a shower every morning before work.",
+    "exampleDe": "Er duscht jeden Morgen vor der Arbeit.",
+    "cloze": "takes",
+    "note": "UK eher 'have a shower'."
+  },
+  {
+    "id": "col-take-place",
+    "english": "to take place",
+    "german": "stattfinden",
+    "pos": "collocation",
+    "example": "The wedding will take place in September.",
+    "exampleDe": "Die Hochzeit findet im September statt.",
+    "cloze": "take",
+    "note": "Kein Passiv: nicht 'is taken place'."
+  },
+  {
+    "id": "col-take-advantage-of",
+    "english": "to take advantage of",
+    "german": "ausnutzen, nutzen",
+    "pos": "collocation",
+    "example": "You should take advantage of the free trial.",
+    "exampleDe": "Du solltest die kostenlose Testphase nutzen.",
+    "cloze": "take",
+    "note": "Mit Personen als Objekt: negativ (ausnutzen)."
+  },
+  {
+    "id": "col-take-a-look",
+    "english": "to take a look",
+    "german": "einen Blick darauf werfen",
+    "pos": "collocation",
+    "example": "Can you take a look at my CV?",
+    "exampleDe": "Kannst du mal einen Blick auf meinen Lebenslauf werfen?",
+    "cloze": "take"
+  },
+  {
+    "id": "col-take-a-chance",
+    "english": "to take a chance",
+    "german": "ein Risiko eingehen, es riskieren",
+    "pos": "collocation",
+    "example": "Sometimes you just have to take a chance.",
+    "exampleDe": "Manchmal muss man einfach etwas riskieren.",
+    "cloze": "take"
+  },
+  {
+    "id": "col-take-a-risk",
+    "english": "to take a risk",
+    "german": "ein Risiko eingehen",
+    "pos": "collocation",
+    "example": "She took a big risk when she quit her job.",
+    "exampleDe": "Sie ist ein großes Risiko eingegangen, als sie ihren Job gekündigt hat.",
+    "cloze": "took"
+  },
+  {
+    "id": "col-take-a-bath",
+    "english": "to take a bath",
+    "german": "ein Bad nehmen",
+    "pos": "collocation",
+    "example": "I'd love to take a long bath tonight.",
+    "exampleDe": "Ich würde heute Abend gern lange baden.",
+    "cloze": "take",
+    "note": "UK: 'have a bath'."
+  },
+  {
+    "id": "col-take-notes",
+    "english": "to take notes",
+    "german": "sich Notizen machen",
+    "pos": "collocation",
+    "example": "Do you mind if I take notes during the call?",
+    "exampleDe": "Stört es Sie, wenn ich während des Gesprächs mitschreibe?",
+    "cloze": "take",
+    "usage": "nicht: make notes"
+  },
+  {
+    "id": "col-take-a-test",
+    "english": "to take a test",
+    "german": "eine Prüfung ablegen, einen Test machen",
+    "pos": "collocation",
+    "example": "She's taking her driving test on Monday.",
+    "exampleDe": "Sie macht am Montag ihre Fahrprüfung.",
+    "cloze": "taking",
+    "note": "UK auch: 'sit an exam'."
+  },
+  {
+    "id": "col-take-time",
+    "english": "to take time",
+    "german": "Zeit brauchen",
+    "pos": "collocation",
+    "example": "Learning a language takes time.",
+    "exampleDe": "Eine Sprache zu lernen braucht Zeit.",
+    "cloze": "takes"
+  },
+  {
+    "id": "col-take-a-nap",
+    "english": "to take a nap",
+    "german": "ein Nickerchen machen",
+    "pos": "collocation",
+    "example": "I'm going to take a quick nap before dinner.",
+    "exampleDe": "Ich mache vor dem Essen schnell ein Nickerchen.",
+    "cloze": "take",
+    "note": "Auch: 'have a nap'."
+  },
+  {
+    "id": "col-take-a-walk",
+    "english": "to take a walk",
+    "german": "einen Spaziergang machen",
+    "pos": "collocation",
+    "example": "They took a walk along the river after lunch.",
+    "exampleDe": "Nach dem Mittagessen machten sie einen Spaziergang am Fluss.",
+    "cloze": "took",
+    "note": "Noch häufiger: 'go for a walk'."
+  },
+  {
+    "id": "col-take-a-trip",
+    "english": "to take a trip",
+    "german": "eine Reise machen, einen Ausflug machen",
+    "pos": "collocation",
+    "example": "We're taking a trip to Scotland next month.",
+    "exampleDe": "Wir machen nächsten Monat eine Reise nach Schottland.",
+    "cloze": "taking"
+  },
+  {
+    "id": "col-take-a-day-off",
+    "english": "to take a day off",
+    "german": "sich einen Tag freinehmen",
+    "pos": "collocation",
+    "example": "I'm taking Friday off to run some errands.",
+    "exampleDe": "Ich nehme mir Freitag frei, um ein paar Erledigungen zu machen.",
+    "cloze": "taking"
+  },
+  {
+    "id": "col-take-responsibility",
+    "english": "to take responsibility",
+    "german": "Verantwortung übernehmen",
+    "pos": "collocation",
+    "example": "Somebody has to take responsibility for this mess.",
+    "exampleDe": "Jemand muss für dieses Chaos die Verantwortung übernehmen.",
+    "cloze": "take"
+  },
+  {
+    "id": "col-take-into-account",
+    "english": "to take into account",
+    "german": "berücksichtigen",
+    "pos": "collocation",
+    "example": "You have to take the traffic into account.",
+    "exampleDe": "Du musst den Verkehr mit einkalkulieren.",
+    "cloze": "take"
+  },
+  {
+    "id": "col-take-part-in",
+    "english": "to take part in",
+    "german": "teilnehmen an",
+    "pos": "collocation",
+    "example": "Over a hundred people took part in the race.",
+    "exampleDe": "Über hundert Leute nahmen an dem Rennen teil.",
+    "cloze": "took"
+  },
+  {
+    "id": "col-take-a-guess",
+    "english": "to take a guess",
+    "german": "raten, eine Schätzung wagen",
+    "pos": "collocation",
+    "example": "Go on, take a guess. How old is he?",
+    "exampleDe": "Na los, rate mal. Wie alt ist er?",
+    "cloze": "take",
+    "note": "Auch: 'have a guess' (UK)."
+  },
+  {
+    "id": "col-take-the-bus",
+    "english": "to take the bus",
+    "german": "den Bus nehmen",
+    "pos": "collocation",
+    "example": "I usually take the bus to work.",
+    "exampleDe": "Ich nehme normalerweise den Bus zur Arbeit.",
+    "cloze": "take",
+    "note": "Auch: 'go by bus'."
+  },
+  {
+    "id": "col-take-medicine",
+    "english": "to take medicine",
+    "german": "Medikamente (ein)nehmen",
+    "pos": "collocation",
+    "example": "You should take this medicine twice a day.",
+    "exampleDe": "Sie sollten das Medikament zweimal täglich einnehmen.",
+    "cloze": "take",
+    "usage": "nicht: eat/drink medicine"
+  },
+  {
+    "id": "col-have-a-look",
+    "english": "to have a look",
+    "german": "nachsehen, einen Blick werfen",
+    "pos": "collocation",
+    "example": "Let me have a look at your phone.",
+    "exampleDe": "Lass mich mal einen Blick auf dein Handy werfen.",
+    "cloze": "have",
+    "note": "Eher UK; US: 'take a look'.",
+    "variant": "UK"
+  },
+  {
+    "id": "col-have-fun",
+    "english": "to have fun",
+    "german": "Spaß haben",
+    "pos": "collocation",
+    "example": "Have fun at the party tonight!",
+    "exampleDe": "Viel Spaß auf der Party heute Abend!",
+    "cloze": "Have"
+  },
+  {
+    "id": "col-have-a-go",
+    "english": "to have a go",
+    "german": "es versuchen",
+    "pos": "collocation",
+    "example": "That looks fun – can I have a go?",
+    "exampleDe": "Das sieht lustig aus – darf ich auch mal?",
+    "cloze": "have",
+    "note": "US: 'give it a try'.",
+    "variant": "UK"
+  },
+  {
+    "id": "col-have-lunch",
+    "english": "to have lunch",
+    "german": "zu Mittag essen",
+    "pos": "collocation",
+    "example": "What time do you usually have lunch?",
+    "exampleDe": "Um wie viel Uhr isst du normalerweise zu Mittag?",
+    "cloze": "have",
+    "note": "Ohne Artikel."
+  },
+  {
+    "id": "col-have-a-drink",
+    "english": "to have a drink",
+    "german": "etwas trinken (gehen)",
+    "pos": "collocation",
+    "example": "Shall we have a drink after work?",
+    "exampleDe": "Sollen wir nach der Arbeit was trinken gehen?",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-a-good-time",
+    "english": "to have a good time",
+    "german": "sich gut amüsieren, eine schöne Zeit haben",
+    "pos": "collocation",
+    "example": "We had a really good time at your place.",
+    "exampleDe": "Es war wirklich schön bei euch.",
+    "cloze": "had"
+  },
+  {
+    "id": "col-have-a-chat",
+    "english": "to have a chat",
+    "german": "sich unterhalten, plaudern",
+    "pos": "collocation",
+    "example": "I had a nice chat with your sister yesterday.",
+    "exampleDe": "Ich habe mich gestern nett mit deiner Schwester unterhalten.",
+    "cloze": "had"
+  },
+  {
+    "id": "col-have-a-baby",
+    "english": "to have a baby",
+    "german": "ein Baby bekommen",
+    "pos": "collocation",
+    "example": "They're having a baby in the spring.",
+    "exampleDe": "Sie bekommen im Frühling ein Baby.",
+    "cloze": "having"
+  },
+  {
+    "id": "col-have-a-cold",
+    "english": "to have a cold",
+    "german": "erkältet sein",
+    "pos": "collocation",
+    "example": "I think I have a cold. My throat really hurts.",
+    "exampleDe": "Ich glaube, ich bin erkältet. Mein Hals tut richtig weh.",
+    "cloze": "have",
+    "note": "Anstecken: 'catch a cold'; krank sein: 'have a cold'."
+  },
+  {
+    "id": "col-have-a-headache",
+    "english": "to have a headache",
+    "german": "Kopfschmerzen haben",
+    "pos": "collocation",
+    "example": "She's had a headache since lunchtime.",
+    "exampleDe": "Sie hat seit dem Mittag Kopfschmerzen.",
+    "cloze": "had",
+    "note": "Mit Artikel: 'a headache'."
+  },
+  {
+    "id": "col-have-a-rest",
+    "english": "to have a rest",
+    "german": "sich ausruhen",
+    "pos": "collocation",
+    "example": "You look tired. Why don't you have a rest?",
+    "exampleDe": "Du siehst müde aus. Ruh dich doch mal aus.",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-a-word",
+    "english": "to have a word",
+    "german": "kurz miteinander sprechen",
+    "pos": "collocation",
+    "example": "Can I have a word with you for a second?",
+    "exampleDe": "Kann ich dich kurz sprechen?",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-an-idea",
+    "english": "to have an idea",
+    "german": "eine Idee haben",
+    "pos": "collocation",
+    "example": "Wait, I have an idea – let's ask Tom.",
+    "exampleDe": "Warte, ich habe eine Idee – fragen wir Tom.",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-a-meeting",
+    "english": "to have a meeting",
+    "german": "eine Besprechung haben",
+    "pos": "collocation",
+    "example": "I have a meeting with the client at ten.",
+    "exampleDe": "Ich habe um zehn eine Besprechung mit dem Kunden.",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-breakfast",
+    "english": "to have breakfast",
+    "german": "frühstücken",
+    "pos": "collocation",
+    "example": "We had breakfast on the balcony this morning.",
+    "exampleDe": "Wir haben heute Morgen auf dem Balkon gefrühstückt.",
+    "cloze": "had",
+    "note": "Ohne Artikel."
+  },
+  {
+    "id": "col-have-a-problem",
+    "english": "to have a problem",
+    "german": "ein Problem haben",
+    "pos": "collocation",
+    "example": "Is anyone else having a problem with the Wi-Fi?",
+    "exampleDe": "Hat sonst noch jemand ein Problem mit dem WLAN?",
+    "cloze": "having"
+  },
+  {
+    "id": "col-have-a-question",
+    "english": "to have a question",
+    "german": "eine Frage haben",
+    "pos": "collocation",
+    "example": "Does anyone have a question before we finish?",
+    "exampleDe": "Hat jemand noch eine Frage, bevor wir Schluss machen?",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-a-haircut",
+    "english": "to have a haircut",
+    "german": "sich die Haare schneiden lassen",
+    "pos": "collocation",
+    "example": "I'm having a haircut on Saturday.",
+    "exampleDe": "Ich lasse mir am Samstag die Haare schneiden.",
+    "cloze": "having",
+    "note": "'get a haircut' ist ebenfalls üblich."
+  },
+  {
+    "id": "col-have-trouble",
+    "english": "to have trouble",
+    "german": "Schwierigkeiten haben",
+    "pos": "collocation",
+    "example": "I'm having trouble finding the address.",
+    "exampleDe": "Ich habe Schwierigkeiten, die Adresse zu finden.",
+    "cloze": "having",
+    "note": "Danach folgt '-ing': 'trouble finding'."
+  },
+  {
+    "id": "col-have-an-accident",
+    "english": "to have an accident",
+    "german": "einen Unfall haben",
+    "pos": "collocation",
+    "example": "He had an accident on the way home.",
+    "exampleDe": "Er hatte auf dem Heimweg einen Unfall.",
+    "cloze": "had"
+  },
+  {
+    "id": "col-have-a-day-off",
+    "english": "to have a day off",
+    "german": "einen freien Tag haben",
+    "pos": "collocation",
+    "example": "Do you have a day off this week?",
+    "exampleDe": "Hast du diese Woche einen freien Tag?",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-a-good-trip",
+    "english": "to have a safe trip",
+    "german": "eine gute Reise haben",
+    "pos": "collocation",
+    "example": "Have a safe trip and text me when you land.",
+    "exampleDe": "Gute Reise, und schreib mir, wenn du gelandet bist.",
+    "cloze": "Have"
+  },
+  {
+    "id": "col-have-a-chance",
+    "english": "to have a chance",
+    "german": "eine Chance haben",
+    "pos": "collocation",
+    "example": "Do you think we have a chance of winning?",
+    "exampleDe": "Glaubst du, wir haben eine Chance zu gewinnen?",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-a-feeling",
+    "english": "to have a feeling",
+    "german": "das Gefühl haben",
+    "pos": "collocation",
+    "example": "I have a feeling it's going to rain.",
+    "exampleDe": "Ich habe das Gefühl, dass es regnen wird.",
+    "cloze": "have"
+  },
+  {
+    "id": "col-have-something-in-common",
+    "english": "to have something in common",
+    "german": "etwas gemeinsam haben",
+    "pos": "collocation",
+    "example": "We don't have much in common, to be honest.",
+    "exampleDe": "Wir haben ehrlich gesagt nicht viel gemeinsam.",
+    "cloze": "have"
+  },
+  {
+    "id": "col-get-ready",
+    "english": "to get ready",
+    "german": "sich fertig machen",
+    "pos": "collocation",
+    "example": "Hurry up and get ready, the taxi's here.",
+    "exampleDe": "Beeil dich und mach dich fertig, das Taxi ist da.",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-lost",
+    "english": "to get lost",
+    "german": "sich verlaufen, sich verirren",
+    "pos": "collocation",
+    "example": "We got lost on the way to the hotel.",
+    "exampleDe": "Wir haben uns auf dem Weg zum Hotel verlaufen.",
+    "cloze": "got",
+    "note": "'Get lost!' heißt auch 'Hau ab!' und ist unhöflich."
+  },
+  {
+    "id": "col-get-married",
+    "english": "to get married",
+    "german": "heiraten",
+    "pos": "collocation",
+    "example": "They got married in Italy last summer.",
+    "exampleDe": "Sie haben letzten Sommer in Italien geheiratet.",
+    "cloze": "got",
+    "note": "Meist 'get married (to)', nicht 'marry with'."
+  },
+  {
+    "id": "col-get-used-to",
+    "english": "to get used to",
+    "german": "sich gewöhnen an",
+    "pos": "collocation",
+    "example": "It took me a month to get used to the cold.",
+    "exampleDe": "Ich habe einen Monat gebraucht, um mich an die Kälte zu gewöhnen.",
+    "cloze": "get used to",
+    "note": "Danach '-ing': 'get used to working nights'."
+  },
+  {
+    "id": "col-get-rid-of",
+    "english": "to get rid of",
+    "german": "loswerden",
+    "pos": "collocation",
+    "example": "I need to get rid of all this old stuff.",
+    "exampleDe": "Ich muss all das alte Zeug loswerden.",
+    "cloze": "get rid of"
+  },
+  {
+    "id": "col-get-in-touch",
+    "english": "to get in touch",
+    "german": "sich melden, Kontakt aufnehmen",
+    "pos": "collocation",
+    "example": "Please get in touch if you have any questions.",
+    "exampleDe": "Melden Sie sich bitte, falls Sie Fragen haben.",
+    "cloze": "get in touch"
+  },
+  {
+    "id": "col-get-a-job",
+    "english": "to get a job",
+    "german": "eine Stelle bekommen",
+    "pos": "collocation",
+    "example": "She got a job at a small publishing house.",
+    "exampleDe": "Sie hat eine Stelle bei einem kleinen Verlag bekommen.",
+    "cloze": "got"
+  },
+  {
+    "id": "col-get-a-ticket",
+    "english": "to get a ticket",
+    "german": "eine Karte bekommen",
+    "pos": "collocation",
+    "example": "Did you manage to get tickets for the concert?",
+    "exampleDe": "Hast du es geschafft, Karten für das Konzert zu bekommen?",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-a-taxi",
+    "english": "to get a taxi",
+    "german": "ein Taxi nehmen",
+    "pos": "collocation",
+    "example": "It's late, so let's just get a taxi.",
+    "exampleDe": "Es ist spät, nehmen wir einfach ein Taxi.",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-the-joke",
+    "english": "to get the joke",
+    "german": "den Witz verstehen",
+    "pos": "collocation",
+    "example": "Everyone laughed except me. I didn't get the joke.",
+    "exampleDe": "Alle haben gelacht, nur ich nicht. Ich habe den Witz nicht verstanden.",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-the-point",
+    "english": "to get the point",
+    "german": "verstehen, worauf jemand hinauswill",
+    "pos": "collocation",
+    "example": "I get the point, but I still don't agree.",
+    "exampleDe": "Ich verstehe, worauf du hinauswillst, bin aber trotzdem nicht einverstanden.",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-the-bill",
+    "english": "to get the bill",
+    "german": "die Rechnung verlangen, zahlen",
+    "pos": "collocation",
+    "example": "Let's get the bill and head home.",
+    "exampleDe": "Lass uns zahlen und nach Hause gehen.",
+    "cloze": "get",
+    "note": "US: 'check'.",
+    "variant": "UK"
+  },
+  {
+    "id": "col-get-a-refund",
+    "english": "to get a refund",
+    "german": "Geld zurückbekommen",
+    "pos": "collocation",
+    "example": "You can get a full refund within 30 days.",
+    "exampleDe": "Innerhalb von 30 Tagen bekommen Sie Ihr Geld vollständig zurück.",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-better",
+    "english": "to get better",
+    "german": "besser werden, genesen",
+    "pos": "collocation",
+    "example": "I hope you get better soon.",
+    "exampleDe": "Ich hoffe, es geht dir bald besser.",
+    "cloze": "get"
+  },
+  {
+    "id": "col-get-tired",
+    "english": "to get tired",
+    "german": "müde werden",
+    "pos": "collocation",
+    "example": "I get tired really quickly when it's hot.",
+    "exampleDe": "Wenn es heiß ist, werde ich ganz schnell müde.",
+    "cloze": "get",
+    "note": "'get' + Adjektiv = werden."
+  },
+  {
+    "id": "col-get-angry",
+    "english": "to get angry",
+    "german": "wütend werden",
+    "pos": "collocation",
+    "example": "He gets angry when people are late.",
+    "exampleDe": "Er wird wütend, wenn Leute zu spät kommen.",
+    "cloze": "gets"
+  },
+  {
+    "id": "col-pay-attention",
+    "english": "to pay attention",
+    "german": "aufpassen, Aufmerksamkeit schenken",
+    "pos": "collocation",
+    "example": "Pay attention, this part is important.",
+    "exampleDe": "Pass auf, dieser Teil ist wichtig.",
+    "cloze": "Pay",
+    "note": "nicht: give/make attention"
+  },
+  {
+    "id": "col-pay-a-visit",
+    "english": "to pay a visit",
+    "german": "besuchen, einen Besuch abstatten",
+    "pos": "collocation",
+    "example": "We should pay your grandmother a visit.",
+    "exampleDe": "Wir sollten mal deine Oma besuchen.",
+    "cloze": "pay"
+  },
+  {
+    "id": "col-pay-a-compliment",
+    "english": "to pay someone a compliment",
+    "german": "jemandem ein Kompliment machen",
+    "pos": "collocation",
+    "example": "He paid me a lovely compliment on my talk.",
+    "exampleDe": "Er hat mir für meinen Vortrag ein schönes Kompliment gemacht.",
+    "cloze": "paid"
+  },
+  {
+    "id": "col-pay-in-cash",
+    "english": "to pay in cash",
+    "german": "bar bezahlen",
+    "pos": "collocation",
+    "example": "Do you mind if I pay in cash?",
+    "exampleDe": "Macht es Ihnen etwas aus, wenn ich bar bezahle?",
+    "cloze": "in cash"
+  },
+  {
+    "id": "col-pay-by-card",
+    "english": "to pay by card",
+    "german": "mit Karte bezahlen",
+    "pos": "collocation",
+    "example": "Can I pay by card here?",
+    "exampleDe": "Kann ich hier mit Karte bezahlen?",
+    "cloze": "by card",
+    "note": "'by card', nicht 'with card'."
+  },
+  {
+    "id": "col-pay-the-bill",
+    "english": "to pay the bill",
+    "german": "die Rechnung bezahlen",
+    "pos": "collocation",
+    "example": "I'll pay the bill this time – you got it last time.",
+    "exampleDe": "Diesmal zahle ich – letztes Mal hast du bezahlt.",
+    "cloze": "pay"
+  },
+  {
+    "id": "col-pay-rent",
+    "english": "to pay rent",
+    "german": "Miete zahlen",
+    "pos": "collocation",
+    "example": "She pays rent on the first of every month.",
+    "exampleDe": "Sie zahlt ihre Miete immer am Ersten des Monats.",
+    "cloze": "pays"
+  },
+  {
+    "id": "col-keep-a-secret",
+    "english": "to keep a secret",
+    "german": "ein Geheimnis bewahren",
+    "pos": "collocation",
+    "example": "Can you keep a secret?",
+    "exampleDe": "Kannst du ein Geheimnis für dich behalten?",
+    "cloze": "keep"
+  },
+  {
+    "id": "col-keep-a-promise",
+    "english": "to keep a promise",
+    "german": "ein Versprechen halten",
+    "pos": "collocation",
+    "example": "He always keeps his promises.",
+    "exampleDe": "Er hält seine Versprechen immer.",
+    "cloze": "keeps",
+    "note": "nicht: hold a promise"
+  },
+  {
+    "id": "col-keep-calm",
+    "english": "to keep calm",
+    "german": "ruhig bleiben",
+    "pos": "collocation",
+    "example": "It's hard to keep calm when you're late.",
+    "exampleDe": "Es ist schwer, ruhig zu bleiben, wenn man spät dran ist.",
+    "cloze": "keep",
+    "note": "Im Alltag oft auch 'stay calm'."
+  },
+  {
+    "id": "col-keep-a-diary",
+    "english": "to keep a diary",
+    "german": "ein Tagebuch führen",
+    "pos": "collocation",
+    "example": "She's kept a diary since she was ten.",
+    "exampleDe": "Sie führt ein Tagebuch, seit sie zehn ist.",
+    "cloze": "kept",
+    "note": "nicht: lead a diary (dt. 'führen')."
+  },
+  {
+    "id": "col-keep-score",
+    "english": "to keep score",
+    "german": "mitzählen",
+    "pos": "collocation",
+    "example": "Who's keeping score in this game?",
+    "exampleDe": "Wer zählt bei dem Spiel die Punkte mit?",
+    "cloze": "keeping"
+  },
+  {
+    "id": "col-keep-the-receipt",
+    "english": "to keep the receipt",
+    "german": "den Beleg aufbewahren",
+    "pos": "collocation",
+    "example": "Keep the receipt in case you need to return it.",
+    "exampleDe": "Heb den Kassenbon auf, falls du es zurückgeben willst.",
+    "cloze": "Keep"
+  },
+  {
+    "id": "col-keep-your-word",
+    "english": "to keep your word",
+    "german": "sein Wort halten",
+    "pos": "collocation",
+    "example": "I told her I'd be there, and I always keep my word.",
+    "exampleDe": "Ich habe ihr gesagt, dass ich komme, und ich halte immer mein Wort.",
+    "cloze": "keep"
+  },
+  {
+    "id": "col-save-time",
+    "english": "to save time",
+    "german": "Zeit sparen",
+    "pos": "collocation",
+    "example": "Taking the motorway will save you time.",
+    "exampleDe": "Wenn du die Autobahn nimmst, sparst du Zeit.",
+    "cloze": "save",
+    "note": "'motorway' ist britisch; US: 'highway' oder 'freeway'."
+  },
+  {
+    "id": "col-save-money",
+    "english": "to save money",
+    "german": "Geld sparen",
+    "pos": "collocation",
+    "example": "We're trying to save money for a new car.",
+    "exampleDe": "Wir versuchen, Geld für ein neues Auto zu sparen.",
+    "cloze": "save"
+  },
+  {
+    "id": "col-save-a-seat",
+    "english": "to save a seat",
+    "german": "einen Platz freihalten",
+    "pos": "collocation",
+    "example": "Can you save me a seat near the front?",
+    "exampleDe": "Kannst du mir einen Platz weiter vorn freihalten?",
+    "cloze": "save"
+  },
+  {
+    "id": "col-save-energy",
+    "english": "to save energy",
+    "german": "Energie sparen",
+    "pos": "collocation",
+    "example": "Switching off the lights helps to save energy.",
+    "exampleDe": "Das Licht auszuschalten hilft, Energie zu sparen.",
+    "cloze": "save"
+  },
+  {
+    "id": "col-waste-time",
+    "english": "to waste time",
+    "german": "Zeit verschwenden",
+    "pos": "collocation",
+    "example": "Let's not waste any more time on this.",
+    "exampleDe": "Verschwenden wir nicht noch mehr Zeit damit.",
+    "cloze": "waste"
+  },
+  {
+    "id": "col-waste-money",
+    "english": "to waste money",
+    "german": "Geld verschwenden",
+    "pos": "collocation",
+    "example": "Don't waste your money on cheap shoes – they won't last.",
+    "exampleDe": "Verschwende dein Geld nicht für billige Schuhe – die halten nicht lange.",
+    "cloze": "waste",
+    "note": "Auch sehr geläufig: 'a waste of money'."
+  },
+  {
+    "id": "col-spend-time",
+    "english": "to spend time",
+    "german": "Zeit verbringen",
+    "pos": "collocation",
+    "example": "I'd love to spend more time with my family.",
+    "exampleDe": "Ich würde gern mehr Zeit mit meiner Familie verbringen.",
+    "cloze": "spend",
+    "usage": "nicht: pass time"
+  },
+  {
+    "id": "col-spend-money",
+    "english": "to spend money",
+    "german": "Geld ausgeben",
+    "pos": "collocation",
+    "example": "She spends too much money on clothes.",
+    "exampleDe": "Sie gibt zu viel Geld für Kleidung aus.",
+    "cloze": "spends",
+    "usage": "nicht: give money out"
+  },
+  {
+    "id": "col-catch-a-cold",
+    "english": "to catch a cold",
+    "german": "sich erkälten",
+    "pos": "collocation",
+    "example": "Put a jacket on or you'll catch a cold.",
+    "exampleDe": "Zieh eine Jacke an, sonst erkältest du dich.",
+    "cloze": "catch"
+  },
+  {
+    "id": "col-catch-the-bus",
+    "english": "to catch the bus",
+    "german": "den Bus erwischen",
+    "pos": "collocation",
+    "example": "I have to run to catch the bus.",
+    "exampleDe": "Ich muss rennen, um den Bus zu erwischen.",
+    "cloze": "catch"
+  },
+  {
+    "id": "col-miss-the-train",
+    "english": "to miss the train",
+    "german": "den Zug verpassen",
+    "pos": "collocation",
+    "example": "We missed the last train and had to take a cab.",
+    "exampleDe": "Wir haben den letzten Zug verpasst und mussten ein Taxi nehmen.",
+    "cloze": "missed"
+  },
+  {
+    "id": "col-miss-a-flight",
+    "english": "to miss a flight",
+    "german": "einen Flug verpassen",
+    "pos": "collocation",
+    "example": "If you don't hurry, you'll miss your flight.",
+    "exampleDe": "Wenn du dich nicht beeilst, verpasst du deinen Flug.",
+    "cloze": "miss"
+  },
+  {
+    "id": "col-run-late",
+    "english": "to run late",
+    "german": "sich verspäten, spät dran sein",
+    "pos": "collocation",
+    "example": "The doctor's running about twenty minutes late today.",
+    "exampleDe": "Beim Arzt verzögert sich heute alles um etwa zwanzig Minuten.",
+    "cloze": "running"
+  },
+  {
+    "id": "col-fall-asleep",
+    "english": "to fall asleep",
+    "german": "einschlafen",
+    "pos": "collocation",
+    "example": "I fell asleep on the sofa watching TV.",
+    "exampleDe": "Ich bin vor dem Fernseher auf dem Sofa eingeschlafen.",
+    "cloze": "fell"
+  },
+  {
+    "id": "col-break-the-rules",
+    "english": "to break the rules",
+    "german": "gegen die Regeln verstoßen",
+    "pos": "collocation",
+    "example": "You can't just break the rules because you're in a hurry.",
+    "exampleDe": "Du kannst nicht einfach die Regeln brechen, nur weil du es eilig hast.",
+    "cloze": "break"
+  },
+  {
+    "id": "col-break-the-law",
+    "english": "to break the law",
+    "german": "gegen das Gesetz verstoßen",
+    "pos": "collocation",
+    "example": "He didn't know he was breaking the law.",
+    "exampleDe": "Er wusste nicht, dass er gegen das Gesetz verstößt.",
+    "cloze": "breaking"
+  },
+  {
+    "id": "col-tell-the-truth",
+    "english": "to tell the truth",
+    "german": "die Wahrheit sagen",
+    "pos": "collocation",
+    "example": "Come on, tell the truth – did you eat the last slice?",
+    "exampleDe": "Jetzt sag schon die Wahrheit – hast du das letzte Stück gegessen?",
+    "cloze": "tell",
+    "note": "nicht: say the truth."
+  },
+  {
+    "id": "col-tell-a-joke",
+    "english": "to tell a joke",
+    "german": "einen Witz erzählen",
+    "pos": "collocation",
+    "example": "He always tells jokes when he's nervous.",
+    "exampleDe": "Er erzählt immer Witze, wenn er nervös ist.",
+    "cloze": "tells"
+  },
+  {
+    "id": "col-tell-a-lie",
+    "english": "to tell a lie",
+    "german": "lügen",
+    "pos": "collocation",
+    "example": "She never tells lies, not even small ones.",
+    "exampleDe": "Sie lügt nie, nicht mal kleine Notlügen.",
+    "cloze": "tells"
+  },
+  {
+    "id": "col-tell-a-story",
+    "english": "to tell a story",
+    "german": "eine Geschichte erzählen",
+    "pos": "collocation",
+    "example": "Grandpa loves to tell stories about the war.",
+    "exampleDe": "Opa erzählt gern Geschichten aus dem Krieg.",
+    "cloze": "tell"
+  },
+  {
+    "id": "col-tell-the-time",
+    "english": "to tell the time",
+    "german": "die Uhr lesen",
+    "pos": "collocation",
+    "example": "My son is learning to tell the time.",
+    "exampleDe": "Mein Sohn lernt gerade, die Uhr zu lesen.",
+    "cloze": "tell"
+  },
+  {
+    "id": "col-raise-a-question",
+    "english": "to raise a question",
+    "german": "eine Frage aufwerfen",
+    "pos": "collocation",
+    "example": "That raises a question about the schedule.",
+    "exampleDe": "Das wirft eine Frage zum Zeitplan auf.",
+    "cloze": "raises"
+  },
+  {
+    "id": "col-raise-a-concern",
+    "english": "to raise a concern",
+    "german": "Bedenken äußern",
+    "pos": "collocation",
+    "example": "Several people raised concerns about safety.",
+    "exampleDe": "Mehrere Leute äußerten Bedenken wegen der Sicherheit.",
+    "cloze": "raised"
+  },
+  {
+    "id": "col-reach-an-agreement",
+    "english": "to reach an agreement",
+    "german": "eine Einigung erzielen",
+    "pos": "collocation",
+    "example": "After hours of talks, they finally reached an agreement.",
+    "exampleDe": "Nach stundenlangen Gesprächen erzielten sie endlich eine Einigung.",
+    "cloze": "reached"
+  },
+  {
+    "id": "col-reach-a-conclusion",
+    "english": "to reach a conclusion",
+    "german": "zu einem Schluss kommen",
+    "pos": "collocation",
+    "example": "We reached the same conclusion independently.",
+    "exampleDe": "Wir sind unabhängig voneinander zum selben Schluss gekommen.",
+    "cloze": "reached"
+  },
+  {
+    "id": "col-heavy-traffic",
+    "english": "heavy traffic",
+    "german": "dichter Verkehr",
+    "pos": "collocation",
+    "example": "We got stuck in heavy traffic on the way to the airport.",
+    "exampleDe": "Wir sind auf dem Weg zum Flughafen in dichten Verkehr geraten.",
+    "cloze": "heavy",
+    "usage": "nicht: strong/big traffic"
+  },
+  {
+    "id": "col-heavy-rain",
+    "english": "heavy rain",
+    "german": "starker Regen",
+    "pos": "collocation",
+    "example": "Heavy rain is forecast for the weekend.",
+    "exampleDe": "Für das Wochenende ist starker Regen angesagt.",
+    "cloze": "Heavy",
+    "usage": "nicht: strong rain"
+  },
+  {
+    "id": "col-strong-coffee",
+    "english": "strong coffee",
+    "german": "starker Kaffee",
+    "pos": "collocation",
+    "example": "I need a really strong coffee this morning.",
+    "exampleDe": "Ich brauche heute Morgen einen richtig starken Kaffee.",
+    "cloze": "strong",
+    "note": "Aber: 'heavy smoker', 'heavy drinker'."
+  },
+  {
+    "id": "col-a-quick-question",
+    "english": "a quick question",
+    "german": "eine kurze Frage",
+    "pos": "collocation",
+    "example": "Sorry to bother you, just a quick question.",
+    "exampleDe": "Entschuldige die Störung, nur eine kurze Frage.",
+    "cloze": "quick"
+  },
+  {
+    "id": "col-a-rough-idea",
+    "english": "a rough idea",
+    "german": "eine ungefähre Vorstellung",
+    "pos": "collocation",
+    "example": "Do you have a rough idea how long it'll take?",
+    "exampleDe": "Hast du eine ungefähre Vorstellung, wie lange es dauert?",
+    "cloze": "rough"
+  },
+  {
+    "id": "col-a-big-deal",
+    "english": "a big deal",
+    "german": "eine große Sache",
+    "pos": "collocation",
+    "example": "Getting into that school is a big deal for her.",
+    "exampleDe": "Dass sie an der Schule angenommen wurde, ist eine große Sache für sie.",
+    "cloze": "big"
+  },
+  {
+    "id": "col-a-high-price",
+    "english": "a high price",
+    "german": "ein hoher Preis",
+    "pos": "collocation",
+    "example": "The high price put a lot of people off.",
+    "exampleDe": "Der hohe Preis hat viele abgeschreckt.",
+    "cloze": "high",
+    "usage": "nicht: tall/big price",
+    "note": "Preise sind 'high' oder 'low', nicht 'big' oder 'small'."
+  },
+  {
+    "id": "col-a-low-price",
+    "english": "a low price",
+    "german": "ein niedriger Preis",
+    "pos": "collocation",
+    "example": "They offer great quality at a low price.",
+    "exampleDe": "Sie bieten tolle Qualität zu einem niedrigen Preis.",
+    "cloze": "low"
+  },
+  {
+    "id": "col-at-short-notice",
+    "english": "at short notice",
+    "german": "kurzfristig",
+    "pos": "collocation",
+    "example": "I'm sorry to ask at such short notice.",
+    "exampleDe": "Tut mir leid, dass ich so kurzfristig frage.",
+    "cloze": "short notice"
+  },
+  {
+    "id": "col-on-purpose",
+    "english": "on purpose",
+    "german": "absichtlich",
+    "pos": "collocation",
+    "example": "I didn't do it on purpose, I swear.",
+    "exampleDe": "Ich habe es nicht mit Absicht getan, ich schwöre.",
+    "cloze": "on purpose"
+  },
+  {
+    "id": "col-by-accident",
+    "english": "by accident",
+    "german": "versehentlich, aus Versehen",
+    "pos": "collocation",
+    "example": "I deleted the file by accident.",
+    "exampleDe": "Ich habe die Datei versehentlich gelöscht.",
+    "cloze": "by accident"
+  },
+  {
+    "id": "col-in-advance",
+    "english": "in advance",
+    "german": "im Voraus",
+    "pos": "collocation",
+    "example": "You need to book the tickets in advance.",
+    "exampleDe": "Die Tickets muss man im Voraus buchen.",
+    "cloze": "in advance"
+  },
+  {
+    "id": "col-on-time",
+    "english": "on time",
+    "german": "pünktlich",
+    "pos": "collocation",
+    "example": "The train arrived right on time for once.",
+    "exampleDe": "Der Zug kam ausnahmsweise mal pünktlich an.",
+    "cloze": "on time",
+    "note": "'on time' = pünktlich; 'in time' = rechtzeitig."
+  },
+  {
+    "id": "col-in-time",
+    "english": "in time",
+    "german": "rechtzeitig",
+    "pos": "collocation",
+    "example": "We got to the station just in time.",
+    "exampleDe": "Wir kamen gerade noch rechtzeitig am Bahnhof an.",
+    "cloze": "in time"
+  },
+  {
+    "id": "col-for-free",
+    "english": "for free",
+    "german": "gratis, umsonst",
+    "pos": "collocation",
+    "example": "Kids under five can get in for free.",
+    "exampleDe": "Kinder unter fünf kommen gratis rein.",
+    "cloze": "for free"
+  },
+  {
+    "id": "col-at-the-moment",
+    "english": "at the moment",
+    "german": "im Moment, gerade",
+    "pos": "collocation",
+    "example": "She's in a meeting at the moment.",
+    "exampleDe": "Sie ist im Moment in einer Besprechung.",
+    "cloze": "at the moment"
+  },
+  {
+    "id": "col-in-a-hurry",
+    "english": "in a hurry",
+    "german": "in Eile",
+    "pos": "collocation",
+    "example": "Sorry, I'm in a bit of a hurry.",
+    "exampleDe": "Tut mir leid, ich habe es ein bisschen eilig.",
+    "cloze": "in a bit of a hurry"
+  },
+  {
+    "id": "col-in-a-bad-mood",
+    "english": "in a bad mood",
+    "german": "schlecht gelaunt",
+    "pos": "collocation",
+    "example": "Don't talk to him, he's in a bad mood.",
+    "exampleDe": "Sprich ihn lieber nicht an, er hat schlechte Laune.",
+    "cloze": "in a bad mood"
+  },
+  {
+    "id": "col-in-charge-of",
+    "english": "in charge of",
+    "german": "zuständig für, verantwortlich für",
+    "pos": "collocation",
+    "example": "Who's in charge of the budget?",
+    "exampleDe": "Wer ist für das Budget zuständig?",
+    "cloze": "in charge of"
+  },
+  {
+    "id": "col-on-sale",
+    "english": "on sale",
+    "german": "im Angebot",
+    "pos": "collocation",
+    "example": "Those jackets are on sale this week.",
+    "exampleDe": "Diese Jacken sind diese Woche im Angebot.",
+    "cloze": "on sale",
+    "note": "UK auch: 'in the sale'. Im britischen Englisch heißt 'on sale' oft nur 'erhältlich'."
+  },
+  {
+    "id": "col-on-business",
+    "english": "on business",
+    "german": "geschäftlich",
+    "pos": "collocation",
+    "example": "He's away on business until Thursday.",
+    "exampleDe": "Er ist bis Donnerstag geschäftlich unterwegs.",
+    "cloze": "on business"
+  },
+  {
+    "id": "col-on-holiday",
+    "english": "on holiday",
+    "german": "im Urlaub",
+    "pos": "collocation",
+    "example": "We're going on holiday to Spain in August.",
+    "exampleDe": "Wir fahren im August in den Urlaub nach Spanien.",
+    "cloze": "on holiday",
+    "note": "US: 'on vacation'.",
+    "variant": "UK"
+  },
+  {
+    "id": "col-on-vacation",
+    "english": "on vacation",
+    "german": "im Urlaub",
+    "pos": "collocation",
+    "example": "She's on vacation until the 15th.",
+    "exampleDe": "Sie ist bis zum 15. im Urlaub.",
+    "cloze": "on vacation",
+    "note": "UK: 'on holiday'.",
+    "variant": "US"
+  },
+  {
+    "id": "col-by-car",
+    "english": "by car",
+    "german": "mit dem Auto",
+    "pos": "collocation",
+    "example": "It only takes ten minutes by car.",
+    "exampleDe": "Mit dem Auto sind es nur zehn Minuten.",
+    "cloze": "by car",
+    "note": "Verkehrsmittel ohne Artikel: by car/bus/train."
+  },
+  {
+    "id": "col-at-night",
+    "english": "at night",
+    "german": "nachts",
+    "pos": "collocation",
+    "example": "It gets really cold here at night.",
+    "exampleDe": "Hier wird es nachts richtig kalt.",
+    "cloze": "at night",
+    "note": "Aber: 'in the morning/evening'."
+  },
+  {
+    "id": "col-in-the-morning",
+    "english": "in the morning",
+    "german": "morgens, am Morgen",
+    "pos": "collocation",
+    "example": "I'm much more productive in the morning.",
+    "exampleDe": "Morgens bin ich viel produktiver.",
+    "cloze": "in the morning"
+  },
+  {
+    "id": "col-at-the-weekend",
+    "english": "at the weekend",
+    "german": "am Wochenende",
+    "pos": "collocation",
+    "example": "What are you doing at the weekend?",
+    "exampleDe": "Was machst du am Wochenende?",
+    "cloze": "at the weekend",
+    "note": "US: 'on the weekend'.",
+    "variant": "UK"
+  },
+  {
+    "id": "col-in-the-end",
+    "english": "in the end",
+    "german": "am Ende, schließlich",
+    "pos": "collocation",
+    "example": "In the end, we just ordered pizza.",
+    "exampleDe": "Am Ende haben wir einfach Pizza bestellt.",
+    "cloze": "In the end",
+    "note": "'at the end' = am Ende von etwas (örtlich/zeitlich)."
+  },
+  {
+    "id": "col-at-the-end-of",
+    "english": "at the end of",
+    "german": "am Ende von",
+    "pos": "collocation",
+    "example": "Let's meet up at the end of the month.",
+    "exampleDe": "Treffen wir uns am Ende des Monats.",
+    "cloze": "at the end of"
+  },
+  {
+    "id": "col-in-fact",
+    "english": "in fact",
+    "german": "tatsächlich, in der Tat",
+    "pos": "collocation",
+    "example": "I didn't mind. In fact, I enjoyed it.",
+    "exampleDe": "Es hat mich nicht gestört. Im Gegenteil, es hat mir gefallen.",
+    "cloze": "In fact"
+  },
+  {
+    "id": "col-give-a-lift",
+    "english": "to give someone a lift",
+    "german": "jemanden im Auto mitnehmen",
+    "pos": "collocation",
+    "example": "Can you give me a lift to the station?",
+    "exampleDe": "Kannst du mich zum Bahnhof mitnehmen?",
+    "cloze": "give",
+    "note": "US: 'give someone a ride'.",
+    "variant": "UK"
+  },
+  {
+    "id": "col-give-a-ride",
+    "english": "to give someone a ride",
+    "german": "jemanden im Auto mitnehmen",
+    "pos": "collocation",
+    "example": "Thanks for giving me a ride home.",
+    "exampleDe": "Danke, dass du mich nach Hause gefahren hast.",
+    "cloze": "giving",
+    "note": "UK: 'give someone a lift'.",
+    "variant": "US"
+  },
+  {
+    "id": "col-give-advice",
+    "english": "to give advice",
+    "german": "einen Rat geben",
+    "pos": "collocation",
+    "example": "Can I give you some advice?",
+    "exampleDe": "Darf ich dir einen Rat geben?",
+    "cloze": "give",
+    "note": "'advice' ist unzählbar: nicht 'advices'."
+  },
+  {
+    "id": "col-give-a-presentation",
+    "english": "to give a presentation",
+    "german": "eine Präsentation halten",
+    "pos": "collocation",
+    "example": "She gave a great presentation yesterday.",
+    "exampleDe": "Sie hat gestern eine tolle Präsentation gehalten.",
+    "cloze": "gave",
+    "usage": "nicht: hold a presentation"
+  },
+  {
+    "id": "col-ask-a-question",
+    "english": "to ask a question",
+    "german": "eine Frage stellen",
+    "pos": "collocation",
+    "example": "Don't be afraid to ask questions.",
+    "exampleDe": "Hab keine Angst, Fragen zu stellen.",
+    "cloze": "ask",
+    "usage": "nicht: make/put a question"
+  },
+  {
+    "id": "col-draw-attention",
+    "english": "to draw attention to",
+    "german": "die Aufmerksamkeit lenken auf",
+    "pos": "collocation",
+    "example": "I'd like to draw your attention to this graph.",
+    "exampleDe": "Ich möchte Ihre Aufmerksamkeit auf diese Grafik lenken.",
+    "cloze": "draw"
+  },
+  {
+    "id": "col-lose-weight",
+    "english": "to lose weight",
+    "german": "abnehmen",
+    "pos": "collocation",
+    "example": "He's lost ten kilos since the new year.",
+    "exampleDe": "Er hat seit Neujahr zehn Kilo abgenommen.",
+    "cloze": "lost",
+    "usage": "nicht: take off weight"
+  },
+  {
+    "id": "col-meet-a-deadline",
+    "english": "to meet a deadline",
+    "german": "eine Frist einhalten",
+    "pos": "collocation",
+    "example": "We'll never meet the deadline at this rate.",
+    "exampleDe": "In dem Tempo schaffen wir die Deadline nie.",
+    "cloze": "meet"
+  }
+]

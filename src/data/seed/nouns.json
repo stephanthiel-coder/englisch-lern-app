@@ -1,0 +1,2864 @@
+[
+  {
+    "id": "noun-appointment",
+    "english": "appointment",
+    "german": "der Termin (Arzt, Friseur usw.)",
+    "pos": "noun",
+    "example": "I have a doctor's appointment at ten tomorrow.",
+    "exampleDe": "Ich habe morgen um zehn einen Arzttermin.",
+    "cloze": "appointment",
+    "usage": "make / have / cancel / reschedule an appointment",
+    "collocations": [
+      "make an appointment – einen Termin vereinbaren",
+      "cancel an appointment – einen Termin absagen"
+    ],
+    "note": "Für Treffen mit Freunden eher 'plans' oder 'meet up'; für Besprechungen 'meeting'."
+  },
+  {
+    "id": "noun-receipt",
+    "english": "receipt",
+    "german": "der Kassenbon, die Quittung",
+    "pos": "noun",
+    "example": "Keep the receipt in case you want to return it.",
+    "exampleDe": "Behalte den Kassenbon, falls du es zurückgeben willst.",
+    "cloze": "receipt",
+    "usage": "ask for / keep a receipt",
+    "collocations": [
+      "a receipt for the purchase – ein Kaufbeleg"
+    ],
+    "note": "Nicht 'Rezept' (das ist 'recipe' bzw. 'prescription')."
+  },
+  {
+    "id": "noun-bill",
+    "english": "bill",
+    "german": "die Rechnung (Restaurant, Strom usw.)",
+    "pos": "noun",
+    "example": "Could we have the bill, please?",
+    "exampleDe": "Könnten wir bitte zahlen?",
+    "cloze": "bill",
+    "usage": "UK: the bill im Restaurant; US: the check",
+    "collocations": [
+      "pay the bill – die Rechnung bezahlen",
+      "split the bill – die Rechnung teilen",
+      "electricity bill – Stromrechnung"
+    ],
+    "note": "Im Restaurant: UK 'bill', US 'check'. 'Bill' ist auch ein US-Geldschein."
+  },
+  {
+    "id": "noun-change",
+    "english": "change",
+    "german": "das Wechselgeld; die Veränderung",
+    "pos": "noun",
+    "example": "Keep the change, thanks.",
+    "exampleDe": "Der Rest ist für Sie, danke.",
+    "cloze": "change",
+    "usage": "unzählbar bei Geld: some change, small change",
+    "collocations": [
+      "small change – Kleingeld",
+      "a change of plans – eine Planänderung"
+    ]
+  },
+  {
+    "id": "noun-deadline",
+    "english": "deadline",
+    "german": "die Frist, der Abgabetermin",
+    "pos": "noun",
+    "example": "The deadline for applications is next Friday.",
+    "exampleDe": "Die Bewerbungsfrist endet nächsten Freitag.",
+    "cloze": "deadline",
+    "usage": "meet / miss / extend a deadline",
+    "collocations": [
+      "meet a deadline – eine Frist einhalten",
+      "tight deadline – knappe Frist"
+    ]
+  },
+  {
+    "id": "noun-schedule",
+    "english": "schedule",
+    "german": "der Zeitplan, Terminplan",
+    "pos": "noun",
+    "example": "I have a really busy schedule this week.",
+    "exampleDe": "Ich habe diese Woche einen sehr vollen Terminkalender.",
+    "cloze": "schedule",
+    "usage": "on schedule / behind schedule / ahead of schedule",
+    "collocations": [
+      "behind schedule – hinter dem Zeitplan",
+      "a tight schedule – ein enger Zeitplan"
+    ],
+    "note": "Aussprache UK oft 'SHED-jool', US 'SKED-jool'. US auch: Fahrplan (train schedule)."
+  },
+  {
+    "id": "noun-issue",
+    "english": "issue",
+    "german": "das Problem, Anliegen; die Ausgabe",
+    "pos": "noun",
+    "example": "We're having an issue with the Wi-Fi again.",
+    "exampleDe": "Wir haben schon wieder ein Problem mit dem WLAN.",
+    "cloze": "issue",
+    "usage": "raise / sort out / run into an issue",
+    "collocations": [
+      "raise an issue – ein Thema ansprechen",
+      "technical issue – technisches Problem"
+    ],
+    "note": "'Issue' klingt im Alltag und im Beruf weicher als 'problem'."
+  },
+  {
+    "id": "noun-advice",
+    "english": "advice",
+    "german": "der Rat, die Ratschläge",
+    "pos": "noun",
+    "example": "Can I ask you for some advice?",
+    "exampleDe": "Darf ich dich um einen Rat bitten?",
+    "cloze": "advice",
+    "usage": "unzählbar: some advice, a piece of advice (nie 'an advice')",
+    "collocations": [
+      "give / take advice – Rat geben / annehmen",
+      "ask for advice – um Rat fragen"
+    ],
+    "note": "Das Verb ist 'advise' (raten), das Nomen 'advice'."
+  },
+  {
+    "id": "noun-opportunity",
+    "english": "opportunity",
+    "german": "die Gelegenheit, Chance",
+    "pos": "noun",
+    "example": "It's a great opportunity to meet new people.",
+    "exampleDe": "Das ist eine tolle Gelegenheit, neue Leute kennenzulernen.",
+    "cloze": "opportunity",
+    "usage": "an opportunity to do sth / for sb",
+    "collocations": [
+      "miss an opportunity – eine Gelegenheit verpassen",
+      "job opportunities – berufliche Chancen, Stellenangebote"
+    ]
+  },
+  {
+    "id": "noun-experience",
+    "english": "experience",
+    "german": "die Erfahrung; das Erlebnis",
+    "pos": "noun",
+    "example": "I have a lot of experience in customer service.",
+    "exampleDe": "Ich habe viel Erfahrung im Kundenservice.",
+    "cloze": "experience",
+    "usage": "unzählbar = Berufserfahrung; zählbar = Erlebnis: a great experience",
+    "collocations": [
+      "work experience – Berufserfahrung",
+      "a bad experience – eine schlechte Erfahrung"
+    ]
+  },
+  {
+    "id": "noun-mood",
+    "english": "mood",
+    "german": "die Stimmung, Laune",
+    "pos": "noun",
+    "example": "She's in a really good mood today.",
+    "exampleDe": "Sie hat heute richtig gute Laune.",
+    "cloze": "mood",
+    "usage": "in a good / bad mood; in the mood for sth",
+    "collocations": [
+      "in the mood for – Lust auf",
+      "a bad mood – schlechte Laune"
+    ]
+  },
+  {
+    "id": "noun-chance",
+    "english": "chance",
+    "german": "die Chance, Möglichkeit; die Wahrscheinlichkeit",
+    "pos": "noun",
+    "example": "There's a good chance it will rain tomorrow.",
+    "exampleDe": "Morgen regnet es mit ziemlicher Wahrscheinlichkeit.",
+    "cloze": "chance",
+    "usage": "a chance of / to do; by chance = zufällig",
+    "collocations": [
+      "by chance – zufällig",
+      "give sb a chance – jemandem eine Chance geben",
+      "no chance! – Auf keinen Fall!"
+    ]
+  },
+  {
+    "id": "noun-delay",
+    "english": "delay",
+    "german": "die Verspätung, Verzögerung",
+    "pos": "noun",
+    "example": "Sorry, there was a delay on the trains this morning.",
+    "exampleDe": "Sorry, heute Morgen hatten die Züge Verspätung.",
+    "cloze": "delay",
+    "usage": "a delay of ten minutes; without delay",
+    "collocations": [
+      "without delay – unverzüglich",
+      "cause a delay – eine Verzögerung verursachen"
+    ]
+  },
+  {
+    "id": "noun-refund",
+    "english": "refund",
+    "german": "die Rückerstattung",
+    "pos": "noun",
+    "example": "I'd like a refund, please. It doesn't work.",
+    "exampleDe": "Ich hätte gern mein Geld zurück. Es funktioniert nicht.",
+    "cloze": "refund",
+    "usage": "ask for / get / issue a refund",
+    "collocations": [
+      "full refund – volle Rückerstattung",
+      "get a refund – Geld zurückbekommen"
+    ]
+  },
+  {
+    "id": "noun-luggage",
+    "english": "luggage",
+    "german": "das Gepäck",
+    "pos": "noun",
+    "example": "Our luggage got lost on the way here.",
+    "exampleDe": "Unser Gepäck ist auf dem Weg hierher verloren gegangen.",
+    "cloze": "luggage",
+    "usage": "unzählbar: some luggage, a piece of luggage (US auch: baggage)",
+    "collocations": [
+      "hand luggage – Handgepäck",
+      "check in luggage – Gepäck aufgeben"
+    ],
+    "note": "US: meist 'baggage' oder 'bags'. Handgepäck: UK 'hand luggage', US 'carry-on'.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-neighbourhood",
+    "english": "neighbourhood",
+    "german": "die Nachbarschaft, das Viertel",
+    "pos": "noun",
+    "example": "It's a quiet neighbourhood with lots of parks.",
+    "exampleDe": "Es ist ein ruhiges Viertel mit vielen Parks.",
+    "cloze": "neighbourhood",
+    "usage": "in the neighbourhood = in der Gegend",
+    "collocations": [
+      "a nice neighbourhood – eine schöne Gegend",
+      "a rough neighbourhood – eine zwielichtige Gegend"
+    ],
+    "note": "US: neighborhood.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-colleague",
+    "english": "colleague",
+    "german": "der Kollege, die Kollegin",
+    "pos": "noun",
+    "example": "A colleague of mine recommended this place.",
+    "exampleDe": "Ein Kollege von mir hat diesen Laden empfohlen.",
+    "cloze": "colleague",
+    "usage": "Aussprache: KOL-eeg",
+    "collocations": [
+      "work colleague – Arbeitskollege"
+    ],
+    "note": "Im Alltag auch 'coworker' (bes. US) oder 'workmate' (UK)."
+  },
+  {
+    "id": "noun-boss",
+    "english": "boss",
+    "german": "der Chef, die Chefin",
+    "pos": "noun",
+    "example": "My boss wants the report by Monday.",
+    "exampleDe": "Mein Chef will den Bericht bis Montag.",
+    "cloze": "boss",
+    "usage": "my boss; the boss of the team",
+    "collocations": [
+      "be your own boss – sein eigener Chef sein"
+    ],
+    "note": "Alltagswort für 'Vorgesetzter'. 'Chef' (englisch 'chef') ist der Koch!"
+  },
+  {
+    "id": "noun-errand",
+    "english": "errand",
+    "german": "die Besorgung, Erledigung",
+    "pos": "noun",
+    "example": "I have a few errands to run before lunch.",
+    "exampleDe": "Ich muss vor dem Mittagessen noch ein paar Besorgungen machen.",
+    "cloze": "errands",
+    "usage": "run errands / run an errand",
+    "collocations": [
+      "run errands – Besorgungen machen"
+    ]
+  },
+  {
+    "id": "noun-chore",
+    "english": "chore",
+    "german": "die (lästige) Hausarbeit, Pflicht",
+    "pos": "noun",
+    "example": "Doing the dishes is my least favourite chore.",
+    "exampleDe": "Abwaschen ist meine unbeliebteste Hausarbeit.",
+    "cloze": "chore",
+    "usage": "household chores; the chores",
+    "collocations": [
+      "household chores – Hausarbeiten",
+      "do the chores – Hausarbeit erledigen"
+    ]
+  },
+  {
+    "id": "noun-mess",
+    "english": "mess",
+    "german": "die Unordnung, das Chaos",
+    "pos": "noun",
+    "example": "Sorry about the mess, I wasn't expecting anyone.",
+    "exampleDe": "Entschuldige das Chaos, ich habe niemanden erwartet.",
+    "cloze": "mess",
+    "usage": "make a mess / clean up a mess / in a mess",
+    "collocations": [
+      "make a mess – Unordnung machen",
+      "what a mess! – So ein Chaos!"
+    ]
+  },
+  {
+    "id": "noun-matter",
+    "english": "matter",
+    "german": "die Angelegenheit, Sache",
+    "pos": "noun",
+    "example": "This is a private matter, so please keep it quiet.",
+    "exampleDe": "Das ist eine private Angelegenheit, also bleibt es bitte unter uns.",
+    "cloze": "matter",
+    "usage": "What's the matter? = Was ist los?; it doesn't matter",
+    "collocations": [
+      "what's the matter? – Was ist los?",
+      "a matter of time – eine Frage der Zeit"
+    ]
+  },
+  {
+    "id": "noun-effort",
+    "english": "effort",
+    "german": "die Mühe, Anstrengung",
+    "pos": "noun",
+    "example": "Thanks for making such an effort with dinner.",
+    "exampleDe": "Danke, dass du dir beim Abendessen so viel Mühe gemacht hast.",
+    "cloze": "effort",
+    "usage": "make an effort; put effort into; it's not worth the effort",
+    "collocations": [
+      "make an effort – sich Mühe geben",
+      "a waste of effort – vergeudete Mühe"
+    ],
+    "note": "Nicht 'Effekt' ('effect')."
+  },
+  {
+    "id": "noun-purpose",
+    "english": "purpose",
+    "german": "der Zweck, die Absicht",
+    "pos": "noun",
+    "example": "What's the purpose of your visit?",
+    "exampleDe": "Was ist der Zweck Ihres Besuchs?",
+    "cloze": "purpose",
+    "usage": "on purpose = absichtlich",
+    "collocations": [
+      "on purpose – absichtlich",
+      "for this purpose – zu diesem Zweck"
+    ]
+  },
+  {
+    "id": "noun-attempt",
+    "english": "attempt",
+    "german": "der Versuch",
+    "pos": "noun",
+    "example": "I passed my driving test on the second attempt.",
+    "exampleDe": "Ich habe die Führerscheinprüfung im zweiten Anlauf bestanden.",
+    "cloze": "attempt",
+    "usage": "make an attempt; first attempt; an attempt to do sth",
+    "collocations": [
+      "make an attempt – einen Versuch machen",
+      "at the first attempt – beim ersten Versuch"
+    ],
+    "note": "Nicht 'Attentat' (assassination)."
+  },
+  {
+    "id": "noun-habit",
+    "english": "habit",
+    "german": "die Gewohnheit",
+    "pos": "noun",
+    "example": "I really need to break the habit of checking my phone in bed.",
+    "exampleDe": "Ich muss mir echt abgewöhnen, im Bett aufs Handy zu schauen.",
+    "cloze": "habit",
+    "usage": "get into / break a habit; out of habit",
+    "collocations": [
+      "bad habit – schlechte Angewohnheit",
+      "break a habit – eine Gewohnheit ablegen"
+    ]
+  },
+  {
+    "id": "noun-skill",
+    "english": "skill",
+    "german": "die Fähigkeit, Fertigkeit",
+    "pos": "noun",
+    "example": "Good communication is a really useful skill.",
+    "exampleDe": "Gute Kommunikation ist eine wirklich nützliche Fähigkeit.",
+    "cloze": "skill",
+    "usage": "develop / improve a skill; skills = Kompetenzen",
+    "collocations": [
+      "people skills – soziale Kompetenz",
+      "language skills – Sprachkenntnisse"
+    ]
+  },
+  {
+    "id": "noun-decision",
+    "english": "decision",
+    "german": "die Entscheidung",
+    "pos": "noun",
+    "example": "It was a hard decision, but I think it's right.",
+    "exampleDe": "Es war eine schwere Entscheidung, aber ich denke, sie ist richtig.",
+    "cloze": "decision",
+    "usage": "make a decision (UK auch: take a decision)",
+    "collocations": [
+      "make a decision – eine Entscheidung treffen",
+      "come to a decision – zu einer Entscheidung kommen"
+    ]
+  },
+  {
+    "id": "noun-request",
+    "english": "request",
+    "german": "die Bitte, Anfrage",
+    "pos": "noun",
+    "example": "Just let us know if you have any special requests.",
+    "exampleDe": "Sagen Sie einfach Bescheid, wenn Sie Sonderwünsche haben.",
+    "cloze": "requests",
+    "usage": "make a request; on request = auf Anfrage",
+    "collocations": [
+      "on request – auf Anfrage",
+      "special request – Sonderwunsch"
+    ]
+  },
+  {
+    "id": "noun-complaint",
+    "english": "complaint",
+    "german": "die Beschwerde, Reklamation",
+    "pos": "noun",
+    "example": "I'd like to make a complaint about the noise.",
+    "exampleDe": "Ich möchte mich über den Lärm beschweren.",
+    "cloze": "complaint",
+    "usage": "make / file / receive a complaint; complaint about sth",
+    "collocations": [
+      "make a complaint – sich beschweren",
+      "file a complaint – Beschwerde einreichen"
+    ]
+  },
+  {
+    "id": "noun-invoice",
+    "english": "invoice",
+    "german": "die Rechnung (geschäftlich)",
+    "pos": "noun",
+    "example": "Please send the invoice to our accounting team.",
+    "exampleDe": "Bitte schicken Sie die Rechnung an unsere Buchhaltung.",
+    "cloze": "invoice",
+    "usage": "send / pay / issue an invoice",
+    "collocations": [
+      "send an invoice – eine Rechnung schicken",
+      "pay an invoice – eine Rechnung bezahlen"
+    ],
+    "note": "Für geschäftliche Rechnungen; im Restaurant 'bill' / 'check'."
+  },
+  {
+    "id": "noun-discount",
+    "english": "discount",
+    "german": "der Rabatt, Preisnachlass",
+    "pos": "noun",
+    "example": "Do you offer a discount for students?",
+    "exampleDe": "Gibt es einen Rabatt für Studenten?",
+    "cloze": "discount",
+    "usage": "get / give / offer a discount; a discount on sth",
+    "collocations": [
+      "student discount – Studentenrabatt",
+      "at a discount – verbilligt"
+    ]
+  },
+  {
+    "id": "noun-reservation",
+    "english": "reservation",
+    "german": "die Reservierung",
+    "pos": "noun",
+    "example": "We have a reservation for four at eight, under Miller.",
+    "exampleDe": "Wir haben um acht eine Reservierung für vier Personen, auf den Namen Miller.",
+    "cloze": "reservation",
+    "usage": "make / have / cancel a reservation; UK oft 'booking'",
+    "collocations": [
+      "make a reservation – reservieren",
+      "a reservation under the name Smith – eine Reservierung auf den Namen Smith"
+    ],
+    "note": "UK: 'booking' ist sehr üblich. 'Reservation' auch: Vorbehalt ('I have reservations about it')."
+  },
+  {
+    "id": "noun-ingredient",
+    "english": "ingredient",
+    "german": "die Zutat",
+    "pos": "noun",
+    "example": "What's the secret ingredient in this sauce?",
+    "exampleDe": "Was ist die Geheimzutat in dieser Soße?",
+    "cloze": "ingredient",
+    "usage": "main / key ingredient",
+    "collocations": [
+      "list of ingredients – Zutatenliste",
+      "key ingredient – Hauptzutat"
+    ]
+  },
+  {
+    "id": "noun-leftovers",
+    "english": "leftovers",
+    "german": "die Reste (Essen)",
+    "pos": "noun",
+    "example": "We can eat the leftovers for lunch tomorrow.",
+    "exampleDe": "Wir können die Reste morgen zum Mittagessen essen.",
+    "cloze": "leftovers",
+    "usage": "immer Plural: the leftovers",
+    "collocations": [
+      "heat up leftovers – Reste aufwärmen"
+    ]
+  },
+  {
+    "id": "noun-commute",
+    "english": "commute",
+    "german": "der Arbeitsweg, das Pendeln",
+    "pos": "noun",
+    "example": "My commute takes about forty minutes each way.",
+    "exampleDe": "Mein Arbeitsweg dauert pro Strecke etwa vierzig Minuten.",
+    "cloze": "commute",
+    "usage": "a long / short commute; auch Verb: to commute",
+    "collocations": [
+      "daily commute – täglicher Arbeitsweg",
+      "long commute – langer Arbeitsweg"
+    ]
+  },
+  {
+    "id": "noun-rent",
+    "english": "rent",
+    "german": "die Miete",
+    "pos": "noun",
+    "example": "The rent here is really high for a small flat.",
+    "exampleDe": "Die Miete ist hier für eine kleine Wohnung wirklich hoch.",
+    "cloze": "rent",
+    "usage": "pay the rent; for rent (US) / to let (UK)",
+    "collocations": [
+      "pay the rent – Miete zahlen",
+      "monthly rent – Monatsmiete"
+    ],
+    "note": "Nicht 'Rente' (pension)."
+  },
+  {
+    "id": "noun-mortgage",
+    "english": "mortgage",
+    "german": "die Hypothek, der Immobilienkredit",
+    "pos": "noun",
+    "example": "They took out a mortgage to buy their first home.",
+    "exampleDe": "Sie haben einen Kredit aufgenommen, um ihr erstes Haus zu kaufen.",
+    "cloze": "mortgage",
+    "usage": "take out / pay off a mortgage",
+    "collocations": [
+      "take out a mortgage – eine Hypothek aufnehmen",
+      "pay off the mortgage – Hypothek abbezahlen"
+    ],
+    "note": "Das 't' wird nicht gesprochen: 'MOR-gij'."
+  },
+  {
+    "id": "noun-fee",
+    "english": "fee",
+    "german": "die Gebühr",
+    "pos": "noun",
+    "example": "There's a small fee for using the card machine.",
+    "exampleDe": "Für die Kartenzahlung wird eine kleine Gebühr verlangt.",
+    "cloze": "fee",
+    "usage": "pay a fee; entrance fee; fees = Gebühren",
+    "collocations": [
+      "entrance fee – Eintrittsgeld",
+      "service fee – Servicegebühr"
+    ]
+  },
+  {
+    "id": "noun-queue",
+    "english": "queue",
+    "german": "die Warteschlange",
+    "pos": "noun",
+    "example": "The queue at the post office went right out the door.",
+    "exampleDe": "Die Schlange in der Post ging bis auf die Straße.",
+    "cloze": "queue",
+    "usage": "UK: queue (auch Verb: to queue up); jump the queue = sich vordrängeln",
+    "collocations": [
+      "join the queue – sich anstellen",
+      "jump the queue – sich vordrängeln"
+    ],
+    "note": "US: 'line' (stand in line).",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-line",
+    "english": "line",
+    "german": "die Warteschlange (US)",
+    "pos": "noun",
+    "example": "There was a huge line at the coffee shop.",
+    "exampleDe": "Im Café stand eine riesige Schlange.",
+    "cloze": "line",
+    "usage": "stand in line, wait in line; cut in line",
+    "collocations": [
+      "wait in line – anstehen",
+      "cut in line – sich vordrängeln"
+    ],
+    "note": "UK: 'queue'.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-pharmacy",
+    "english": "pharmacy",
+    "german": "die Apotheke",
+    "pos": "noun",
+    "example": "Is there a pharmacy near here that's still open?",
+    "exampleDe": "Gibt es hier in der Nähe eine Apotheke, die noch offen hat?",
+    "cloze": "pharmacy",
+    "usage": "UK auch: chemist's; US auch: drugstore",
+    "collocations": [
+      "go to the pharmacy – zur Apotheke gehen"
+    ],
+    "note": "UK sagt oft 'chemist'. US 'drugstore' verkauft auch Alltagsartikel."
+  },
+  {
+    "id": "noun-sidewalk",
+    "english": "sidewalk",
+    "german": "der Bürgersteig",
+    "pos": "noun",
+    "example": "Please don't ride your bike on the sidewalk.",
+    "exampleDe": "Bitte fahr nicht mit dem Rad auf dem Bürgersteig.",
+    "cloze": "sidewalk",
+    "usage": "on the sidewalk",
+    "note": "UK: pavement.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-pavement",
+    "english": "pavement",
+    "german": "der Bürgersteig",
+    "pos": "noun",
+    "example": "Watch out, the pavement is icy this morning.",
+    "exampleDe": "Pass auf, der Gehweg ist heute Morgen vereist.",
+    "cloze": "pavement",
+    "usage": "on the pavement",
+    "note": "In den USA bedeutet 'pavement' eher die Fahrbahn (Asphalt). Bürgersteig = sidewalk.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-flat",
+    "english": "flat",
+    "german": "die Wohnung (UK)",
+    "pos": "noun",
+    "example": "We're looking for a two-bedroom flat in the city centre.",
+    "exampleDe": "Wir suchen eine Zweizimmerwohnung im Stadtzentrum.",
+    "cloze": "flat",
+    "usage": "rent / buy a flat; flatmate = Mitbewohner",
+    "collocations": [
+      "share a flat – eine Wohnung teilen",
+      "flatmate – Mitbewohner"
+    ],
+    "note": "US: apartment. 'Flat' ist auch Adjektiv: flach.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-apartment",
+    "english": "apartment",
+    "german": "die Wohnung (US)",
+    "pos": "noun",
+    "example": "Their apartment is on the fifth floor.",
+    "exampleDe": "Ihre Wohnung liegt im fünften Stock.",
+    "cloze": "apartment",
+    "usage": "rent an apartment; apartment building",
+    "collocations": [
+      "apartment building – Mehrfamilienhaus",
+      "studio apartment – Einzimmerwohnung"
+    ],
+    "note": "UK: flat.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-holiday",
+    "english": "holiday",
+    "german": "der Urlaub (UK); der Feiertag",
+    "pos": "noun",
+    "example": "We're going on holiday to Portugal in August.",
+    "exampleDe": "Wir fahren im August in den Urlaub nach Portugal.",
+    "cloze": "holiday",
+    "usage": "on holiday; bank holiday = gesetzlicher Feiertag",
+    "collocations": [
+      "go on holiday – in Urlaub fahren",
+      "bank holiday – Feiertag"
+    ],
+    "note": "US: 'vacation' für Urlaub; 'holiday' = Feiertag.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-vacation",
+    "english": "vacation",
+    "german": "der Urlaub (US)",
+    "pos": "noun",
+    "example": "I'm taking a week of vacation in July.",
+    "exampleDe": "Ich nehme im Juli eine Woche Urlaub.",
+    "cloze": "vacation",
+    "usage": "on vacation; take a vacation",
+    "collocations": [
+      "take a vacation – Urlaub nehmen",
+      "summer vacation – Sommerurlaub"
+    ],
+    "note": "UK: holiday.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-bargain",
+    "english": "bargain",
+    "german": "das Schnäppchen",
+    "pos": "noun",
+    "example": "That jacket was a real bargain, only twenty pounds.",
+    "exampleDe": "Die Jacke war ein echtes Schnäppchen, nur zwanzig Pfund.",
+    "cloze": "bargain",
+    "usage": "a bargain; get / find a bargain",
+    "collocations": [
+      "a real bargain – ein echtes Schnäppchen",
+      "bargain price – Sonderpreis"
+    ],
+    "note": "Nicht 'Bargeld' (cash)."
+  },
+  {
+    "id": "noun-tip",
+    "english": "tip",
+    "german": "das Trinkgeld; der Tipp",
+    "pos": "noun",
+    "example": "Is the tip included, or should we leave one?",
+    "exampleDe": "Ist das Trinkgeld inbegriffen, oder sollen wir etwas dalassen?",
+    "cloze": "tip",
+    "usage": "leave a tip; Tipp = tip / hint / piece of advice",
+    "collocations": [
+      "leave a tip – Trinkgeld geben",
+      "useful tip – nützlicher Tipp"
+    ]
+  },
+  {
+    "id": "noun-fare",
+    "english": "fare",
+    "german": "der Fahrpreis",
+    "pos": "noun",
+    "example": "The bus fare is two pounds fifty.",
+    "exampleDe": "Der Fahrpreis für den Bus beträgt zwei Pfund fünfzig.",
+    "cloze": "fare",
+    "usage": "bus / train / taxi fare; pay the fare",
+    "collocations": [
+      "bus fare – Fahrpreis",
+      "pay your fare – das Fahrgeld zahlen"
+    ],
+    "note": "Nicht 'Fähre' (ferry)."
+  },
+  {
+    "id": "noun-journey",
+    "english": "journey",
+    "german": "die Reise, Fahrt (Strecke)",
+    "pos": "noun",
+    "example": "How was your journey? Did you hit any traffic?",
+    "exampleDe": "Wie war die Fahrt? War viel Verkehr?",
+    "cloze": "journey",
+    "usage": "a long journey; bus journey; Have a good journey!",
+    "collocations": [
+      "bus journey – Busfahrt",
+      "enjoy your journey – gute Reise"
+    ],
+    "note": "'Trip' = Ausflug/Reise als Ganzes, 'journey' betont den Weg."
+  },
+  {
+    "id": "noun-trip",
+    "english": "trip",
+    "german": "der Ausflug, die Reise",
+    "pos": "noun",
+    "example": "We're planning a day trip to the coast.",
+    "exampleDe": "Wir planen einen Tagesausflug an die Küste.",
+    "cloze": "trip",
+    "usage": "go on a trip; business trip; day trip",
+    "collocations": [
+      "day trip – Tagesausflug",
+      "business trip – Geschäftsreise",
+      "road trip – Autoreise"
+    ]
+  },
+  {
+    "id": "noun-gate",
+    "english": "gate",
+    "german": "das Gate; das Tor",
+    "pos": "noun",
+    "example": "Your flight leaves from gate twelve.",
+    "exampleDe": "Ihr Flug geht von Gate zwölf ab.",
+    "cloze": "gate",
+    "usage": "boarding gate; the gate is open / closed",
+    "collocations": [
+      "departure gate – Abfluggate",
+      "gate closes – das Gate schließt"
+    ]
+  },
+  {
+    "id": "noun-customs",
+    "english": "customs",
+    "german": "der Zoll",
+    "pos": "noun",
+    "example": "We had nothing to declare at customs.",
+    "exampleDe": "Wir hatten beim Zoll nichts zu verzollen.",
+    "cloze": "customs",
+    "usage": "immer Plural, ohne 'the' möglich: go through customs",
+    "collocations": [
+      "go through customs – durch den Zoll gehen",
+      "customs officer – Zollbeamter"
+    ]
+  },
+  {
+    "id": "noun-traffic-jam",
+    "english": "traffic jam",
+    "german": "der Stau",
+    "pos": "noun",
+    "example": "We got stuck in a traffic jam for an hour.",
+    "exampleDe": "Wir standen eine Stunde im Stau.",
+    "cloze": "traffic jam",
+    "usage": "get stuck in a traffic jam",
+    "collocations": [
+      "be stuck in traffic – im Stau stehen"
+    ],
+    "note": "'Traffic' ist unzählbar: heavy traffic."
+  },
+  {
+    "id": "noun-junction",
+    "english": "junction",
+    "german": "die Kreuzung, Abzweigung",
+    "pos": "noun",
+    "example": "Turn left at the next junction.",
+    "exampleDe": "Biegen Sie an der nächsten Kreuzung links ab.",
+    "cloze": "junction",
+    "usage": "at the junction; motorway junction = Autobahnausfahrt",
+    "collocations": [
+      "busy junction – belebte Kreuzung"
+    ],
+    "note": "US: intersection.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-roundabout",
+    "english": "roundabout",
+    "german": "der Kreisverkehr",
+    "pos": "noun",
+    "example": "Take the second exit at the roundabout.",
+    "exampleDe": "Nehmen Sie am Kreisverkehr die zweite Ausfahrt.",
+    "cloze": "roundabout",
+    "usage": "at the roundabout; take the first exit",
+    "note": "US: traffic circle / rotary (selten).",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-lift",
+    "english": "lift",
+    "german": "der Aufzug",
+    "pos": "noun",
+    "example": "The lift is out of order, so we'll take the stairs.",
+    "exampleDe": "Der Aufzug ist außer Betrieb, wir nehmen die Treppe.",
+    "cloze": "lift",
+    "usage": "take the lift; auch: give sb a lift = jdn. mitnehmen",
+    "collocations": [
+      "give sb a lift – jdn. mitnehmen",
+      "take the lift – den Aufzug nehmen"
+    ],
+    "note": "US: elevator.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-elevator",
+    "english": "elevator",
+    "german": "der Aufzug",
+    "pos": "noun",
+    "example": "Let's take the elevator up to the tenth floor.",
+    "exampleDe": "Nehmen wir den Aufzug in den zehnten Stock.",
+    "cloze": "elevator",
+    "usage": "take the elevator; elevator pitch",
+    "note": "UK: lift.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-ground-floor",
+    "english": "ground floor",
+    "german": "das Erdgeschoss",
+    "pos": "noun",
+    "example": "The reception desk is on the ground floor.",
+    "exampleDe": "Die Rezeption befindet sich im Erdgeschoss.",
+    "cloze": "ground floor",
+    "usage": "on the ground floor",
+    "note": "UK: first floor = 1. Stock. US: first floor = Erdgeschoss.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-rubbish",
+    "english": "rubbish",
+    "german": "der Müll, Abfall",
+    "pos": "noun",
+    "example": "Can you take the rubbish out before you leave?",
+    "exampleDe": "Kannst du den Müll rausbringen, bevor du gehst?",
+    "cloze": "rubbish",
+    "usage": "unzählbar; take out the rubbish; auch: 'That's rubbish!' = Quatsch!",
+    "collocations": [
+      "take out the rubbish – den Müll rausbringen",
+      "talk rubbish – Unsinn reden"
+    ],
+    "note": "US: trash / garbage.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-garbage",
+    "english": "garbage",
+    "german": "der Müll",
+    "pos": "noun",
+    "example": "The garbage gets collected every Tuesday.",
+    "exampleDe": "Der Müll wird jeden Dienstag abgeholt.",
+    "cloze": "garbage",
+    "usage": "unzählbar; take out the garbage / trash",
+    "collocations": [
+      "garbage can – Mülleimer",
+      "take out the garbage – Müll rausbringen"
+    ],
+    "note": "UK: rubbish. 'Trash' ist ähnlich üblich.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-tap",
+    "english": "tap",
+    "german": "der Wasserhahn",
+    "pos": "noun",
+    "example": "Could you turn the tap off? It's dripping.",
+    "exampleDe": "Kannst du den Wasserhahn zudrehen? Er tropft.",
+    "cloze": "tap",
+    "usage": "turn the tap on / off; tap water = Leitungswasser",
+    "collocations": [
+      "tap water – Leitungswasser",
+      "turn off the tap – Hahn zudrehen"
+    ],
+    "note": "US: faucet.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-wardrobe",
+    "english": "wardrobe",
+    "german": "der Kleiderschrank",
+    "pos": "noun",
+    "example": "I need a bigger wardrobe for all my clothes.",
+    "exampleDe": "Ich brauche einen größeren Kleiderschrank für meine ganzen Sachen.",
+    "cloze": "wardrobe",
+    "usage": "auch: Garderobe (alle Kleidungsstücke einer Person)",
+    "collocations": [
+      "new wardrobe – neue Garderobe"
+    ],
+    "note": "US: closet. 'Wardrobe' kann auch die Garderobe einer Person meinen.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-cupboard",
+    "english": "cupboard",
+    "german": "der Schrank, Küchenschrank",
+    "pos": "noun",
+    "example": "The glasses are in the cupboard above the sink.",
+    "exampleDe": "Die Gläser stehen im Schrank über der Spüle.",
+    "cloze": "cupboard",
+    "usage": "kitchen cupboard; ausgesprochen 'KUB-erd'",
+    "collocations": [
+      "kitchen cupboard – Küchenschrank"
+    ],
+    "note": "Das 'p' wird nicht gesprochen. In den USA oft 'cabinet'."
+  },
+  {
+    "id": "noun-laundry",
+    "english": "laundry",
+    "german": "die Wäsche; die Wäscherei",
+    "pos": "noun",
+    "example": "I still have a pile of laundry to do tonight.",
+    "exampleDe": "Ich muss heute Abend noch einen Berg Wäsche waschen.",
+    "cloze": "laundry",
+    "usage": "unzählbar; do the laundry; laundry basket",
+    "collocations": [
+      "do the laundry – Wäsche waschen",
+      "laundry basket – Wäschekorb"
+    ]
+  },
+  {
+    "id": "noun-landlord",
+    "english": "landlord",
+    "german": "der Vermieter",
+    "pos": "noun",
+    "example": "Our landlord is fixing the heating this week.",
+    "exampleDe": "Unser Vermieter repariert diese Woche die Heizung.",
+    "cloze": "landlord",
+    "usage": "weiblich: landlady; Mieter = tenant",
+    "collocations": [
+      "landlord and tenant – Vermieter und Mieter"
+    ]
+  },
+  {
+    "id": "noun-tenant",
+    "english": "tenant",
+    "german": "der Mieter",
+    "pos": "noun",
+    "example": "The previous tenant left the flat in a mess.",
+    "exampleDe": "Der Vormieter hat die Wohnung total verdreckt hinterlassen.",
+    "cloze": "tenant",
+    "usage": "previous / new tenant; Vermieter = landlord",
+    "collocations": [
+      "new tenant – neuer Mieter"
+    ]
+  },
+  {
+    "id": "noun-deposit",
+    "english": "deposit",
+    "german": "die Kaution; die Anzahlung",
+    "pos": "noun",
+    "example": "We paid a deposit of one month's rent.",
+    "exampleDe": "Wir haben eine Kaution von einer Monatsmiete bezahlt.",
+    "cloze": "deposit",
+    "usage": "pay / get back a deposit; security deposit",
+    "collocations": [
+      "security deposit – Mietkaution",
+      "pay a deposit – Anzahlung leisten",
+      "bank deposit – Einzahlung"
+    ]
+  },
+  {
+    "id": "noun-balance",
+    "english": "balance",
+    "german": "der Kontostand; das Gleichgewicht",
+    "pos": "noun",
+    "example": "Let me check my account balance first.",
+    "exampleDe": "Lass mich zuerst meinen Kontostand prüfen.",
+    "cloze": "balance",
+    "usage": "account balance; work-life balance; outstanding balance",
+    "collocations": [
+      "work-life balance – Work-Life-Balance",
+      "check your balance – Kontostand prüfen"
+    ],
+    "note": "Nicht 'Bilanz' (nur Geschäftsbilanz = balance sheet)."
+  },
+  {
+    "id": "noun-salary",
+    "english": "salary",
+    "german": "das Gehalt",
+    "pos": "noun",
+    "example": "The salary isn't great, but the benefits are good.",
+    "exampleDe": "Das Gehalt ist nicht toll, aber die Zusatzleistungen sind gut.",
+    "cloze": "salary",
+    "usage": "monatliches/jährliches Gehalt; earn a salary; 'wage' = Stundenlohn",
+    "collocations": [
+      "annual salary – Jahresgehalt",
+      "negotiate your salary – Gehalt verhandeln"
+    ]
+  },
+  {
+    "id": "noun-raise",
+    "english": "raise",
+    "german": "die Gehaltserhöhung",
+    "pos": "noun",
+    "example": "She asked her manager for a raise last week.",
+    "exampleDe": "Sie hat letzte Woche ihren Vorgesetzten um eine Gehaltserhöhung gebeten.",
+    "cloze": "raise",
+    "usage": "ask for / get a raise",
+    "collocations": [
+      "ask for a raise – um Gehaltserhöhung bitten",
+      "get a raise – Gehaltserhöhung bekommen"
+    ],
+    "note": "UK: pay rise.",
+    "variant": "US"
+  },
+  {
+    "id": "noun-promotion",
+    "english": "promotion",
+    "german": "die Beförderung",
+    "pos": "noun",
+    "example": "He's hoping for a promotion by the end of the year.",
+    "exampleDe": "Er hofft bis Jahresende auf eine Beförderung.",
+    "cloze": "promotion",
+    "usage": "get / be up for a promotion; auch: Werbeaktion",
+    "collocations": [
+      "get a promotion – befördert werden",
+      "special promotion – Sonderaktion"
+    ],
+    "note": "Nicht 'Promotion' = Doktorarbeit (doctorate)."
+  },
+  {
+    "id": "noun-interview",
+    "english": "interview",
+    "german": "das Vorstellungsgespräch",
+    "pos": "noun",
+    "example": "I have a job interview on Thursday morning.",
+    "exampleDe": "Ich habe Donnerstagfrüh ein Vorstellungsgespräch.",
+    "cloze": "interview",
+    "usage": "have / go to / do an interview",
+    "collocations": [
+      "job interview – Vorstellungsgespräch",
+      "go well in an interview – im Gespräch gut ankommen"
+    ]
+  },
+  {
+    "id": "noun-cv",
+    "english": "CV",
+    "german": "der Lebenslauf",
+    "pos": "noun",
+    "example": "Could you send me your CV by the end of the week?",
+    "exampleDe": "Könntest du mir deinen Lebenslauf bis Ende der Woche schicken?",
+    "cloze": "CV",
+    "usage": "send / update your CV",
+    "collocations": [
+      "update your CV – Lebenslauf aktualisieren"
+    ],
+    "note": "US: résumé (oder resume). CV in den USA eher akademisch.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-application",
+    "english": "application",
+    "german": "die Bewerbung; der Antrag",
+    "pos": "noun",
+    "example": "Her application for the job was successful.",
+    "exampleDe": "Ihre Bewerbung auf die Stelle war erfolgreich.",
+    "cloze": "application",
+    "usage": "submit / fill in an application; auch: app = Anwendung",
+    "collocations": [
+      "job application – Bewerbung",
+      "submit an application – Bewerbung einreichen",
+      "fill in an application form – ein Antragsformular ausfüllen"
+    ]
+  },
+  {
+    "id": "noun-career",
+    "english": "career",
+    "german": "die Karriere, der Beruf",
+    "pos": "noun",
+    "example": "She's had a very successful career in finance.",
+    "exampleDe": "Sie hatte eine sehr erfolgreiche Karriere im Finanzwesen.",
+    "cloze": "career",
+    "usage": "start / change a career; career path",
+    "collocations": [
+      "change careers – den Beruf wechseln",
+      "career path – Karriereweg"
+    ],
+    "note": "Betonung auf der 2. Silbe: kə-RIER."
+  },
+  {
+    "id": "noun-workload",
+    "english": "workload",
+    "german": "die Arbeitsbelastung",
+    "pos": "noun",
+    "example": "My workload has doubled since Anna left.",
+    "exampleDe": "Meine Arbeitsbelastung hat sich verdoppelt, seit Anna weg ist.",
+    "cloze": "workload",
+    "usage": "heavy / light workload",
+    "collocations": [
+      "heavy workload – hohes Arbeitspensum",
+      "manage your workload – Arbeit einteilen"
+    ]
+  },
+  {
+    "id": "noun-task",
+    "english": "task",
+    "german": "die Aufgabe",
+    "pos": "noun",
+    "example": "My first task this morning is to answer all these emails.",
+    "exampleDe": "Meine erste Aufgabe heute Morgen ist, all diese E-Mails zu beantworten.",
+    "cloze": "task",
+    "usage": "complete / assign a task",
+    "collocations": [
+      "complete a task – eine Aufgabe erledigen",
+      "a daunting task – eine gewaltige Aufgabe"
+    ]
+  },
+  {
+    "id": "noun-agenda",
+    "english": "agenda",
+    "german": "die Tagesordnung",
+    "pos": "noun",
+    "example": "Let's go through the agenda before we start.",
+    "exampleDe": "Gehen wir die Tagesordnung durch, bevor wir anfangen.",
+    "cloze": "agenda",
+    "usage": "on the agenda; set the agenda",
+    "collocations": [
+      "on the agenda – auf der Tagesordnung",
+      "hidden agenda – versteckte Absicht"
+    ],
+    "note": "Nicht 'Agenda' = Terminkalender (diary / planner)."
+  },
+  {
+    "id": "noun-feedback",
+    "english": "feedback",
+    "german": "die Rückmeldung",
+    "pos": "noun",
+    "example": "Thanks for the feedback, that's really helpful.",
+    "exampleDe": "Danke für die Rückmeldung, das hilft mir wirklich.",
+    "cloze": "feedback",
+    "usage": "unzählbar: some feedback, a piece of feedback",
+    "collocations": [
+      "give feedback – Feedback geben",
+      "positive feedback – positive Rückmeldung"
+    ]
+  },
+  {
+    "id": "noun-staff",
+    "english": "staff",
+    "german": "das Personal, die Mitarbeiter",
+    "pos": "noun",
+    "example": "The staff at the hotel were extremely friendly.",
+    "exampleDe": "Das Personal im Hotel war äußerst freundlich.",
+    "cloze": "staff",
+    "usage": "kollektiv: The staff are / is; a member of staff",
+    "collocations": [
+      "member of staff – Mitarbeiter",
+      "staff meeting – Mitarbeiterbesprechung"
+    ],
+    "note": "Kollektivnomen: Für eine Person sagt man 'a member of staff' oder 'an employee', nicht 'a staff'."
+  },
+  {
+    "id": "noun-client",
+    "english": "client",
+    "german": "der Kunde (Dienstleistung)",
+    "pos": "noun",
+    "example": "I'm meeting a client for lunch today.",
+    "exampleDe": "Ich treffe heute zum Mittagessen einen Kunden.",
+    "cloze": "client",
+    "usage": "client = Auftraggeber/Beratungskunde; customer = Kunde im Laden",
+    "collocations": [
+      "potential client – potenzieller Kunde"
+    ],
+    "note": "Im Geschäft: 'customer'; bei Beratung/Anwälten: 'client'."
+  },
+  {
+    "id": "noun-contract",
+    "english": "contract",
+    "german": "der Vertrag",
+    "pos": "noun",
+    "example": "Read the contract carefully before you sign.",
+    "exampleDe": "Lies den Vertrag sorgfältig, bevor du unterschreibst.",
+    "cloze": "contract",
+    "usage": "sign / break / renew a contract",
+    "collocations": [
+      "sign a contract – einen Vertrag unterschreiben",
+      "permanent contract – unbefristeter Vertrag"
+    ]
+  },
+  {
+    "id": "noun-notice",
+    "english": "notice",
+    "german": "die Kündigung, Kündigungsfrist; der Aushang",
+    "pos": "noun",
+    "example": "She handed in her notice yesterday.",
+    "exampleDe": "Sie hat gestern ihre Kündigung eingereicht.",
+    "cloze": "notice",
+    "usage": "hand in your notice; at short notice; give notice",
+    "collocations": [
+      "at short notice – kurzfristig",
+      "hand in your notice – kündigen"
+    ],
+    "note": "Auch Aushang: 'a notice on the door'."
+  },
+  {
+    "id": "noun-overtime",
+    "english": "overtime",
+    "german": "die Überstunden",
+    "pos": "noun",
+    "example": "I've been doing a lot of overtime this month.",
+    "exampleDe": "Ich habe diesen Monat viele Überstunden gemacht.",
+    "cloze": "overtime",
+    "usage": "unzählbar; work overtime",
+    "collocations": [
+      "work overtime – Überstunden machen",
+      "paid overtime – bezahlte Überstunden"
+    ]
+  },
+  {
+    "id": "noun-shift",
+    "english": "shift",
+    "german": "die Schicht",
+    "pos": "noun",
+    "example": "She's working the night shift this week.",
+    "exampleDe": "Sie arbeitet diese Woche die Nachtschicht.",
+    "cloze": "shift",
+    "usage": "work the night shift; shift work",
+    "collocations": [
+      "night shift – Nachtschicht",
+      "swap shifts – Schichten tauschen"
+    ]
+  },
+  {
+    "id": "noun-sick-leave",
+    "english": "sick leave",
+    "german": "die Krankschreibung, der Krankenstand",
+    "pos": "noun",
+    "example": "He's been on sick leave for two weeks.",
+    "exampleDe": "Er ist seit zwei Wochen krankgeschrieben.",
+    "cloze": "sick leave",
+    "usage": "be on sick leave; take sick leave",
+    "collocations": [
+      "on sick leave – krankgeschrieben"
+    ],
+    "note": "Auch 'sick day' = einzelner Krankheitstag."
+  },
+  {
+    "id": "noun-stuff",
+    "english": "stuff",
+    "german": "das Zeug, die Sachen",
+    "pos": "noun",
+    "example": "I left all my stuff at the hotel.",
+    "exampleDe": "Ich habe all meine Sachen im Hotel gelassen.",
+    "cloze": "stuff",
+    "usage": "unzählbar, informell; stuff = things",
+    "collocations": [
+      "my stuff – meine Sachen",
+      "good stuff – gutes Zeug"
+    ]
+  },
+  {
+    "id": "noun-favour",
+    "english": "favour",
+    "german": "der Gefallen",
+    "pos": "noun",
+    "example": "Could you do me a favour and watch my bag?",
+    "exampleDe": "Könntest du mir einen Gefallen tun und auf meine Tasche aufpassen?",
+    "cloze": "favour",
+    "usage": "do sb a favour; ask a favour; in favour of",
+    "collocations": [
+      "do sb a favour – jdm. einen Gefallen tun",
+      "in favour of – für",
+      "ask a favour – um einen Gefallen bitten"
+    ],
+    "note": "US: favor.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-mate",
+    "english": "mate",
+    "german": "der Kumpel",
+    "pos": "noun",
+    "example": "He's going to the pub with his mates tonight.",
+    "exampleDe": "Er geht heute Abend mit seinen Kumpels in den Pub.",
+    "cloze": "mates",
+    "usage": "informell, besonders UK/Australien: my mate",
+    "collocations": [
+      "a good mate – ein guter Kumpel"
+    ],
+    "note": "Auch als Anrede: 'Cheers, mate!'",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-crowd",
+    "english": "crowd",
+    "german": "die Menschenmenge",
+    "pos": "noun",
+    "example": "There was a huge crowd outside the stadium.",
+    "exampleDe": "Vor dem Stadion war eine riesige Menschenmenge.",
+    "cloze": "crowd",
+    "usage": "a crowd of people; crowded = überfüllt",
+    "collocations": [
+      "a large crowd – eine große Menge",
+      "crowded – überfüllt"
+    ]
+  },
+  {
+    "id": "noun-view",
+    "english": "view",
+    "german": "die Aussicht; die Meinung",
+    "pos": "noun",
+    "example": "The room has a lovely view of the sea.",
+    "exampleDe": "Das Zimmer hat einen schönen Blick aufs Meer.",
+    "cloze": "view",
+    "usage": "have a view of; in my view = meiner Meinung nach",
+    "collocations": [
+      "sea view – Meerblick",
+      "in my view – meiner Ansicht nach"
+    ]
+  },
+  {
+    "id": "noun-outfit",
+    "english": "outfit",
+    "german": "das Outfit",
+    "pos": "noun",
+    "example": "I love your outfit. Where did you get it?",
+    "exampleDe": "Ich liebe dein Outfit. Wo hast du es her?",
+    "cloze": "outfit",
+    "usage": "choose / wear an outfit",
+    "collocations": [
+      "wear an outfit – ein Outfit tragen"
+    ]
+  },
+  {
+    "id": "noun-aisle",
+    "english": "aisle",
+    "german": "der Gang (Supermarkt, Flugzeug)",
+    "pos": "noun",
+    "example": "Could I have an aisle seat, please?",
+    "exampleDe": "Könnte ich bitte einen Gangplatz bekommen?",
+    "cloze": "aisle",
+    "usage": "aisle seat / window seat; Aussprache 'ail'",
+    "collocations": [
+      "aisle seat – Gangplatz",
+      "window seat – Fensterplatz"
+    ],
+    "note": "Das 's' wird nicht gesprochen: 'ail'."
+  },
+  {
+    "id": "noun-booking",
+    "english": "booking",
+    "german": "die Buchung",
+    "pos": "noun",
+    "example": "I'll check the booking and call you back.",
+    "exampleDe": "Ich prüfe die Buchung und rufe Sie zurück.",
+    "cloze": "booking",
+    "usage": "make / confirm / cancel a booking",
+    "collocations": [
+      "make a booking – buchen",
+      "confirm a booking – Buchung bestätigen"
+    ],
+    "note": "US eher 'reservation'.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-prescription",
+    "english": "prescription",
+    "german": "das Rezept (vom Arzt)",
+    "pos": "noun",
+    "example": "You'll need a prescription for these tablets.",
+    "exampleDe": "Für diese Tabletten brauchen Sie ein Rezept.",
+    "cloze": "prescription",
+    "usage": "get / pick up a prescription",
+    "collocations": [
+      "on prescription – auf Rezept",
+      "pick up a prescription – ein Rezept einlösen / Medikament abholen"
+    ],
+    "note": "Kochrezept = 'recipe'!"
+  },
+  {
+    "id": "noun-symptom",
+    "english": "symptom",
+    "german": "das Symptom",
+    "pos": "noun",
+    "example": "What symptoms have you had since Monday?",
+    "exampleDe": "Welche Symptome haben Sie seit Montag?",
+    "cloze": "symptoms",
+    "usage": "have / show symptoms",
+    "collocations": [
+      "flu symptoms – Grippesymptome",
+      "mild symptoms – leichte Symptome"
+    ]
+  },
+  {
+    "id": "noun-injury",
+    "english": "injury",
+    "german": "die Verletzung",
+    "pos": "noun",
+    "example": "He missed the match because of a knee injury.",
+    "exampleDe": "Er hat das Spiel wegen einer Knieverletzung verpasst.",
+    "cloze": "injury",
+    "usage": "suffer / recover from an injury",
+    "collocations": [
+      "knee injury – Knieverletzung",
+      "recover from an injury – sich erholen"
+    ]
+  },
+  {
+    "id": "noun-allergy",
+    "english": "allergy",
+    "german": "die Allergie",
+    "pos": "noun",
+    "example": "I have an allergy to nuts, so I have to be careful.",
+    "exampleDe": "Ich habe eine Nussallergie, deshalb muss ich aufpassen.",
+    "cloze": "allergy",
+    "usage": "an allergy to sth; be allergic to sth",
+    "collocations": [
+      "food allergy – Lebensmittelallergie",
+      "be allergic to – allergisch sein gegen"
+    ],
+    "note": "Aussprache: AL-er-jee."
+  },
+  {
+    "id": "noun-side-effect",
+    "english": "side effect",
+    "german": "die Nebenwirkung",
+    "pos": "noun",
+    "example": "The tablets can have a few side effects.",
+    "exampleDe": "Die Tabletten können einige Nebenwirkungen haben.",
+    "cloze": "side effects",
+    "usage": "have side effects",
+    "collocations": [
+      "common side effects – häufige Nebenwirkungen"
+    ]
+  },
+  {
+    "id": "noun-check-up",
+    "english": "check-up",
+    "german": "die Kontrolluntersuchung",
+    "pos": "noun",
+    "example": "I'm going for my annual check-up next week.",
+    "exampleDe": "Ich gehe nächste Woche zu meiner jährlichen Vorsorgeuntersuchung.",
+    "cloze": "check-up",
+    "usage": "go for / have a check-up",
+    "collocations": [
+      "annual check-up – jährliche Untersuchung",
+      "dental check-up – Zahnkontrolle"
+    ]
+  },
+  {
+    "id": "noun-waiting-room",
+    "english": "waiting room",
+    "german": "das Wartezimmer",
+    "pos": "noun",
+    "example": "We sat in the waiting room for forty minutes.",
+    "exampleDe": "Wir saßen vierzig Minuten im Wartezimmer.",
+    "cloze": "waiting room",
+    "usage": "in the waiting room"
+  },
+  {
+    "id": "noun-ambulance",
+    "english": "ambulance",
+    "german": "der Krankenwagen",
+    "pos": "noun",
+    "example": "Call an ambulance, he's not breathing properly!",
+    "exampleDe": "Ruf einen Krankenwagen, er atmet nicht richtig!",
+    "cloze": "ambulance",
+    "usage": "call / take an ambulance",
+    "collocations": [
+      "call an ambulance – Krankenwagen rufen"
+    ]
+  },
+  {
+    "id": "noun-cough",
+    "english": "cough",
+    "german": "der Husten",
+    "pos": "noun",
+    "example": "I've had this cough for over a week now.",
+    "exampleDe": "Ich habe diesen Husten jetzt seit über einer Woche.",
+    "cloze": "cough",
+    "usage": "have a cough; auch Verb: to cough",
+    "collocations": [
+      "dry cough – trockener Husten",
+      "cough syrup – Hustensaft"
+    ],
+    "note": "Aussprache: 'kof'."
+  },
+  {
+    "id": "noun-dose",
+    "english": "dose",
+    "german": "die Dosis",
+    "pos": "noun",
+    "example": "Don't take more than the recommended dose.",
+    "exampleDe": "Nehmen Sie nicht mehr als die empfohlene Dosis.",
+    "cloze": "dose",
+    "usage": "take a dose; recommended dose",
+    "collocations": [
+      "recommended dose – empfohlene Dosis"
+    ]
+  },
+  {
+    "id": "noun-checkout",
+    "english": "checkout",
+    "german": "die Kasse (Supermarkt)",
+    "pos": "noun",
+    "example": "The checkout was so slow that I almost left.",
+    "exampleDe": "An der Kasse ging es so langsam, dass ich fast gegangen wäre.",
+    "cloze": "checkout",
+    "usage": "at the checkout; auch Online: checkout = Bezahlvorgang",
+    "collocations": [
+      "at the checkout – an der Kasse"
+    ],
+    "note": "Auch im Hotel: 'Checkout is at eleven.' = Auschecken bis 11 Uhr."
+  },
+  {
+    "id": "noun-trolley",
+    "english": "trolley",
+    "german": "der Einkaufswagen",
+    "pos": "noun",
+    "example": "Can you grab a trolley? We need a lot of stuff.",
+    "exampleDe": "Holst du einen Einkaufswagen? Wir brauchen viel.",
+    "cloze": "trolley",
+    "usage": "push a trolley",
+    "collocations": [
+      "shopping trolley – Einkaufswagen"
+    ],
+    "note": "US: shopping cart / cart.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-basket",
+    "english": "basket",
+    "german": "der Korb",
+    "pos": "noun",
+    "example": "I'll just take a basket, I only need a few things.",
+    "exampleDe": "Ich nehme nur einen Korb, ich brauche nur ein paar Sachen.",
+    "cloze": "basket",
+    "usage": "shopping basket; Online: add to basket (UK) / cart (US)",
+    "collocations": [
+      "add to basket – in den Warenkorb legen"
+    ]
+  },
+  {
+    "id": "noun-warranty",
+    "english": "warranty",
+    "german": "die Garantie (Hersteller)",
+    "pos": "noun",
+    "example": "It's still under warranty, so they'll fix it for free.",
+    "exampleDe": "Es ist noch in der Garantie, also reparieren sie es kostenlos.",
+    "cloze": "warranty",
+    "usage": "under warranty; auch: guarantee",
+    "collocations": [
+      "under warranty – (noch) in der Garantie",
+      "extended warranty – Garantieverlängerung"
+    ],
+    "note": "Im Alltag oft auch 'guarantee'; 'warranty' ist meist die Herstellergarantie."
+  },
+  {
+    "id": "noun-voucher",
+    "english": "voucher",
+    "german": "der Gutschein",
+    "pos": "noun",
+    "example": "I got a voucher for the spa for my birthday.",
+    "exampleDe": "Zum Geburtstag habe ich einen Wellness-Gutschein bekommen.",
+    "cloze": "voucher",
+    "usage": "redeem a voucher; gift voucher",
+    "collocations": [
+      "gift voucher – Geschenkgutschein",
+      "redeem a voucher – Gutschein einlösen"
+    ],
+    "note": "US auch: coupon / gift card."
+  },
+  {
+    "id": "noun-size",
+    "english": "size",
+    "german": "die Größe (Kleidung)",
+    "pos": "noun",
+    "example": "Do you have this in a smaller size?",
+    "exampleDe": "Haben Sie das in einer kleineren Größe?",
+    "cloze": "size",
+    "usage": "What size are you? Wrong size",
+    "collocations": [
+      "one size bigger – eine Nummer größer",
+      "one size fits all – Einheitsgröße"
+    ]
+  },
+  {
+    "id": "noun-takeaway",
+    "english": "takeaway",
+    "german": "das Essen zum Mitnehmen",
+    "pos": "noun",
+    "example": "Shall we just order a takeaway tonight?",
+    "exampleDe": "Sollen wir heute Abend einfach etwas zum Mitnehmen bestellen?",
+    "cloze": "takeaway",
+    "usage": "order a takeaway; takeaway = auch der Imbiss",
+    "collocations": [
+      "order a takeaway – Essen bestellen"
+    ],
+    "note": "US: takeout / to-go.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-starter",
+    "english": "starter",
+    "german": "die Vorspeise",
+    "pos": "noun",
+    "example": "I'll have the soup as a starter, please.",
+    "exampleDe": "Als Vorspeise nehme ich bitte die Suppe.",
+    "cloze": "starter",
+    "usage": "as a starter; for starters",
+    "collocations": [
+      "for starters – zunächst einmal; als Vorspeise"
+    ],
+    "note": "US: appetizer.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-main-course",
+    "english": "main course",
+    "german": "das Hauptgericht",
+    "pos": "noun",
+    "example": "The main course was fish with potatoes.",
+    "exampleDe": "Das Hauptgericht war Fisch mit Kartoffeln.",
+    "cloze": "main course",
+    "usage": "for the main course",
+    "collocations": [
+      "for the main course – als Hauptgang"
+    ]
+  },
+  {
+    "id": "noun-dessert",
+    "english": "dessert",
+    "german": "der Nachtisch",
+    "pos": "noun",
+    "example": "Let's skip dessert and get ice cream later.",
+    "exampleDe": "Lass uns den Nachtisch auslassen und später ein Eis holen.",
+    "cloze": "dessert",
+    "usage": "for dessert; auch UK: pudding / afters",
+    "collocations": [
+      "for dessert – zum Nachtisch"
+    ],
+    "note": "Nicht mit 'desert' (Wüste) verwechseln. 'Dessert' hat zwei s."
+  },
+  {
+    "id": "noun-portion",
+    "english": "portion",
+    "german": "die Portion",
+    "pos": "noun",
+    "example": "The portions here are huge, so maybe we should share.",
+    "exampleDe": "Die Portionen hier sind riesig, vielleicht sollten wir uns eine teilen.",
+    "cloze": "portions",
+    "usage": "a large / small portion",
+    "collocations": [
+      "a large portion – große Portion",
+      "a portion of fries – eine Portion Pommes"
+    ]
+  },
+  {
+    "id": "noun-recipe",
+    "english": "recipe",
+    "german": "das Rezept (Kochen)",
+    "pos": "noun",
+    "example": "Can you send me the recipe for that cake?",
+    "exampleDe": "Kannst du mir das Rezept für den Kuchen schicken?",
+    "cloze": "recipe",
+    "usage": "follow a recipe; a recipe for sth",
+    "collocations": [
+      "follow a recipe – Rezept befolgen",
+      "recipe for success – Erfolgsrezept"
+    ],
+    "note": "Arzt-Rezept = prescription."
+  },
+  {
+    "id": "noun-snack",
+    "english": "snack",
+    "german": "der Snack, Imbiss",
+    "pos": "noun",
+    "example": "I always take a snack to work for the afternoon.",
+    "exampleDe": "Ich nehme mir für den Nachmittag immer einen Snack zur Arbeit mit.",
+    "cloze": "snack",
+    "usage": "have a snack; auch Verb: to snack",
+    "collocations": [
+      "have a snack – einen Happen essen"
+    ]
+  },
+  {
+    "id": "noun-appetite",
+    "english": "appetite",
+    "german": "der Appetit",
+    "pos": "noun",
+    "example": "I've lost my appetite since I got that cold.",
+    "exampleDe": "Seit der Erkältung habe ich keinen Appetit mehr.",
+    "cloze": "appetite",
+    "usage": "lose / have a good appetite; Enjoy your meal = Bon appetit",
+    "collocations": [
+      "lose your appetite – den Appetit verlieren",
+      "good appetite – guter Appetit"
+    ]
+  },
+  {
+    "id": "noun-bite",
+    "english": "bite",
+    "german": "der Bissen; der Imbiss",
+    "pos": "noun",
+    "example": "Let's grab a bite to eat before the film.",
+    "exampleDe": "Lass uns vor dem Film eine Kleinigkeit essen.",
+    "cloze": "bite",
+    "usage": "grab a bite (to eat); take a bite; insect bite = Stich",
+    "collocations": [
+      "grab a bite – eine Kleinigkeit essen",
+      "mosquito bite – Mückenstich"
+    ]
+  },
+  {
+    "id": "noun-dish",
+    "english": "dish",
+    "german": "das Gericht; das Geschirr",
+    "pos": "noun",
+    "example": "The fish is their most popular dish.",
+    "exampleDe": "Der Fisch ist ihr beliebtestes Gericht.",
+    "cloze": "dish",
+    "usage": "main dish; do the dishes = abwaschen",
+    "collocations": [
+      "do the dishes – abwaschen",
+      "signature dish – Spezialität des Hauses"
+    ]
+  },
+  {
+    "id": "noun-cutlery",
+    "english": "cutlery",
+    "german": "das Besteck",
+    "pos": "noun",
+    "example": "Is there any cutlery in the drawer?",
+    "exampleDe": "Ist Besteck in der Schublade?",
+    "cloze": "cutlery",
+    "usage": "unzählbar: a set of cutlery, a knife and fork",
+    "collocations": [
+      "set of cutlery – Besteckset"
+    ],
+    "note": "US: silverware / flatware.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-napkin",
+    "english": "napkin",
+    "german": "die Serviette",
+    "pos": "noun",
+    "example": "Could we get some more napkins, please?",
+    "exampleDe": "Könnten wir bitte noch ein paar Servietten bekommen?",
+    "cloze": "napkins",
+    "usage": "paper napkin",
+    "collocations": [
+      "paper napkin – Papierserviette"
+    ],
+    "note": "UK auch: serviette."
+  },
+  {
+    "id": "noun-gathering",
+    "english": "gathering",
+    "german": "das Treffen, die Zusammenkunft",
+    "pos": "noun",
+    "example": "It's just a small gathering with close friends.",
+    "exampleDe": "Es ist nur ein kleines Treffen mit engen Freunden.",
+    "cloze": "gathering",
+    "usage": "family gathering; small gathering",
+    "collocations": [
+      "family gathering – Familientreffen",
+      "social gathering – geselliges Beisammensein"
+    ]
+  },
+  {
+    "id": "noun-invitation",
+    "english": "invitation",
+    "german": "die Einladung",
+    "pos": "noun",
+    "example": "Thanks for the invitation. I'd love to come.",
+    "exampleDe": "Danke für die Einladung. Ich komme sehr gern.",
+    "cloze": "invitation",
+    "usage": "accept / decline an invitation; send an invitation",
+    "collocations": [
+      "accept an invitation – Einladung annehmen",
+      "decline an invitation – Einladung ablehnen"
+    ]
+  },
+  {
+    "id": "noun-occasion",
+    "english": "occasion",
+    "german": "der Anlass",
+    "pos": "noun",
+    "example": "We only use these glasses on special occasions.",
+    "exampleDe": "Wir benutzen diese Gläser nur zu besonderen Anlässen.",
+    "cloze": "occasions",
+    "usage": "on this occasion; special occasion",
+    "collocations": [
+      "special occasion – besonderer Anlass",
+      "on occasion – gelegentlich"
+    ]
+  },
+  {
+    "id": "noun-gossip",
+    "english": "gossip",
+    "german": "der Klatsch; der Tratsch",
+    "pos": "noun",
+    "example": "I don't want to hear any more office gossip.",
+    "exampleDe": "Ich will keinen Büroklatsch mehr hören.",
+    "cloze": "gossip",
+    "usage": "unzählbar; auch Verb: to gossip; auch Person: he's a gossip",
+    "collocations": [
+      "office gossip – Büroklatsch"
+    ]
+  },
+  {
+    "id": "noun-argument",
+    "english": "argument",
+    "german": "der Streit; das Argument",
+    "pos": "noun",
+    "example": "They had an argument about money last night.",
+    "exampleDe": "Sie hatten gestern Abend Streit wegen Geld.",
+    "cloze": "argument",
+    "usage": "have an argument with sb; auch: Beweisgrund",
+    "collocations": [
+      "have an argument – sich streiten",
+      "win an argument – einen Streit gewinnen, recht behalten"
+    ]
+  },
+  {
+    "id": "noun-fuss",
+    "english": "fuss",
+    "german": "das Theater, die Aufregung",
+    "pos": "noun",
+    "example": "Please don't make a fuss, it's only a small scratch.",
+    "exampleDe": "Mach bitte kein Theater, es ist nur ein kleiner Kratzer.",
+    "cloze": "fuss",
+    "usage": "make a fuss about sth; kick up a fuss",
+    "collocations": [
+      "make a fuss – Theater machen",
+      "without any fuss – ohne großes Aufheben"
+    ]
+  },
+  {
+    "id": "noun-benefit",
+    "english": "benefit",
+    "german": "der Vorteil; die (Sozial-)Leistung",
+    "pos": "noun",
+    "example": "One benefit of working from home is no commute.",
+    "exampleDe": "Ein Vorteil von Homeoffice ist, dass der Arbeitsweg wegfällt.",
+    "cloze": "benefit",
+    "usage": "the benefits of; employee benefits; benefit from",
+    "collocations": [
+      "employee benefits – Zusatzleistungen",
+      "give sb the benefit of the doubt – jdm. im Zweifel glauben"
+    ]
+  },
+  {
+    "id": "noun-risk",
+    "english": "risk",
+    "german": "das Risiko",
+    "pos": "noun",
+    "example": "There's a risk the flight might be cancelled.",
+    "exampleDe": "Es besteht das Risiko, dass der Flug gestrichen wird.",
+    "cloze": "risk",
+    "usage": "take a risk; run the risk of; at risk",
+    "collocations": [
+      "take a risk – ein Risiko eingehen",
+      "at risk – gefährdet"
+    ]
+  },
+  {
+    "id": "noun-damage",
+    "english": "damage",
+    "german": "der Schaden",
+    "pos": "noun",
+    "example": "The storm caused a lot of damage to the roof.",
+    "exampleDe": "Der Sturm hat am Dach viel Schaden angerichtet.",
+    "cloze": "damage",
+    "usage": "unzählbar: cause / do damage; Plural 'damages' = Schadenersatz",
+    "collocations": [
+      "cause damage – Schaden verursachen",
+      "water damage – Wasserschaden"
+    ]
+  },
+  {
+    "id": "noun-pressure",
+    "english": "pressure",
+    "german": "der Druck",
+    "pos": "noun",
+    "example": "I work better when I'm under pressure.",
+    "exampleDe": "Ich arbeite besser, wenn ich unter Druck stehe.",
+    "cloze": "pressure",
+    "usage": "under pressure; put pressure on sb; blood pressure",
+    "collocations": [
+      "under pressure – unter Druck",
+      "peer pressure – Gruppenzwang",
+      "blood pressure – Blutdruck"
+    ]
+  },
+  {
+    "id": "noun-stress",
+    "english": "stress",
+    "german": "der Stress",
+    "pos": "noun",
+    "example": "I've been under a lot of stress at work lately.",
+    "exampleDe": "Ich habe in letzter Zeit bei der Arbeit viel Stress.",
+    "cloze": "stress",
+    "usage": "unzählbar; under stress; cause stress",
+    "collocations": [
+      "under stress – unter Stress",
+      "stress level – Stresspegel"
+    ]
+  },
+  {
+    "id": "noun-trouble",
+    "english": "trouble",
+    "german": "der Ärger, die Schwierigkeiten",
+    "pos": "noun",
+    "example": "I'm in trouble if my boss finds out.",
+    "exampleDe": "Ich bekomme Ärger, wenn mein Chef es herausfindet.",
+    "cloze": "trouble",
+    "usage": "in trouble; have trouble doing sth; no trouble",
+    "collocations": [
+      "in trouble – in Schwierigkeiten",
+      "have trouble doing sth – Probleme haben, etw. zu tun"
+    ]
+  },
+  {
+    "id": "noun-fault",
+    "english": "fault",
+    "german": "die Schuld; der Fehler",
+    "pos": "noun",
+    "example": "Sorry, that was my fault. I should've checked.",
+    "exampleDe": "Tut mir leid, das war meine Schuld. Ich hätte nachsehen sollen.",
+    "cloze": "fault",
+    "usage": "It's my fault; at fault; find fault with",
+    "collocations": [
+      "my fault – meine Schuld",
+      "at fault – schuld daran"
+    ],
+    "note": "Auch technischer Defekt: 'a fault in the system'."
+  },
+  {
+    "id": "noun-mistake",
+    "english": "mistake",
+    "german": "der Fehler, Irrtum",
+    "pos": "noun",
+    "example": "It was a silly mistake. I typed the wrong number.",
+    "exampleDe": "Es war ein dummer Fehler. Ich habe die falsche Zahl getippt.",
+    "cloze": "mistake",
+    "usage": "make a mistake (nicht 'do'); by mistake = aus Versehen",
+    "collocations": [
+      "make a mistake – einen Fehler machen",
+      "by mistake – aus Versehen"
+    ]
+  },
+  {
+    "id": "noun-lack",
+    "english": "lack",
+    "german": "der Mangel",
+    "pos": "noun",
+    "example": "The project failed because of a lack of funding.",
+    "exampleDe": "Das Projekt scheiterte an fehlenden Geldmitteln.",
+    "cloze": "lack",
+    "usage": "a lack of sth; for lack of",
+    "collocations": [
+      "lack of sleep – Schlafmangel",
+      "lack of time – Zeitmangel"
+    ]
+  },
+  {
+    "id": "noun-shortage",
+    "english": "shortage",
+    "german": "der Mangel, die Knappheit",
+    "pos": "noun",
+    "example": "There's a shortage of nurses in many hospitals.",
+    "exampleDe": "In vielen Krankenhäusern gibt es einen Mangel an Pflegekräften.",
+    "cloze": "shortage",
+    "usage": "a shortage of sth",
+    "collocations": [
+      "staff shortage – Personalmangel",
+      "housing shortage – Wohnungsknappheit"
+    ]
+  },
+  {
+    "id": "noun-improvement",
+    "english": "improvement",
+    "german": "die Verbesserung",
+    "pos": "noun",
+    "example": "There's been a big improvement in your English.",
+    "exampleDe": "Dein Englisch hat sich deutlich verbessert.",
+    "cloze": "improvement",
+    "usage": "an improvement in / on sth; room for improvement",
+    "collocations": [
+      "room for improvement – Luft nach oben",
+      "a big improvement – eine deutliche Verbesserung"
+    ]
+  },
+  {
+    "id": "noun-progress",
+    "english": "progress",
+    "german": "der Fortschritt",
+    "pos": "noun",
+    "example": "We're making good progress on the new website.",
+    "exampleDe": "Wir kommen mit der neuen Website gut voran.",
+    "cloze": "progress",
+    "usage": "unzählbar: make progress, some progress (nicht 'a progress')",
+    "collocations": [
+      "make progress – Fortschritte machen",
+      "in progress – in Arbeit"
+    ],
+    "note": "Aussprache Nomen: PRO-gress (Verb: pro-GRESS)."
+  },
+  {
+    "id": "noun-approach",
+    "english": "approach",
+    "german": "der Ansatz, die Herangehensweise",
+    "pos": "noun",
+    "example": "I like your approach to solving this problem.",
+    "exampleDe": "Mir gefällt dein Ansatz, dieses Problem zu lösen.",
+    "cloze": "approach",
+    "usage": "an approach to sth; take a different approach",
+    "collocations": [
+      "take a new approach – neuen Ansatz wählen",
+      "approach to – Ansatz für"
+    ]
+  },
+  {
+    "id": "noun-attitude",
+    "english": "attitude",
+    "german": "die Einstellung, Haltung",
+    "pos": "noun",
+    "example": "Her positive attitude makes everyone feel better.",
+    "exampleDe": "Ihre positive Einstellung tut allen gut.",
+    "cloze": "attitude",
+    "usage": "a positive attitude; attitude towards sth; auch: 'He's got attitude' = er ist aufmüpfig",
+    "collocations": [
+      "positive attitude – positive Haltung",
+      "attitude to work – Einstellung zur Arbeit"
+    ]
+  },
+  {
+    "id": "noun-impression",
+    "english": "impression",
+    "german": "der Eindruck",
+    "pos": "noun",
+    "example": "What was your first impression of the new manager?",
+    "exampleDe": "Was war dein erster Eindruck von der neuen Chefin?",
+    "cloze": "impression",
+    "usage": "make a good impression; first impression; get the impression that",
+    "collocations": [
+      "make a good impression – einen guten Eindruck machen",
+      "first impression – erster Eindruck"
+    ]
+  },
+  {
+    "id": "noun-reputation",
+    "english": "reputation",
+    "german": "der Ruf",
+    "pos": "noun",
+    "example": "The restaurant has a great reputation round here.",
+    "exampleDe": "Das Restaurant hat hier in der Gegend einen super Ruf.",
+    "cloze": "reputation",
+    "usage": "have a good / bad reputation; ruin your reputation",
+    "collocations": [
+      "good reputation – guter Ruf",
+      "ruin your reputation – seinen Ruf ruinieren"
+    ]
+  },
+  {
+    "id": "noun-temper",
+    "english": "temper",
+    "german": "das aufbrausende Temperament; die Laune",
+    "pos": "noun",
+    "example": "He has a terrible temper when he's tired.",
+    "exampleDe": "Er ist furchtbar jähzornig, wenn er müde ist.",
+    "cloze": "temper",
+    "usage": "lose your temper; have a bad temper",
+    "collocations": [
+      "lose your temper – die Beherrschung verlieren",
+      "have a short temper – leicht aufbrausen"
+    ]
+  },
+  {
+    "id": "noun-relief",
+    "english": "relief",
+    "german": "die Erleichterung",
+    "pos": "noun",
+    "example": "What a relief! I thought I'd lost my wallet.",
+    "exampleDe": "Was für eine Erleichterung! Ich dachte, ich hätte mein Portemonnaie verloren.",
+    "cloze": "relief",
+    "usage": "What a relief!; sigh of relief; pain relief",
+    "collocations": [
+      "sigh of relief – Seufzer der Erleichterung",
+      "pain relief – Schmerzlinderung"
+    ]
+  },
+  {
+    "id": "noun-treat",
+    "english": "treat",
+    "german": "die kleine Belohnung, der Genuss; die Einladung ('my treat')",
+    "pos": "noun",
+    "example": "Put your wallet away, dinner's my treat.",
+    "exampleDe": "Steck dein Portemonnaie weg, das Essen geht auf mich.",
+    "cloze": "treat",
+    "usage": "a treat; It's my treat = Ich lade dich ein",
+    "collocations": [
+      "it's my treat – das geht auf mich",
+      "a special treat – eine besondere Freude"
+    ],
+    "note": "Auch Verb: behandeln; 'treat sb to sth' = jdn. zu etwas einladen."
+  },
+  {
+    "id": "noun-reminder",
+    "english": "reminder",
+    "german": "die Erinnerung",
+    "pos": "noun",
+    "example": "I got a reminder about my dentist appointment.",
+    "exampleDe": "Ich habe eine Erinnerung an meinen Zahnarzttermin bekommen.",
+    "cloze": "reminder",
+    "usage": "send / set a reminder",
+    "collocations": [
+      "set a reminder – Erinnerung einstellen",
+      "friendly reminder – freundliche Erinnerung"
+    ]
+  },
+  {
+    "id": "noun-charger",
+    "english": "charger",
+    "german": "das Ladegerät",
+    "pos": "noun",
+    "example": "Does anyone have a phone charger I could borrow?",
+    "exampleDe": "Hat jemand ein Ladegerät, das ich mir ausleihen könnte?",
+    "cloze": "charger",
+    "usage": "phone charger; plug in a charger",
+    "collocations": [
+      "phone charger – Handyladegerät"
+    ]
+  },
+  {
+    "id": "noun-battery",
+    "english": "battery",
+    "german": "der Akku; die Batterie",
+    "pos": "noun",
+    "example": "My battery is almost dead, so I'll text you later.",
+    "exampleDe": "Mein Akku ist fast leer, ich schreibe dir später.",
+    "cloze": "battery",
+    "usage": "battery is dead / low / flat (UK); run out of battery",
+    "collocations": [
+      "low battery – Akku fast leer",
+      "battery life – Akkulaufzeit"
+    ]
+  },
+  {
+    "id": "noun-signal",
+    "english": "signal",
+    "german": "das Signal; der Empfang (Handy)",
+    "pos": "noun",
+    "example": "I can't get any signal in this part of town.",
+    "exampleDe": "In diesem Stadtteil habe ich keinen Empfang.",
+    "cloze": "signal",
+    "usage": "get / lose a signal; no signal",
+    "collocations": [
+      "lose signal – Empfang verlieren",
+      "weak signal – schwaches Signal"
+    ]
+  },
+  {
+    "id": "noun-notification",
+    "english": "notification",
+    "german": "die Benachrichtigung",
+    "pos": "noun",
+    "example": "I turned off notifications because they were annoying.",
+    "exampleDe": "Ich habe die Benachrichtigungen ausgeschaltet, weil sie nervten.",
+    "cloze": "notifications",
+    "usage": "turn on / off notifications; get a notification",
+    "collocations": [
+      "turn off notifications – Benachrichtigungen ausschalten"
+    ]
+  },
+  {
+    "id": "noun-attachment",
+    "english": "attachment",
+    "german": "der Anhang (E-Mail)",
+    "pos": "noun",
+    "example": "I forgot to add the attachment to my email.",
+    "exampleDe": "Ich habe vergessen, die Datei an meine E-Mail anzuhängen.",
+    "cloze": "attachment",
+    "usage": "open / add an attachment; see attached",
+    "collocations": [
+      "open an attachment – Anhang öffnen",
+      "please see attached – siehe Anhang"
+    ]
+  },
+  {
+    "id": "noun-voicemail",
+    "english": "voicemail",
+    "german": "die Mailbox",
+    "pos": "noun",
+    "example": "She didn't pick up, so I left a voicemail.",
+    "exampleDe": "Sie ist nicht rangegangen, also habe ich ihr auf die Mailbox gesprochen.",
+    "cloze": "voicemail",
+    "usage": "leave a voicemail; check voicemail",
+    "collocations": [
+      "leave a voicemail – Nachricht auf die Mailbox sprechen"
+    ]
+  },
+  {
+    "id": "noun-tax",
+    "english": "tax",
+    "german": "die Steuer",
+    "pos": "noun",
+    "example": "Is tax included in the price or added on top?",
+    "exampleDe": "Ist die Steuer im Preis enthalten oder kommt sie obendrauf?",
+    "cloze": "tax",
+    "usage": "pay tax; income tax; before / after tax",
+    "collocations": [
+      "income tax – Einkommensteuer",
+      "tax return – Steuererklärung",
+      "sales tax – Umsatzsteuer (US)"
+    ]
+  },
+  {
+    "id": "noun-budget",
+    "english": "budget",
+    "german": "das Budget",
+    "pos": "noun",
+    "example": "We're on a tight budget this month.",
+    "exampleDe": "Wir haben diesen Monat ein knappes Budget.",
+    "cloze": "budget",
+    "usage": "on a budget; stay within budget; over budget",
+    "collocations": [
+      "on a tight budget – mit knappem Budget",
+      "over budget – über dem Budget"
+    ]
+  },
+  {
+    "id": "noun-savings",
+    "english": "savings",
+    "german": "die Ersparnisse",
+    "pos": "noun",
+    "example": "She used up all her savings on the deposit.",
+    "exampleDe": "Sie hat ihre gesamten Ersparnisse für die Anzahlung aufgebraucht.",
+    "cloze": "savings",
+    "usage": "immer Plural; savings account = Sparkonto",
+    "collocations": [
+      "savings account – Sparkonto",
+      "live off your savings – von Erspartem leben"
+    ]
+  },
+  {
+    "id": "noun-debt",
+    "english": "debt",
+    "german": "die Schulden, die Schuld",
+    "pos": "noun",
+    "example": "He's still paying off his student debt.",
+    "exampleDe": "Er zahlt immer noch seine Studienschulden ab.",
+    "cloze": "debt",
+    "usage": "be in debt; pay off a debt; Aussprache 'det'",
+    "collocations": [
+      "be in debt – verschuldet sein",
+      "pay off a debt – Schulden abbezahlen"
+    ],
+    "note": "Das 'b' wird nicht gesprochen."
+  },
+  {
+    "id": "noun-loan",
+    "english": "loan",
+    "german": "der Kredit, das Darlehen",
+    "pos": "noun",
+    "example": "They took out a loan to buy a car.",
+    "exampleDe": "Sie haben einen Kredit aufgenommen, um ein Auto zu kaufen.",
+    "cloze": "loan",
+    "usage": "take out / pay back a loan; Verb: to lend",
+    "collocations": [
+      "take out a loan – Kredit aufnehmen",
+      "student loan – Studienkredit"
+    ]
+  },
+  {
+    "id": "noun-income",
+    "english": "income",
+    "german": "das Einkommen",
+    "pos": "noun",
+    "example": "Their combined income is just enough to live on.",
+    "exampleDe": "Ihr gemeinsames Einkommen reicht gerade zum Leben.",
+    "cloze": "income",
+    "usage": "unzählbar; low income; household income",
+    "collocations": [
+      "household income – Haushaltseinkommen",
+      "low income – niedriges Einkommen"
+    ]
+  },
+  {
+    "id": "noun-expense",
+    "english": "expense",
+    "german": "die Ausgabe, Kosten",
+    "pos": "noun",
+    "example": "Rent is our biggest expense each month.",
+    "exampleDe": "Die Miete ist jeden Monat unser größter Ausgabeposten.",
+    "cloze": "expense",
+    "usage": "at the expense of; expenses = Spesen",
+    "collocations": [
+      "business expenses – Geschäftsausgaben",
+      "at the expense of – auf Kosten von"
+    ],
+    "note": "Plural 'expenses' oft = Spesen: 'on expenses' = auf Spesen."
+  },
+  {
+    "id": "noun-wallet",
+    "english": "wallet",
+    "german": "das Portemonnaie, die Brieftasche",
+    "pos": "noun",
+    "example": "I think I left my wallet on the train.",
+    "exampleDe": "Ich glaube, ich habe mein Portemonnaie im Zug liegen lassen.",
+    "cloze": "wallet",
+    "usage": "lose / pick up your wallet",
+    "collocations": [
+      "lose your wallet – das Portemonnaie verlieren"
+    ],
+    "note": "US 'purse' = Handtasche; UK 'purse' = Geldbörse."
+  },
+  {
+    "id": "noun-boarding-pass",
+    "english": "boarding pass",
+    "german": "die Bordkarte",
+    "pos": "noun",
+    "example": "Have your boarding pass and passport ready, please.",
+    "exampleDe": "Halten Sie bitte Bordkarte und Reisepass bereit.",
+    "cloze": "boarding pass",
+    "usage": "show / print your boarding pass",
+    "collocations": [
+      "mobile boarding pass – digitale Bordkarte"
+    ]
+  },
+  {
+    "id": "noun-connection",
+    "english": "connection",
+    "german": "die Verbindung; der Anschluss (Zug, Flug)",
+    "pos": "noun",
+    "example": "I missed my connection in Frankfurt.",
+    "exampleDe": "Ich habe in Frankfurt meinen Anschluss verpasst.",
+    "cloze": "connection",
+    "usage": "miss / catch a connection; connecting flight",
+    "collocations": [
+      "miss your connection – Anschluss verpassen",
+      "connecting flight – Anschlussflug"
+    ],
+    "note": "Auch Internetverbindung: 'a bad connection'."
+  },
+  {
+    "id": "noun-itinerary",
+    "english": "itinerary",
+    "german": "der Reiseplan",
+    "pos": "noun",
+    "example": "Here's the itinerary for our four days in Rome.",
+    "exampleDe": "Hier ist der Reiseplan für unsere vier Tage in Rom.",
+    "cloze": "itinerary",
+    "usage": "plan an itinerary; flight itinerary",
+    "collocations": [
+      "travel itinerary – Reiseroute"
+    ],
+    "note": "Aussprache: eye-TIN-er-air-ee."
+  },
+  {
+    "id": "noun-exchange-rate",
+    "english": "exchange rate",
+    "german": "der Wechselkurs",
+    "pos": "noun",
+    "example": "The exchange rate at the airport is terrible.",
+    "exampleDe": "Der Wechselkurs am Flughafen ist furchtbar.",
+    "cloze": "exchange rate",
+    "usage": "a good / bad exchange rate",
+    "collocations": [
+      "current exchange rate – aktueller Wechselkurs"
+    ]
+  },
+  {
+    "id": "noun-timetable",
+    "english": "timetable",
+    "german": "der Fahrplan; der Stundenplan",
+    "pos": "noun",
+    "example": "Let's check the train timetable online first.",
+    "exampleDe": "Schauen wir zuerst online im Fahrplan nach.",
+    "cloze": "timetable",
+    "usage": "check the timetable; bus timetable",
+    "collocations": [
+      "bus timetable – Busfahrplan"
+    ],
+    "note": "US: schedule (z. B. train schedule).",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-platform",
+    "english": "platform",
+    "german": "der Bahnsteig",
+    "pos": "noun",
+    "example": "The train to Leeds leaves from platform four.",
+    "exampleDe": "Der Zug nach Leeds fährt von Gleis vier ab.",
+    "cloze": "platform",
+    "usage": "on platform 4; platform change",
+    "collocations": [
+      "platform number – Gleisnummer"
+    ],
+    "note": "Auch Plattform (Internet)."
+  },
+  {
+    "id": "noun-rush-hour",
+    "english": "rush hour",
+    "german": "die Stoßzeit, der Berufsverkehr",
+    "pos": "noun",
+    "example": "Try to avoid the tube during rush hour.",
+    "exampleDe": "Versuch, die U-Bahn zur Stoßzeit zu meiden.",
+    "cloze": "rush hour",
+    "usage": "during rush hour; rush-hour traffic",
+    "collocations": [
+      "rush hour traffic – Berufsverkehr",
+      "avoid rush hour – Stoßzeit meiden"
+    ]
+  },
+  {
+    "id": "noun-souvenir",
+    "english": "souvenir",
+    "german": "das Souvenir, Andenken",
+    "pos": "noun",
+    "example": "I bought a small souvenir for my sister.",
+    "exampleDe": "Ich habe ein kleines Mitbringsel für meine Schwester gekauft.",
+    "cloze": "souvenir",
+    "usage": "buy a souvenir; Betonung auf der letzten Silbe",
+    "collocations": [
+      "souvenir shop – Souvenirladen"
+    ],
+    "note": "Aussprache: soo-və-NEER."
+  },
+  {
+    "id": "noun-stranger",
+    "english": "stranger",
+    "german": "der Fremde, die Fremde",
+    "pos": "noun",
+    "example": "A complete stranger started chatting to me on the bus.",
+    "exampleDe": "Im Bus hat mich ein völlig Fremder angequatscht.",
+    "cloze": "stranger",
+    "usage": "a complete stranger",
+    "collocations": [
+      "complete stranger – völlig Fremder"
+    ]
+  },
+  {
+    "id": "noun-acquaintance",
+    "english": "acquaintance",
+    "german": "der Bekannte, die Bekannte",
+    "pos": "noun",
+    "example": "He's more of an acquaintance than a friend.",
+    "exampleDe": "Er ist eher ein Bekannter als ein Freund.",
+    "cloze": "acquaintance",
+    "usage": "an acquaintance; make sb's acquaintance (förmlich)",
+    "collocations": [
+      "a business acquaintance – Geschäftsbekannter"
+    ],
+    "note": "Kein Freund; lockerer: 'someone I know'."
+  },
+  {
+    "id": "noun-relative",
+    "english": "relative",
+    "german": "der Verwandte",
+    "pos": "noun",
+    "example": "We're having relatives over for the weekend.",
+    "exampleDe": "Wir haben am Wochenende Verwandte zu Besuch.",
+    "cloze": "relatives",
+    "usage": "close relative; distant relative",
+    "collocations": [
+      "close relative – enger Verwandter",
+      "distant relative – entfernter Verwandter"
+    ],
+    "note": "Auch Adjektiv: relativ."
+  },
+  {
+    "id": "noun-guest",
+    "english": "guest",
+    "german": "der Gast",
+    "pos": "noun",
+    "example": "We have guests coming for dinner tonight.",
+    "exampleDe": "Heute Abend kommen Gäste zum Abendessen.",
+    "cloze": "guests",
+    "usage": "guest of honour; hotel guest",
+    "collocations": [
+      "house guest – Übernachtungsgast",
+      "guest list – Gästeliste"
+    ]
+  },
+  {
+    "id": "noun-audience",
+    "english": "audience",
+    "german": "das Publikum",
+    "pos": "noun",
+    "example": "The audience clapped for almost five minutes.",
+    "exampleDe": "Das Publikum klatschte fast fünf Minuten lang.",
+    "cloze": "audience",
+    "usage": "in the audience; kollektiv (UK: The audience were)",
+    "collocations": [
+      "in the audience – im Publikum",
+      "target audience – Zielgruppe"
+    ],
+    "note": "Nicht 'Audienz'."
+  },
+  {
+    "id": "noun-furniture",
+    "english": "furniture",
+    "german": "die Möbel",
+    "pos": "noun",
+    "example": "We still need to buy some furniture for the flat.",
+    "exampleDe": "Wir müssen für die Wohnung noch Möbel kaufen.",
+    "cloze": "furniture",
+    "usage": "unzählbar: some furniture, a piece of furniture",
+    "collocations": [
+      "a piece of furniture – ein Möbelstück",
+      "garden furniture – Gartenmöbel"
+    ],
+    "note": "Kein Plural: 'furnitures' ist falsch."
+  },
+  {
+    "id": "noun-equipment",
+    "english": "equipment",
+    "german": "die Ausrüstung, Geräte",
+    "pos": "noun",
+    "example": "Do you provide the equipment, or do we bring our own?",
+    "exampleDe": "Stellen Sie die Ausrüstung, oder bringen wir unsere eigene mit?",
+    "cloze": "equipment",
+    "usage": "unzählbar: some equipment, a piece of equipment",
+    "collocations": [
+      "safety equipment – Sicherheitsausrüstung",
+      "a piece of equipment – ein Gerät"
+    ]
+  },
+  {
+    "id": "noun-information",
+    "english": "information",
+    "german": "die Information(en)",
+    "pos": "noun",
+    "example": "I need some more information about the course.",
+    "exampleDe": "Ich brauche noch ein paar Informationen zum Kurs.",
+    "cloze": "information",
+    "usage": "unzählbar: some information, a piece of information (nie 'informations')",
+    "collocations": [
+      "a piece of information – eine Information",
+      "for more information – für weitere Informationen"
+    ],
+    "note": "Kein Plural, auch wenn deutsch 'Informationen'."
+  },
+  {
+    "id": "noun-news",
+    "english": "news",
+    "german": "die Nachricht(en)",
+    "pos": "noun",
+    "example": "I've got some great news to tell you!",
+    "exampleDe": "Ich habe tolle Neuigkeiten für dich!",
+    "cloze": "news",
+    "usage": "unzählbar (mit -s, aber Singular): The news is good; a piece of news",
+    "collocations": [
+      "good news – gute Nachrichten",
+      "break the news – die Neuigkeit überbringen",
+      "a piece of news – eine Neuigkeit"
+    ]
+  },
+  {
+    "id": "noun-accommodation",
+    "english": "accommodation",
+    "german": "die Unterkunft",
+    "pos": "noun",
+    "example": "We booked our accommodation three months ahead.",
+    "exampleDe": "Wir haben unsere Unterkunft drei Monate im Voraus gebucht.",
+    "cloze": "accommodation",
+    "usage": "unzählbar (UK); US: accommodations; find accommodation",
+    "collocations": [
+      "find accommodation – Unterkunft finden",
+      "budget accommodation – günstige Unterkunft"
+    ],
+    "note": "Zwei c, zwei m."
+  },
+  {
+    "id": "noun-scenery",
+    "english": "scenery",
+    "german": "die Landschaft (Aussicht)",
+    "pos": "noun",
+    "example": "The scenery along the coast is absolutely stunning.",
+    "exampleDe": "Die Landschaft entlang der Küste ist absolut atemberaubend.",
+    "cloze": "scenery",
+    "usage": "unzählbar; enjoy the scenery; stunning scenery",
+    "collocations": [
+      "stunning scenery – atemberaubende Landschaft"
+    ],
+    "note": "'Scenery' betont den schönen Anblick; 'landscape' meint die Landschaft als Gelände oder Gesamtbild."
+  },
+  {
+    "id": "noun-knowledge",
+    "english": "knowledge",
+    "german": "das Wissen",
+    "pos": "noun",
+    "example": "His knowledge of local history is impressive.",
+    "exampleDe": "Sein Wissen über die lokale Geschichte ist beeindruckend.",
+    "cloze": "knowledge",
+    "usage": "unzählbar; to my knowledge = soweit ich weiß",
+    "collocations": [
+      "to my knowledge – soweit ich weiß",
+      "general knowledge – Allgemeinwissen"
+    ],
+    "note": "Das 'k' wird nicht gesprochen."
+  },
+  {
+    "id": "noun-research",
+    "english": "research",
+    "german": "die Forschung; die Recherche",
+    "pos": "noun",
+    "example": "I did some research before booking the flights.",
+    "exampleDe": "Ich habe vor der Flugbuchung etwas recherchiert.",
+    "cloze": "research",
+    "usage": "unzählbar: do research, some research",
+    "collocations": [
+      "do research – recherchieren",
+      "carry out research – Forschung betreiben"
+    ]
+  },
+  {
+    "id": "noun-amount",
+    "english": "amount",
+    "german": "die Menge, der Betrag",
+    "pos": "noun",
+    "example": "Please pay the full amount before Friday.",
+    "exampleDe": "Bitte zahlen Sie den vollen Betrag bis Freitag.",
+    "cloze": "amount",
+    "usage": "amount (unzählbar) vs. number (zählbar); a large amount of",
+    "collocations": [
+      "a large amount of money – eine große Menge Geld",
+      "total amount – Gesamtbetrag"
+    ]
+  },
+  {
+    "id": "noun-pile",
+    "english": "pile",
+    "german": "der Stapel, Haufen",
+    "pos": "noun",
+    "example": "There's a huge pile of papers on my desk.",
+    "exampleDe": "Auf meinem Schreibtisch liegt ein riesiger Stapel Papiere.",
+    "cloze": "pile",
+    "usage": "a pile of; piles of (informell: jede Menge)",
+    "collocations": [
+      "pile of papers – Papierstapel",
+      "piles of – jede Menge"
+    ]
+  },
+  {
+    "id": "noun-bunch",
+    "english": "bunch",
+    "german": "der Strauß, die Gruppe",
+    "pos": "noun",
+    "example": "I bought a bunch of flowers for my mum.",
+    "exampleDe": "Ich habe meiner Mutter einen Blumenstrauß gekauft.",
+    "cloze": "bunch",
+    "usage": "a bunch of flowers / grapes; a bunch of guys (informell)",
+    "collocations": [
+      "bunch of flowers – Blumenstrauß",
+      "a bunch of – (informell) jede Menge, ein Haufen"
+    ]
+  },
+  {
+    "id": "noun-gap",
+    "english": "gap",
+    "german": "die Lücke",
+    "pos": "noun",
+    "example": "Mind the gap between the train and the platform.",
+    "exampleDe": "Bitte achten Sie auf den Spalt zwischen Zug und Bahnsteig.",
+    "cloze": "gap",
+    "usage": "a gap in sth; gap year; mind the gap",
+    "collocations": [
+      "gap year – Auszeit (z. B. zwischen Schule und Studium)",
+      "mind the gap – Vorsicht, Spalt"
+    ]
+  },
+  {
+    "id": "noun-rumour",
+    "english": "rumour",
+    "german": "das Gerücht",
+    "pos": "noun",
+    "example": "There's a rumour that the shop will close soon.",
+    "exampleDe": "Es gibt ein Gerücht, dass der Laden bald schließt.",
+    "cloze": "rumour",
+    "usage": "spread a rumour; There's a rumour that...",
+    "collocations": [
+      "spread a rumour – ein Gerücht verbreiten",
+      "rumour has it – es heißt, dass"
+    ],
+    "note": "US: rumor.",
+    "variant": "UK"
+  },
+  {
+    "id": "noun-pace",
+    "english": "pace",
+    "german": "das Tempo",
+    "pos": "noun",
+    "example": "I can't keep up with this pace for much longer.",
+    "exampleDe": "Ich kann dieses Tempo nicht mehr lange halten.",
+    "cloze": "pace",
+    "usage": "at a slow pace; keep pace with; pace of life",
+    "collocations": [
+      "keep up the pace – das Tempo halten",
+      "at your own pace – in eigenem Tempo"
+    ],
+    "note": "Aussprache: 'peis'."
+  },
+  {
+    "id": "noun-range",
+    "english": "range",
+    "german": "die Auswahl; die Bandbreite",
+    "pos": "noun",
+    "example": "The shop sells a wide range of organic products.",
+    "exampleDe": "Der Laden führt eine große Auswahl an Bioprodukten.",
+    "cloze": "range",
+    "usage": "a wide range of; in the range of",
+    "collocations": [
+      "wide range of – breite Palette von",
+      "price range – Preisspanne"
+    ]
+  },
+  {
+    "id": "noun-rate",
+    "english": "rate",
+    "german": "die Rate, Quote; der Satz (Zinssatz, Stundensatz)",
+    "pos": "noun",
+    "example": "The interest rate has gone up again this year.",
+    "exampleDe": "Der Zinssatz ist dieses Jahr wieder gestiegen.",
+    "cloze": "rate",
+    "usage": "interest rate; at a fast rate; at any rate",
+    "collocations": [
+      "interest rate – Zinssatz",
+      "at any rate – auf jeden Fall",
+      "hourly rate – Stundensatz"
+    ],
+    "note": "Ratenzahlung heißt nicht 'rate', sondern 'instalment'."
+  },
+  {
+    "id": "noun-deal",
+    "english": "deal",
+    "german": "das Geschäft, Angebot",
+    "pos": "noun",
+    "example": "That's a great deal. I'll take it.",
+    "exampleDe": "Das ist ein super Angebot. Ich nehme es.",
+    "cloze": "deal",
+    "usage": "get / make a deal; It's a deal!; a great deal of = sehr viel",
+    "collocations": [
+      "it's a deal – abgemacht",
+      "big deal – na und?",
+      "a great deal – sehr viel"
+    ]
+  },
+  {
+    "id": "noun-shortcut",
+    "english": "shortcut",
+    "german": "die Abkürzung",
+    "pos": "noun",
+    "example": "I know a shortcut through the park.",
+    "exampleDe": "Ich kenne eine Abkürzung durch den Park.",
+    "cloze": "shortcut",
+    "usage": "take a shortcut; keyboard shortcut",
+    "collocations": [
+      "take a shortcut – eine Abkürzung nehmen",
+      "keyboard shortcut – Tastenkürzel"
+    ]
+  },
+  {
+    "id": "noun-hint",
+    "english": "hint",
+    "german": "der Hinweis, Tipp",
+    "pos": "noun",
+    "example": "Give me a hint, I can't guess the answer.",
+    "exampleDe": "Gib mir einen Hinweis, ich komme nicht auf die Antwort.",
+    "cloze": "hint",
+    "usage": "give / drop a hint; take a hint = den Wink verstehen",
+    "collocations": [
+      "drop a hint – eine Andeutung machen",
+      "take the hint – den Wink verstehen"
+    ]
+  },
+  {
+    "id": "noun-background",
+    "english": "background",
+    "german": "der Hintergrund; der Werdegang",
+    "pos": "noun",
+    "example": "She has a background in marketing and design.",
+    "exampleDe": "Sie hat einen beruflichen Hintergrund in Marketing und Design.",
+    "cloze": "background",
+    "usage": "in the background; educational background",
+    "collocations": [
+      "background noise – Hintergrundgeräusche",
+      "background check – Hintergrundüberprüfung"
+    ]
+  },
+  {
+    "id": "noun-workout",
+    "english": "workout",
+    "german": "das Training",
+    "pos": "noun",
+    "example": "I did a quick workout before work this morning.",
+    "exampleDe": "Ich habe heute früh vor der Arbeit ein kurzes Training gemacht.",
+    "cloze": "workout",
+    "usage": "do / have a workout",
+    "collocations": [
+      "do a workout – trainieren",
+      "home workout – Training zu Hause"
+    ]
+  },
+  {
+    "id": "noun-cash",
+    "english": "cash",
+    "german": "das Bargeld",
+    "pos": "noun",
+    "example": "Do you take card, or is it cash only?",
+    "exampleDe": "Nehmt ihr Karte, oder nur Bargeld?",
+    "cloze": "cash",
+    "usage": "unzählbar; pay in cash; cash only; withdraw cash",
+    "collocations": [
+      "pay in cash – bar zahlen",
+      "cash machine – Geldautomat"
+    ],
+    "note": "UK: cash machine / cashpoint; US: ATM."
+  }
+]

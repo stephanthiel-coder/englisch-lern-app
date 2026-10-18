@@ -1,0 +1,123 @@
+import { useState } from 'react';
+import { formatDate } from '../../domain/dates';
+import { planProgress } from '../../domain/plan';
+import * as repo from '../../services/repo';
+import { ProgressBar } from '../components';
+import { navigate, useApp } from '../store';
+
+export function Today({ onAdd }: { onAdd: () => void }) {
+  const { plan, byId, items, refresh, setPlan, toast, today } = useApp();
+  const [busy, setBusy] = useState(false);
+  if (!plan) return null;
+
+  const progress = planProgress(plan);
+  const open = new Set(plan.queue.map((q) => q.itemId));
+  const countOpen = (ids: string[]) => ids.filter((id) => open.has(id)).length;
+  const difficultToday = plan.reviewIds.filter((id) => byId.get(id)?.difficult).length;
+  const difficultTotal = items.filter((i) => i.difficult && i.status !== 'mastered').length;
+  const mastered = items.filter((i) => i.status === 'mastered').length;
+  const newLeft = items.filter((i) => i.source === 'seed' && i.status === 'new').length;
+  const started = progress.done > 0 || plan.queue.length < plan.newIds.length * 2 + plan.customIds.length * 2 + plan.reviewIds.length;
+  const queuedOwn = items.filter((i) => i.source === 'custom' && i.status === 'new' && i.queuedFrom && i.queuedFrom > today).length;
+
+  async function more(n: number) {
+    setBusy(true);
+    try {
+      setPlan(await repo.addMoreNewToToday(n));
+      await refresh();
+      toast(`${n} weitere neue Lerninhalte hinzugefügt`);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="page today">
+      <header className="page-head">
+        <p className="eyebrow">{formatDate(today)}</p>
+        <h1>Today's English</h1>
+      </header>
+
+      <section className="card plan-card">
+        <ul className="plan-list">
+          <PlanRow label="Neue Lerninhalte" total={plan.newIds.length} open={countOpen(plan.newIds)} />
+          <PlanRow label="Fällige Wiederholungen" total={plan.reviewIds.length} open={countOpen(plan.reviewIds)} />
+          <PlanRow label="davon besonders schwierig" total={difficultToday} open={plan.reviewIds.filter((id) => open.has(id) && byId.get(id)?.difficult).length} sub />
+          <PlanRow label="Eigene Vokabeln für heute" total={plan.customIds.length} open={countOpen(plan.customIds)} />
+        </ul>
+
+        <div className="plan-progress">
+          <div className="plan-progress-label">
+            <span>Fortschritt</span>
+            <strong>
+              {progress.done} von {progress.total} Lernschritten
+            </strong>
+          </div>
+          <ProgressBar value={progress.done} max={progress.total} />
+        </div>
+
+        {progress.complete ? (
+          <div className="done-box">
+            <div className="done-icon" aria-hidden>
+              ✓
+            </div>
+            <div>
+              <strong>Tageslernplan abgeschlossen!</strong>
+              <p className="muted">Stark. Morgen geht es mit den nächsten Inhalten weiter.</p>
+            </div>
+          </div>
+        ) : (
+          <button className="btn btn-primary btn-big" onClick={() => navigate('learn')}>
+            {started ? 'Weiterlernen' : 'Jetzt lernen'} <span aria-hidden>→</span>
+          </button>
+        )}
+
+        {progress.complete && (
+          <div className="row-actions">
+            {newLeft > 0 && (
+              <button className="btn" disabled={busy} onClick={() => more(10)}>
+                + 10 weitere neue Inhalte
+              </button>
+            )}
+            {difficultTotal > 0 && (
+              <button className="btn" onClick={() => navigate('practice', 'difficult')}>
+                Schwierige Wörter üben ({difficultTotal})
+              </button>
+            )}
+          </div>
+        )}
+      </section>
+
+      <section className="tiles">
+        <button className="tile" onClick={() => navigate('dictionary', 'difficult')}>
+          <span className="tile-num">{difficultTotal}</span>
+          <span className="tile-label">Schwierige Wörter</span>
+        </button>
+        <button className="tile" onClick={() => navigate('dictionary', 'mastered')}>
+          <span className="tile-num">{mastered}</span>
+          <span className="tile-label">Sicher beherrscht</span>
+        </button>
+        <button className="tile" onClick={() => navigate('dictionary', 'custom')}>
+          <span className="tile-num">{items.filter((i) => i.source === 'custom').length}</span>
+          <span className="tile-label">Eigene Vokabeln</span>
+        </button>
+      </section>
+
+      <button className="btn btn-add" onClick={onAdd}>
+        + Eigene Vokabel hinzufügen
+      </button>
+      {queuedOwn > 0 && <p className="muted center small">{queuedOwn} eigene Vokabel(n) für die nächsten Lerntage vorgemerkt.</p>}
+    </div>
+  );
+}
+
+function PlanRow({ label, total, open, sub }: { label: string; total: number; open: number; sub?: boolean }) {
+  const done = total - open;
+  return (
+    <li className={`plan-row ${sub ? 'sub' : ''} ${total > 0 && open === 0 ? 'is-done' : ''}`}>
+      <span className="plan-num">{total}</span>
+      <span className="plan-label">{label}</span>
+      {total > 0 && <span className="plan-state">{open === 0 ? '✓ erledigt' : done > 0 ? `${done} erledigt` : ''}</span>}
+    </li>
+  );
+}

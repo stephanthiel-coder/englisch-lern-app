@@ -1,0 +1,2533 @@
+[
+  {
+    "id": "aa-adj-available",
+    "english": "available",
+    "german": "verfügbar, erhältlich, frei",
+    "pos": "adjective",
+    "example": "Is this seat available?",
+    "exampleDe": "Ist dieser Platz frei?",
+    "cloze": "available",
+    "usage": "be available for sth / to do sth",
+    "collocations": [
+      "widely available – überall erhältlich",
+      "available on request – auf Anfrage erhältlich"
+    ],
+    "note": "Auch: Hast du Zeit? – 'Are you available on Friday?'"
+  },
+  {
+    "id": "aa-adj-busy",
+    "english": "busy",
+    "german": "beschäftigt, viel los, belegt",
+    "pos": "adjective",
+    "example": "Sorry, I can't talk now. I'm a bit busy.",
+    "exampleDe": "Sorry, ich kann gerade nicht reden. Ich bin ein bisschen beschäftigt.",
+    "cloze": "busy",
+    "usage": "be busy doing sth",
+    "collocations": [
+      "a busy day – ein voller Tag",
+      "a busy street – eine belebte Straße"
+    ],
+    "note": "Am Telefon: 'The line is busy' (US) = besetzt; UK: 'engaged'."
+  },
+  {
+    "id": "aa-adv-actually",
+    "english": "actually",
+    "german": "eigentlich, tatsächlich",
+    "pos": "adverb",
+    "example": "Actually, I think we should leave a bit earlier.",
+    "exampleDe": "Eigentlich finde ich, wir sollten etwas früher losfahren.",
+    "cloze": "Actually",
+    "collocations": [
+      "actually, … – also eigentlich, …; genau genommen, …"
+    ],
+    "note": "Falscher Freund: actually ≠ aktuell (= current / at the moment)!"
+  },
+  {
+    "id": "aa-adj-upset",
+    "english": "upset",
+    "german": "aufgebracht, verärgert, traurig",
+    "pos": "adjective",
+    "example": "She was really upset about the cancelled trip.",
+    "exampleDe": "Sie war richtig aufgebracht wegen der abgesagten Reise.",
+    "cloze": "upset",
+    "usage": "be upset about / with sb",
+    "collocations": [
+      "upset stomach – Magenverstimmung"
+    ],
+    "note": "Kann 'traurig' oder 'sauer' heißen, je nach Kontext."
+  },
+  {
+    "id": "aa-adj-annoyed",
+    "english": "annoyed",
+    "german": "genervt, verärgert",
+    "pos": "adjective",
+    "example": "I was pretty annoyed when the train got cancelled again.",
+    "exampleDe": "Ich war ziemlich genervt, als der Zug schon wieder ausfiel.",
+    "cloze": "annoyed",
+    "usage": "be annoyed at / with sb about sth",
+    "note": "'annoying' = nervig, 'annoyed' = genervt (Gefühl)."
+  },
+  {
+    "id": "aa-adv-basically",
+    "english": "basically",
+    "german": "im Grunde, grundsätzlich",
+    "pos": "adverb",
+    "example": "It's basically a big tent with a few food stalls.",
+    "exampleDe": "Es ist im Grunde ein großes Zelt mit ein paar Essensständen.",
+    "cloze": "basically",
+    "note": "Sehr häufig als Füllwort beim Zusammenfassen."
+  },
+  {
+    "id": "aa-adj-worried",
+    "english": "worried",
+    "german": "besorgt, beunruhigt",
+    "pos": "adjective",
+    "example": "My mum gets worried if I don't call her on Sundays.",
+    "exampleDe": "Meine Mutter macht sich Sorgen, wenn ich sie sonntags nicht anrufe.",
+    "cloze": "worried",
+    "usage": "be worried about sth / sb",
+    "collocations": [
+      "worried sick – krank vor Sorge"
+    ]
+  },
+  {
+    "id": "aa-adj-excited",
+    "english": "excited",
+    "german": "aufgeregt, begeistert, gespannt",
+    "pos": "adjective",
+    "example": "We're so excited about the trip to Scotland!",
+    "exampleDe": "Wir freuen uns riesig auf die Reise nach Schottland!",
+    "cloze": "excited",
+    "usage": "be excited about / for sth",
+    "note": "Heißt oft 'freuen auf', nicht nur 'aufgeregt'."
+  },
+  {
+    "id": "aa-adv-definitely",
+    "english": "definitely",
+    "german": "auf jeden Fall, definitiv",
+    "pos": "adverb",
+    "example": "We should definitely go there again next summer.",
+    "exampleDe": "Da sollten wir nächsten Sommer auf jeden Fall wieder hin.",
+    "cloze": "definitely",
+    "collocations": [
+      "definitely not – auf keinen Fall"
+    ],
+    "note": "Position: vor dem Hauptverb, nach 'be'. Aussprache: /ˈdefɪnətli/."
+  },
+  {
+    "id": "aa-adj-confused",
+    "english": "confused",
+    "german": "verwirrt",
+    "pos": "adjective",
+    "example": "Sorry, I'm confused. Which platform is it again?",
+    "exampleDe": "Sorry, ich bin verwirrt. Welcher Bahnsteig war es noch mal?",
+    "cloze": "confused",
+    "usage": "be confused about sth",
+    "collocations": [
+      "confused look – verwirrter Blick"
+    ],
+    "note": "'confusing' = verwirrend (Sache), 'confused' = verwirrt (Person)."
+  },
+  {
+    "id": "aa-adj-awkward",
+    "english": "awkward",
+    "german": "peinlich, unangenehm, umständlich",
+    "pos": "adjective",
+    "example": "It got really awkward when she asked about his ex.",
+    "exampleDe": "Es wurde richtig peinlich, als sie nach seiner Ex fragte.",
+    "cloze": "awkward",
+    "usage": "an awkward silence / moment",
+    "collocations": [
+      "awkward silence – unangenehmes Schweigen",
+      "an awkward question – eine heikle Frage"
+    ],
+    "note": "Nicht 'awful'! Auch 'umständlich/sperrig': 'an awkward shape'."
+  },
+  {
+    "id": "aa-adv-absolutely",
+    "english": "absolutely",
+    "german": "absolut, total, auf jeden Fall",
+    "pos": "adverb",
+    "example": "'Can I bring a friend?' 'Absolutely!'",
+    "exampleDe": "„Kann ich jemanden mitbringen?“ – „Na klar, unbedingt!“",
+    "cloze": "Absolutely",
+    "collocations": [
+      "absolutely not – auf keinen Fall",
+      "absolutely! – na klar! / unbedingt!"
+    ],
+    "note": "Kann als Antwort allein stehen: 'Absolutely!'"
+  },
+  {
+    "id": "aa-adj-weird",
+    "english": "weird",
+    "german": "komisch, seltsam, merkwürdig",
+    "pos": "adjective",
+    "example": "That's weird, my key doesn't fit anymore.",
+    "exampleDe": "Komisch, mein Schlüssel passt nicht mehr.",
+    "cloze": "weird",
+    "collocations": [
+      "weird feeling – komisches Gefühl",
+      "a weird noise – ein seltsames Geräusch"
+    ],
+    "note": "Umgangssprachlicher als 'strange'."
+  },
+  {
+    "id": "aa-adj-fair",
+    "english": "fair",
+    "german": "fair, gerecht; ordentlich",
+    "pos": "adjective",
+    "example": "That's not fair! I got here first.",
+    "exampleDe": "Das ist nicht fair! Ich war zuerst hier.",
+    "cloze": "fair",
+    "collocations": [
+      "fair enough – na gut, einverstanden",
+      "a fair price – ein angemessener Preis"
+    ],
+    "note": "'Fair enough' ist sehr häufig gesprochen. Auch: 'fair' = hellhäutig/blond."
+  },
+  {
+    "id": "aa-adv-probably",
+    "english": "probably",
+    "german": "wahrscheinlich, vermutlich",
+    "pos": "adverb",
+    "example": "I'll probably be a few minutes late.",
+    "exampleDe": "Ich werde wahrscheinlich ein paar Minuten zu spät kommen.",
+    "cloze": "probably",
+    "collocations": [
+      "probably not – eher nicht"
+    ],
+    "note": "Position: nach 'will/would', vor dem Vollverb."
+  },
+  {
+    "id": "aa-adj-reliable",
+    "english": "reliable",
+    "german": "zuverlässig",
+    "pos": "adjective",
+    "example": "My old car isn't pretty, but it's very reliable.",
+    "exampleDe": "Mein altes Auto ist nicht schön, aber sehr zuverlässig.",
+    "cloze": "reliable",
+    "collocations": [
+      "a reliable source – eine verlässliche Quelle"
+    ]
+  },
+  {
+    "id": "aa-adj-convenient",
+    "english": "convenient",
+    "german": "praktisch, günstig gelegen, passend",
+    "pos": "adjective",
+    "example": "Is Thursday convenient for you?",
+    "exampleDe": "Passt dir Donnerstag?",
+    "cloze": "convenient",
+    "usage": "be convenient for sb",
+    "collocations": [
+      "a convenient location – eine günstige Lage",
+      "at your convenience – wann es Ihnen passt (förmlich)"
+    ],
+    "note": "Bezieht sich auf Zeit, Ort oder Bequemlichkeit. Gegenteil: inconvenient."
+  },
+  {
+    "id": "aa-adv-apparently",
+    "english": "apparently",
+    "german": "anscheinend, offenbar",
+    "pos": "adverb",
+    "example": "Apparently, the museum is closed on Mondays.",
+    "exampleDe": "Anscheinend hat das Museum montags geschlossen.",
+    "cloze": "Apparently",
+    "note": "Falscher Freund: apparently ≠ 'offensichtlich' (= obviously). Heißt: 'wie man hört'."
+  },
+  {
+    "id": "aa-adj-crowded",
+    "english": "crowded",
+    "german": "überfüllt, voll",
+    "pos": "adjective",
+    "example": "The train was so crowded this morning.",
+    "exampleDe": "Der Zug war heute Morgen total überfüllt.",
+    "cloze": "crowded",
+    "collocations": [
+      "a crowded room – ein voller Raum"
+    ],
+    "note": "Von 'crowd' = Menschenmenge."
+  },
+  {
+    "id": "aa-adj-expensive",
+    "english": "expensive",
+    "german": "teuer",
+    "pos": "adjective",
+    "example": "Everything is really expensive in Zurich.",
+    "exampleDe": "In Zürich ist alles wahnsinnig teuer.",
+    "cloze": "expensive",
+    "collocations": [
+      "way too expensive – viel zu teuer"
+    ]
+  },
+  {
+    "id": "aa-adv-honestly",
+    "english": "honestly",
+    "german": "ehrlich gesagt, wirklich",
+    "pos": "adverb",
+    "example": "Honestly, I didn't love the film.",
+    "exampleDe": "Ehrlich gesagt hat mir der Film nicht so gut gefallen.",
+    "cloze": "Honestly",
+    "collocations": [
+      "quite honestly – ganz ehrlich"
+    ]
+  },
+  {
+    "id": "aa-adj-cheap",
+    "english": "cheap",
+    "german": "billig, günstig",
+    "pos": "adjective",
+    "example": "We found a cheap flight to Lisbon.",
+    "exampleDe": "Wir haben einen günstigen Flug nach Lissabon gefunden.",
+    "cloze": "cheap",
+    "collocations": [
+      "dirt cheap – spottbillig"
+    ],
+    "note": "Kann abwertend sein ('billig' im Sinne von minderwertig). Neutral: 'inexpensive'."
+  },
+  {
+    "id": "aa-adj-affordable",
+    "english": "affordable",
+    "german": "erschwinglich, bezahlbar",
+    "pos": "adjective",
+    "example": "We're looking for an affordable apartment near the centre.",
+    "exampleDe": "Wir suchen eine bezahlbare Wohnung in Zentrumsnähe.",
+    "cloze": "affordable",
+    "collocations": [
+      "affordable housing – bezahlbarer Wohnraum"
+    ],
+    "note": "Klingt positiver als 'cheap'."
+  },
+  {
+    "id": "aa-adv-seriously",
+    "english": "seriously",
+    "german": "im Ernst, ernsthaft",
+    "pos": "adverb",
+    "example": "Seriously? You've never been to Berlin?",
+    "exampleDe": "Im Ernst? Du warst noch nie in Berlin?",
+    "cloze": "Seriously",
+    "collocations": [
+      "seriously? – echt jetzt?"
+    ],
+    "note": "Alleinstehend oft als Ausruf der Überraschung."
+  },
+  {
+    "id": "aa-adj-rude",
+    "english": "rude",
+    "german": "unhöflich, frech",
+    "pos": "adjective",
+    "example": "It's rude to look at your phone during dinner.",
+    "exampleDe": "Es ist unhöflich, beim Essen aufs Handy zu schauen.",
+    "cloze": "rude",
+    "usage": "it's rude to do sth",
+    "collocations": [
+      "a rude awakening – ein böses Erwachen"
+    ],
+    "note": "Auch: unanständig ('a rude joke')."
+  },
+  {
+    "id": "aa-adj-polite",
+    "english": "polite",
+    "german": "höflich",
+    "pos": "adjective",
+    "example": "The waiter was very polite, even when we were late.",
+    "exampleDe": "Der Kellner war sehr höflich, sogar als wir zu spät kamen.",
+    "cloze": "polite",
+    "collocations": [
+      "just to be polite – nur aus Höflichkeit"
+    ],
+    "note": "Nicht 'politisch' (= political)!"
+  },
+  {
+    "id": "aa-adv-eventually",
+    "english": "eventually",
+    "german": "schließlich, irgendwann",
+    "pos": "adverb",
+    "example": "We got lost, but eventually we found the hotel.",
+    "exampleDe": "Wir haben uns verlaufen, aber schließlich haben wir das Hotel gefunden.",
+    "cloze": "eventually",
+    "note": "Falscher Freund: eventually ≠ eventuell (= possibly / maybe)!"
+  },
+  {
+    "id": "aa-adj-awful",
+    "english": "awful",
+    "german": "furchtbar, schrecklich",
+    "pos": "adjective",
+    "example": "The weather was awful the whole week.",
+    "exampleDe": "Das Wetter war die ganze Woche furchtbar.",
+    "cloze": "awful",
+    "collocations": [
+      "feel awful – sich schrecklich fühlen",
+      "an awful lot – unheimlich viel"
+    ],
+    "note": "Sehr häufig gesprochen."
+  },
+  {
+    "id": "aa-adj-amazing",
+    "english": "amazing",
+    "german": "unglaublich, wahnsinnig gut",
+    "pos": "adjective",
+    "example": "The view from the top is amazing.",
+    "exampleDe": "Die Aussicht von oben ist der Wahnsinn.",
+    "cloze": "amazing",
+    "collocations": [
+      "an amazing view – eine tolle Aussicht"
+    ],
+    "note": "Viel stärker als deutsches 'erstaunlich', meist positiv."
+  },
+  {
+    "id": "aa-adv-anyway",
+    "english": "anyway",
+    "german": "jedenfalls, wie auch immer",
+    "pos": "adverb",
+    "example": "Anyway, what time are we meeting tomorrow?",
+    "exampleDe": "Wie auch immer, wann treffen wir uns morgen?",
+    "cloze": "Anyway",
+    "collocations": [
+      "anyway… – wie auch immer…"
+    ],
+    "note": "Typisch für den Gesprächswechsel. US auch: 'anyways' (informell)."
+  },
+  {
+    "id": "aa-adj-gorgeous",
+    "english": "gorgeous",
+    "german": "wunderschön, traumhaft",
+    "pos": "adjective",
+    "example": "You look gorgeous in that dress!",
+    "exampleDe": "Du siehst in dem Kleid traumhaft aus!",
+    "cloze": "gorgeous",
+    "collocations": [
+      "gorgeous weather – traumhaftes Wetter"
+    ]
+  },
+  {
+    "id": "aa-adj-likely",
+    "english": "likely",
+    "german": "wahrscheinlich",
+    "pos": "adjective",
+    "example": "It's likely to rain this afternoon.",
+    "exampleDe": "Heute Nachmittag wird es wahrscheinlich regnen.",
+    "cloze": "likely",
+    "usage": "be likely to do sth",
+    "collocations": [
+      "most likely – höchstwahrscheinlich"
+    ],
+    "note": "Gegenteil: 'unlikely'."
+  },
+  {
+    "id": "aa-adv-though",
+    "english": "though",
+    "german": "trotzdem, allerdings, aber",
+    "pos": "adverb",
+    "example": "It's quite expensive. Great food, though.",
+    "exampleDe": "Es ist ziemlich teuer. Das Essen ist aber toll.",
+    "cloze": "though",
+    "note": "Am Satzende: 'aber/dennoch'. Nicht verwechseln mit 'although' am Satzanfang."
+  },
+  {
+    "id": "aa-adj-obvious",
+    "english": "obvious",
+    "german": "offensichtlich, klar",
+    "pos": "adjective",
+    "example": "It was obvious that he didn't want to be there.",
+    "exampleDe": "Es war offensichtlich, dass er nicht dort sein wollte.",
+    "cloze": "obvious",
+    "usage": "it's obvious (that)...",
+    "collocations": [
+      "the obvious choice – die naheliegende Wahl"
+    ]
+  },
+  {
+    "id": "aa-adj-aware",
+    "english": "aware",
+    "german": "bewusst",
+    "pos": "adjective",
+    "example": "Were you aware that the shop closes at five?",
+    "exampleDe": "Wusstest du, dass der Laden um fünf schließt?",
+    "cloze": "aware",
+    "usage": "be aware of sth / that...",
+    "collocations": [
+      "well aware – sich sehr wohl bewusst"
+    ],
+    "note": "Nicht 'wary' (= vorsichtig). Meist nach 'be'."
+  },
+  {
+    "id": "aa-adv-already",
+    "english": "already",
+    "german": "schon, bereits",
+    "pos": "adverb",
+    "example": "Wait, you've already finished?",
+    "exampleDe": "Warte, du bist schon fertig?",
+    "cloze": "already",
+    "note": "In Fragen drückt 'already' Überraschung aus ('schon?'); neutral fragt man mit 'yet'."
+  },
+  {
+    "id": "aa-adj-familiar",
+    "english": "familiar",
+    "german": "bekannt, vertraut",
+    "pos": "adjective",
+    "example": "Your name sounds familiar. Have we met?",
+    "exampleDe": "Dein Name kommt mir bekannt vor. Kennen wir uns?",
+    "cloze": "familiar",
+    "usage": "be familiar with sth / sound familiar to sb",
+    "collocations": [
+      "a familiar face – ein bekanntes Gesicht"
+    ],
+    "note": "Nicht 'familiär' (= family-like)."
+  },
+  {
+    "id": "aa-adj-used-to",
+    "english": "used to",
+    "german": "gewöhnt an",
+    "pos": "adjective",
+    "example": "I'm not used to driving on the left yet.",
+    "exampleDe": "Ich bin es noch nicht gewohnt, links zu fahren.",
+    "cloze": "used to",
+    "usage": "be used to + -ing / noun",
+    "collocations": [
+      "get used to – sich gewöhnen an"
+    ],
+    "note": "Nach 'be used to' folgt -ing! Nicht verwechseln mit 'I used to live' (früher)."
+  },
+  {
+    "id": "aa-adv-yet",
+    "english": "yet",
+    "german": "bisher, schon (in Fragen/Verneinung)",
+    "pos": "adverb",
+    "example": "Have you booked the flights yet?",
+    "exampleDe": "Hast du die Flüge schon gebucht?",
+    "cloze": "yet",
+    "collocations": [
+      "not yet – noch nicht"
+    ],
+    "note": "Am Satzende. Im US-Englisch auch mit Past Simple: 'Did you eat yet?'"
+  },
+  {
+    "id": "aa-adj-sick",
+    "english": "sick",
+    "german": "krank; übel (feel sick)",
+    "pos": "adjective",
+    "example": "I called in sick this morning.",
+    "exampleDe": "Ich habe mich heute Morgen krankgemeldet.",
+    "cloze": "sick",
+    "collocations": [
+      "call in sick – sich krankmelden",
+      "sick of sth – etwas satt haben"
+    ],
+    "note": "'I feel sick' = mir ist übel (bes. UK). Für 'krank' sagt man im UK oft 'ill', aber auch 'off sick', 'call in sick'. US: 'sick' = krank."
+  },
+  {
+    "id": "aa-adj-broke",
+    "english": "broke",
+    "german": "pleite",
+    "pos": "adjective",
+    "example": "I can't go out tonight, I'm totally broke.",
+    "exampleDe": "Ich kann heute Abend nicht ausgehen, ich bin total pleite.",
+    "cloze": "broke",
+    "collocations": [
+      "flat broke – komplett pleite"
+    ],
+    "note": "Umgangssprache. Nicht verwechseln mit 'broken' (kaputt)."
+  },
+  {
+    "id": "aa-adv-still",
+    "english": "still",
+    "german": "immer noch, noch",
+    "pos": "adverb",
+    "example": "Are you still waiting for the bus?",
+    "exampleDe": "Wartest du immer noch auf den Bus?",
+    "cloze": "still",
+    "collocations": [
+      "still not – immer noch nicht"
+    ],
+    "note": "Position: vor Vollverb, nach 'be'."
+  },
+  {
+    "id": "aa-adj-fine",
+    "english": "fine",
+    "german": "in Ordnung, gut; fein",
+    "pos": "adjective",
+    "example": "'Does Friday work?' 'Yeah, that's fine.'",
+    "exampleDe": "„Passt Freitag?“ – „Ja, das ist in Ordnung.“",
+    "cloze": "fine",
+    "collocations": [
+      "fine by me – ist mir recht"
+    ],
+    "note": "'I'm fine' = mir geht's gut / ich brauche nichts. Als Nomen: 'a fine' = Geldstrafe."
+  },
+  {
+    "id": "aa-adj-decent",
+    "english": "decent",
+    "german": "anständig, ordentlich, ganz gut",
+    "pos": "adjective",
+    "example": "We found a decent hotel for sixty euros a night.",
+    "exampleDe": "Wir haben ein ganz ordentliches Hotel für sechzig Euro die Nacht gefunden.",
+    "cloze": "decent",
+    "collocations": [
+      "a decent salary – ein ordentliches Gehalt"
+    ],
+    "note": "Nicht 'dezent'! Heißt 'anständig/ordentlich'."
+  },
+  {
+    "id": "aa-adv-almost",
+    "english": "almost",
+    "german": "fast, beinahe",
+    "pos": "adverb",
+    "example": "We're almost there, just five more minutes.",
+    "exampleDe": "Wir sind fast da, nur noch fünf Minuten.",
+    "cloze": "almost",
+    "collocations": [
+      "almost always – fast immer"
+    ],
+    "note": "'almost never' = fast nie."
+  },
+  {
+    "id": "aa-adj-tough",
+    "english": "tough",
+    "german": "hart, schwierig, zäh",
+    "pos": "adjective",
+    "example": "It's been a tough week at work.",
+    "exampleDe": "Es war eine harte Woche auf der Arbeit.",
+    "cloze": "tough",
+    "collocations": [
+      "tough luck – Pech gehabt",
+      "tough decision – schwere Entscheidung"
+    ],
+    "note": "Aussprache: /tʌf/."
+  },
+  {
+    "id": "aa-adj-handy",
+    "english": "handy",
+    "german": "praktisch, nützlich; griffbereit",
+    "pos": "adjective",
+    "example": "A torch is really handy when the power goes out.",
+    "exampleDe": "Eine Taschenlampe ist echt praktisch, wenn der Strom ausfällt.",
+    "cloze": "handy",
+    "collocations": [
+      "come in handy – nützlich sein"
+    ],
+    "note": "Falscher Freund: 'handy' ≠ Handy (= mobile phone / cell phone)!"
+  },
+  {
+    "id": "aa-adv-hardly",
+    "english": "hardly",
+    "german": "kaum",
+    "pos": "adverb",
+    "example": "I could hardly hear what he was saying.",
+    "exampleDe": "Ich konnte kaum verstehen, was er sagte.",
+    "cloze": "hardly",
+    "collocations": [
+      "hardly ever – fast nie"
+    ],
+    "note": "Nicht 'hart' (= hard)!"
+  },
+  {
+    "id": "aa-adj-picky",
+    "english": "picky",
+    "german": "wählerisch, pingelig",
+    "pos": "adjective",
+    "example": "My son is so picky about what he eats.",
+    "exampleDe": "Mein Sohn ist beim Essen so wählerisch.",
+    "cloze": "picky",
+    "usage": "be picky about sth",
+    "collocations": [
+      "picky eater – wählerischer Esser"
+    ],
+    "note": "Synonym: 'fussy' (UK)."
+  },
+  {
+    "id": "aa-adj-exhausted",
+    "english": "exhausted",
+    "german": "erschöpft, total fertig",
+    "pos": "adjective",
+    "example": "I'm completely exhausted after that flight.",
+    "exampleDe": "Ich bin nach dem Flug total erschöpft.",
+    "cloze": "exhausted",
+    "note": "Stärker als 'tired'."
+  },
+  {
+    "id": "aa-adv-rather",
+    "english": "rather",
+    "german": "ziemlich; eher, lieber",
+    "pos": "adverb",
+    "example": "It was rather cold, so we stayed inside.",
+    "exampleDe": "Es war ziemlich kalt, also blieben wir drinnen.",
+    "cloze": "rather",
+    "usage": "would rather do sth",
+    "collocations": [
+      "rather than – anstatt, statt",
+      "I'd rather not – lieber nicht"
+    ],
+    "note": "Etwas formeller; UK häufiger."
+  },
+  {
+    "id": "aa-adj-thrilled",
+    "english": "thrilled",
+    "german": "hocherfreut, begeistert",
+    "pos": "adjective",
+    "example": "We were thrilled to hear you got the job.",
+    "exampleDe": "Wir haben uns riesig gefreut zu hören, dass du den Job hast.",
+    "cloze": "thrilled",
+    "usage": "be thrilled to do sth / about sth"
+  },
+  {
+    "id": "aa-adj-nervous",
+    "english": "nervous",
+    "german": "nervös, aufgeregt",
+    "pos": "adjective",
+    "example": "Are you nervous about the interview tomorrow?",
+    "exampleDe": "Bist du wegen des Vorstellungsgesprächs morgen nervös?",
+    "cloze": "nervous",
+    "usage": "be nervous about sth",
+    "collocations": [
+      "nervous wreck – Nervenbündel"
+    ],
+    "note": "Bedeutet eher 'aufgeregt/ängstlich' als 'genervt' (= annoyed)."
+  },
+  {
+    "id": "aa-adv-pretty",
+    "english": "pretty",
+    "german": "ziemlich",
+    "pos": "adverb",
+    "example": "The food was pretty good, actually.",
+    "exampleDe": "Das Essen war eigentlich ziemlich gut.",
+    "cloze": "pretty",
+    "collocations": [
+      "pretty much – so ziemlich"
+    ],
+    "note": "Hier nicht 'hübsch'! Umgangssprachlich."
+  },
+  {
+    "id": "aa-adj-embarrassed",
+    "english": "embarrassed",
+    "german": "verlegen, beschämt",
+    "pos": "adjective",
+    "example": "I was so embarrassed when I forgot her name.",
+    "exampleDe": "Es war mir so peinlich, als ich ihren Namen vergessen hatte.",
+    "cloze": "embarrassed",
+    "usage": "be embarrassed about sth",
+    "note": "'embarrassing' = peinlich (Sache), 'embarrassed' = beschämt (Person)."
+  },
+  {
+    "id": "aa-adj-jealous",
+    "english": "jealous",
+    "german": "eifersüchtig, neidisch",
+    "pos": "adjective",
+    "example": "I'm so jealous! You're going to Japan?",
+    "exampleDe": "Ich bin so neidisch! Du fliegst nach Japan?",
+    "cloze": "jealous",
+    "usage": "be jealous of sb",
+    "note": "Umgangssprachlich oft auch 'neidisch'; 'envious' ist förmlicher."
+  },
+  {
+    "id": "aa-adv-quite",
+    "english": "quite",
+    "german": "ziemlich, ganz",
+    "pos": "adverb",
+    "example": "It's quite far, so let's take a taxi.",
+    "exampleDe": "Es ist ziemlich weit, also nehmen wir ein Taxi.",
+    "cloze": "quite",
+    "collocations": [
+      "not quite – nicht ganz",
+      "quite a few – ziemlich viele"
+    ],
+    "note": "UK: eher abschwächend ('ganz'), US: eher verstärkend ('ziemlich')."
+  },
+  {
+    "id": "aa-adj-grateful",
+    "english": "grateful",
+    "german": "dankbar",
+    "pos": "adjective",
+    "example": "I'm really grateful for all your help.",
+    "exampleDe": "Ich bin dir wirklich dankbar für deine ganze Hilfe.",
+    "cloze": "grateful",
+    "usage": "be grateful for sth / to sb"
+  },
+  {
+    "id": "aa-adj-disappointed",
+    "english": "disappointed",
+    "german": "enttäuscht",
+    "pos": "adjective",
+    "example": "We were a bit disappointed with the food.",
+    "exampleDe": "Wir waren vom Essen etwas enttäuscht.",
+    "cloze": "disappointed",
+    "usage": "be disappointed with / in / about sth"
+  },
+  {
+    "id": "aa-adv-totally",
+    "english": "totally",
+    "german": "total, völlig",
+    "pos": "adverb",
+    "example": "I totally forgot about your birthday, I'm sorry!",
+    "exampleDe": "Ich hab deinen Geburtstag total vergessen, tut mir leid!",
+    "cloze": "totally",
+    "collocations": [
+      "I totally agree – da stimme ich voll zu"
+    ]
+  },
+  {
+    "id": "aa-adj-relieved",
+    "english": "relieved",
+    "german": "erleichtert",
+    "pos": "adjective",
+    "example": "I was so relieved when the results came back fine.",
+    "exampleDe": "Ich war so erleichtert, als die Ergebnisse in Ordnung waren.",
+    "cloze": "relieved",
+    "usage": "be relieved to hear / that..."
+  },
+  {
+    "id": "aa-adj-stressed",
+    "english": "stressed",
+    "german": "gestresst",
+    "pos": "adjective",
+    "example": "Everyone's pretty stressed before the deadline.",
+    "exampleDe": "Vor der Deadline sind alle ziemlich gestresst.",
+    "cloze": "stressed",
+    "collocations": [
+      "stressed out – total gestresst"
+    ]
+  },
+  {
+    "id": "aa-adv-literally",
+    "english": "literally",
+    "german": "buchstäblich, wirklich",
+    "pos": "adverb",
+    "example": "I literally have no idea what he wants.",
+    "exampleDe": "Ich habe buchstäblich keine Ahnung, was er will.",
+    "cloze": "literally",
+    "note": "Wird oft zur Verstärkung benutzt: 'It's literally freezing.'"
+  },
+  {
+    "id": "aa-adj-anxious",
+    "english": "anxious",
+    "german": "ängstlich, besorgt, unruhig",
+    "pos": "adjective",
+    "example": "She gets anxious before every flight.",
+    "exampleDe": "Sie wird vor jedem Flug unruhig.",
+    "cloze": "anxious",
+    "usage": "be anxious about sth",
+    "note": "Stärker als 'nervous'; oft Sorge vor Ungewissem."
+  },
+  {
+    "id": "aa-adj-bored",
+    "english": "bored",
+    "german": "gelangweilt",
+    "pos": "adjective",
+    "example": "The kids were bored after ten minutes.",
+    "exampleDe": "Die Kinder haben sich nach zehn Minuten gelangweilt.",
+    "cloze": "bored",
+    "usage": "be bored with sth",
+    "collocations": [
+      "bored stiff – zu Tode gelangweilt"
+    ],
+    "note": "'boring' = langweilig (Sache), 'bored' = gelangweilt (Person)."
+  },
+  {
+    "id": "aa-adv-obviously",
+    "english": "obviously",
+    "german": "offensichtlich, natürlich",
+    "pos": "adverb",
+    "example": "Obviously, I'd love to come, but I have to work.",
+    "exampleDe": "Natürlich würde ich gern kommen, aber ich muss arbeiten.",
+    "cloze": "Obviously"
+  },
+  {
+    "id": "aa-adj-fed-up",
+    "english": "fed up",
+    "german": "genervt, die Nase voll",
+    "pos": "adjective",
+    "example": "I'm fed up with this constant noise.",
+    "exampleDe": "Ich habe diesen ständigen Lärm satt.",
+    "cloze": "fed up",
+    "usage": "be fed up with sth / sb",
+    "note": "Umgangssprachlich, v. a. UK."
+  },
+  {
+    "id": "aa-adj-homesick",
+    "english": "homesick",
+    "german": "Heimweh habend (feel homesick = Heimweh haben)",
+    "pos": "adjective",
+    "example": "After a month abroad, I started to feel homesick.",
+    "exampleDe": "Nach einem Monat im Ausland bekam ich Heimweh.",
+    "cloze": "homesick",
+    "usage": "feel homesick"
+  },
+  {
+    "id": "aa-adv-recently",
+    "english": "recently",
+    "german": "kürzlich, neulich",
+    "pos": "adverb",
+    "example": "I recently moved to a new flat.",
+    "exampleDe": "Ich bin kürzlich in eine neue Wohnung gezogen.",
+    "cloze": "recently",
+    "collocations": [
+      "until recently – bis vor Kurzem"
+    ]
+  },
+  {
+    "id": "aa-adj-lonely",
+    "english": "lonely",
+    "german": "einsam",
+    "pos": "adjective",
+    "example": "It can get lonely when you move to a new city.",
+    "exampleDe": "Man kann sich einsam fühlen, wenn man in eine neue Stadt zieht.",
+    "cloze": "lonely",
+    "note": "Nicht 'alone' (= allein, neutral)."
+  },
+  {
+    "id": "aa-adj-shy",
+    "english": "shy",
+    "german": "schüchtern",
+    "pos": "adjective",
+    "example": "Don't be shy, come and say hello!",
+    "exampleDe": "Sei nicht schüchtern, komm und sag Hallo!",
+    "cloze": "shy"
+  },
+  {
+    "id": "aa-adv-lately",
+    "english": "lately",
+    "german": "in letzter Zeit",
+    "pos": "adverb",
+    "example": "Have you seen Tom lately?",
+    "exampleDe": "Hast du Tom in letzter Zeit gesehen?",
+    "cloze": "lately",
+    "note": "Meist mit Present Perfect."
+  },
+  {
+    "id": "aa-adj-stubborn",
+    "english": "stubborn",
+    "german": "stur, hartnäckig",
+    "pos": "adjective",
+    "example": "He's too stubborn to ask for help.",
+    "exampleDe": "Er ist zu stur, um um Hilfe zu bitten.",
+    "cloze": "stubborn",
+    "collocations": [
+      "stubborn as a mule – stur wie ein Esel"
+    ]
+  },
+  {
+    "id": "aa-adj-generous",
+    "english": "generous",
+    "german": "großzügig",
+    "pos": "adjective",
+    "example": "That's very generous of you, thank you.",
+    "exampleDe": "Das ist sehr großzügig von dir, danke.",
+    "cloze": "generous",
+    "usage": "it's generous of sb to do sth",
+    "collocations": [
+      "a generous tip – ein großzügiges Trinkgeld"
+    ]
+  },
+  {
+    "id": "aa-adv-nearly",
+    "english": "nearly",
+    "german": "beinahe, fast",
+    "pos": "adverb",
+    "example": "I nearly missed my train this morning.",
+    "exampleDe": "Ich hätte heute Morgen fast meinen Zug verpasst.",
+    "cloze": "nearly",
+    "collocations": [
+      "nearly there – fast da"
+    ],
+    "note": "Meist austauschbar mit 'almost'; vor 'never/nothing/no' aber nur 'almost' ('almost never')."
+  },
+  {
+    "id": "aa-adj-mean",
+    "english": "mean",
+    "german": "gemein, fies; (UK) geizig",
+    "pos": "adjective",
+    "example": "Don't be mean to your little brother.",
+    "exampleDe": "Sei nicht gemein zu deinem kleinen Bruder.",
+    "cloze": "mean",
+    "usage": "be mean to sb",
+    "note": "UK: 'mean' = auch geizig. Als Verb 'mean' = bedeuten."
+  },
+  {
+    "id": "aa-adj-nosy",
+    "english": "nosy",
+    "german": "neugierig, aufdringlich",
+    "pos": "adjective",
+    "example": "Our neighbour is really nosy.",
+    "exampleDe": "Unsere Nachbarin ist furchtbar neugierig.",
+    "cloze": "nosy",
+    "collocations": [
+      "nosy parker – Schnüffler (UK)"
+    ],
+    "note": "Negativ gefärbt; positiv wäre 'curious'."
+  },
+  {
+    "id": "aa-adv-instead",
+    "english": "instead",
+    "german": "stattdessen",
+    "pos": "adverb",
+    "example": "The museum was closed, so we went to the park instead.",
+    "exampleDe": "Das Museum war geschlossen, also sind wir stattdessen in den Park gegangen.",
+    "cloze": "instead",
+    "usage": "instead of sth / doing sth",
+    "collocations": [
+      "instead of – anstelle von"
+    ]
+  },
+  {
+    "id": "aa-adj-sensible",
+    "english": "sensible",
+    "german": "vernünftig",
+    "pos": "adjective",
+    "example": "It'd be sensible to book a table first.",
+    "exampleDe": "Es wäre vernünftig, vorher einen Tisch zu reservieren.",
+    "cloze": "sensible",
+    "collocations": [
+      "sensible shoes – praktische Schuhe"
+    ],
+    "note": "Falscher Freund: sensible ≠ sensibel (= sensitive)!"
+  },
+  {
+    "id": "aa-adj-sympathetic",
+    "english": "sympathetic",
+    "german": "mitfühlend, verständnisvoll",
+    "pos": "adjective",
+    "example": "My boss was very sympathetic when I asked for time off.",
+    "exampleDe": "Mein Chef hatte viel Verständnis, als ich um ein paar freie Tage bat.",
+    "cloze": "sympathetic",
+    "usage": "be sympathetic to / towards sb",
+    "note": "Falscher Freund: sympathetic ≠ sympathisch (= nice / likeable)!"
+  },
+  {
+    "id": "aa-adv-otherwise",
+    "english": "otherwise",
+    "german": "sonst, andernfalls",
+    "pos": "adverb",
+    "example": "Hurry up, otherwise we'll miss the start.",
+    "exampleDe": "Beeil dich, sonst verpassen wir den Anfang.",
+    "cloze": "otherwise"
+  },
+  {
+    "id": "aa-adj-clever",
+    "english": "clever",
+    "german": "schlau, klug, clever",
+    "pos": "adjective",
+    "example": "That's a clever way to save time.",
+    "exampleDe": "Das ist eine clevere Art, Zeit zu sparen.",
+    "cloze": "clever"
+  },
+  {
+    "id": "aa-adj-thoughtful",
+    "english": "thoughtful",
+    "german": "aufmerksam, nachdenklich",
+    "pos": "adjective",
+    "example": "It was thoughtful of you to bring flowers.",
+    "exampleDe": "Es war aufmerksam von dir, Blumen mitzubringen.",
+    "cloze": "thoughtful",
+    "usage": "it's thoughtful of sb to do sth",
+    "note": "Meist 'aufmerksam/rücksichtsvoll', seltener 'nachdenklich'."
+  },
+  {
+    "id": "aa-adv-meanwhile",
+    "english": "meanwhile",
+    "german": "inzwischen, währenddessen",
+    "pos": "adverb",
+    "example": "You go and park the car. Meanwhile, I'll get the tickets.",
+    "exampleDe": "Park du das Auto. Ich hole inzwischen die Tickets.",
+    "cloze": "Meanwhile",
+    "collocations": [
+      "in the meantime – in der Zwischenzeit"
+    ]
+  },
+  {
+    "id": "aa-adj-considerate",
+    "english": "considerate",
+    "german": "rücksichtsvoll",
+    "pos": "adjective",
+    "example": "He's very considerate and always keeps the noise down.",
+    "exampleDe": "Er ist sehr rücksichtsvoll und achtet immer darauf, leise zu sein.",
+    "cloze": "considerate",
+    "usage": "be considerate of sb",
+    "note": "Nicht 'considerable' (= beträchtlich)."
+  },
+  {
+    "id": "aa-adj-bossy",
+    "english": "bossy",
+    "german": "herrisch, rechthaberisch",
+    "pos": "adjective",
+    "example": "My sister can be really bossy.",
+    "exampleDe": "Meine Schwester kann ziemlich herrisch sein.",
+    "cloze": "bossy"
+  },
+  {
+    "id": "aa-adv-unfortunately",
+    "english": "unfortunately",
+    "german": "leider",
+    "pos": "adverb",
+    "example": "Unfortunately, the flight was fully booked.",
+    "exampleDe": "Leider war der Flug ausgebucht.",
+    "cloze": "Unfortunately"
+  },
+  {
+    "id": "aa-adj-cosy",
+    "english": "cosy",
+    "german": "gemütlich",
+    "pos": "adjective",
+    "example": "We found a cosy little café near the station.",
+    "exampleDe": "Wir haben ein gemütliches kleines Café nahe dem Bahnhof gefunden.",
+    "cloze": "cosy",
+    "collocations": [
+      "cosy up – es sich gemütlich machen"
+    ],
+    "note": "US: cozy.",
+    "variant": "UK"
+  },
+  {
+    "id": "aa-adj-comfortable",
+    "english": "comfortable",
+    "german": "bequem, gemütlich",
+    "pos": "adjective",
+    "example": "Are you comfortable? Do you want another pillow?",
+    "exampleDe": "Sitzt du bequem? Willst du noch ein Kissen?",
+    "cloze": "comfortable",
+    "collocations": [
+      "make yourself comfortable – mach es dir bequem"
+    ],
+    "note": "Aussprache: /ˈkʌmftəbl/ (drei Silben)."
+  },
+  {
+    "id": "aa-adv-luckily",
+    "english": "luckily",
+    "german": "zum Glück, glücklicherweise",
+    "pos": "adverb",
+    "example": "Luckily, I had my umbrella with me.",
+    "exampleDe": "Zum Glück hatte ich meinen Schirm dabei.",
+    "cloze": "Luckily"
+  },
+  {
+    "id": "aa-adj-tidy",
+    "english": "tidy",
+    "german": "ordentlich, aufgeräumt",
+    "pos": "adjective",
+    "example": "Can you keep your room a bit tidier, please?",
+    "exampleDe": "Kannst du dein Zimmer bitte etwas ordentlicher halten?",
+    "cloze": "tidier",
+    "collocations": [
+      "tidy up – aufräumen"
+    ]
+  },
+  {
+    "id": "aa-adj-messy",
+    "english": "messy",
+    "german": "unordentlich, chaotisch",
+    "pos": "adjective",
+    "example": "My desk is always messy.",
+    "exampleDe": "Mein Schreibtisch ist immer unordentlich.",
+    "cloze": "messy",
+    "collocations": [
+      "a messy divorce – eine chaotische Scheidung"
+    ],
+    "note": "Von 'mess' = Unordnung."
+  },
+  {
+    "id": "aa-adv-especially",
+    "english": "especially",
+    "german": "besonders, vor allem",
+    "pos": "adverb",
+    "example": "I love Italy, especially in spring.",
+    "exampleDe": "Ich liebe Italien, vor allem im Frühling.",
+    "cloze": "especially",
+    "collocations": [
+      "especially when – besonders wenn"
+    ],
+    "note": "'Specially' heißt eher 'extra, eigens': 'I made it specially for you.'"
+  },
+  {
+    "id": "aa-adj-stuffy",
+    "english": "stuffy",
+    "german": "stickig, spießig",
+    "pos": "adjective",
+    "example": "It's really stuffy in here. Can we open a window?",
+    "exampleDe": "Hier drin ist es total stickig. Können wir ein Fenster öffnen?",
+    "cloze": "stuffy",
+    "collocations": [
+      "a stuffy nose – verstopfte Nase"
+    ]
+  },
+  {
+    "id": "aa-adj-chilly",
+    "english": "chilly",
+    "german": "kühl, frisch",
+    "pos": "adjective",
+    "example": "It's a bit chilly tonight, take a jacket.",
+    "exampleDe": "Es ist heute Abend ein bisschen kühl, nimm eine Jacke mit.",
+    "cloze": "chilly",
+    "note": "Zwischen 'cool' und 'cold'."
+  },
+  {
+    "id": "aa-adv-exactly",
+    "english": "exactly",
+    "german": "genau, exakt",
+    "pos": "adverb",
+    "example": "That's exactly what I was thinking.",
+    "exampleDe": "Genau das habe ich auch gedacht.",
+    "cloze": "exactly",
+    "collocations": [
+      "exactly! – genau!",
+      "not exactly – nicht gerade"
+    ]
+  },
+  {
+    "id": "aa-adj-freezing",
+    "english": "freezing",
+    "german": "eiskalt",
+    "pos": "adjective",
+    "example": "Close the door, it's freezing in here!",
+    "exampleDe": "Mach die Tür zu, es ist eiskalt hier drin!",
+    "cloze": "freezing",
+    "collocations": [
+      "freezing cold – eiskalt"
+    ]
+  },
+  {
+    "id": "aa-adj-boiling",
+    "english": "boiling",
+    "german": "kochend heiß, brütend heiß",
+    "pos": "adjective",
+    "example": "It's boiling in the car. Turn the air con on!",
+    "exampleDe": "Im Auto ist es brütend heiß. Mach die Klimaanlage an!",
+    "cloze": "boiling",
+    "collocations": [
+      "boiling hot – brütend heiß"
+    ],
+    "note": "Auch für Wasser: kochend."
+  },
+  {
+    "id": "aa-adv-either",
+    "english": "either",
+    "german": "auch nicht; entweder",
+    "pos": "adverb",
+    "example": "I don't like coffee, and my sister doesn't either.",
+    "exampleDe": "Ich mag keinen Kaffee, und meine Schwester auch nicht.",
+    "cloze": "either",
+    "usage": "either … or – entweder … oder",
+    "note": "'too' in positiven Sätzen, 'either' in verneinten."
+  },
+  {
+    "id": "aa-adj-mild",
+    "english": "mild",
+    "german": "mild, sanft",
+    "pos": "adjective",
+    "example": "We had a surprisingly mild winter this year.",
+    "exampleDe": "Wir hatten dieses Jahr einen überraschend milden Winter.",
+    "cloze": "mild",
+    "collocations": [
+      "mild curry – mildes Curry"
+    ]
+  },
+  {
+    "id": "aa-adj-humid",
+    "english": "humid",
+    "german": "schwül, feucht",
+    "pos": "adjective",
+    "example": "It's incredibly humid today, I'm sweating already.",
+    "exampleDe": "Heute ist es unglaublich schwül, ich schwitze schon.",
+    "cloze": "humid"
+  },
+  {
+    "id": "aa-adv-neither",
+    "english": "neither",
+    "german": "auch nicht",
+    "pos": "adverb",
+    "example": "'I can't swim.' 'Neither can I.'",
+    "exampleDe": "„Ich kann nicht schwimmen.“ – „Ich auch nicht.“",
+    "cloze": "Neither",
+    "usage": "neither do I / neither am I",
+    "note": "Nach 'neither' kommt die Hilfsverb-Inversion."
+  },
+  {
+    "id": "aa-adj-windy",
+    "english": "windy",
+    "german": "windig",
+    "pos": "adjective",
+    "example": "It was too windy to sit outside.",
+    "exampleDe": "Es war zu windig, um draußen zu sitzen.",
+    "cloze": "windy"
+  },
+  {
+    "id": "aa-adj-huge",
+    "english": "huge",
+    "german": "riesig, gewaltig",
+    "pos": "adjective",
+    "example": "They have a huge garden with a pond.",
+    "exampleDe": "Sie haben einen riesigen Garten mit einem Teich.",
+    "cloze": "huge",
+    "collocations": [
+      "a huge success – ein riesiger Erfolg"
+    ]
+  },
+  {
+    "id": "aa-adv-certainly",
+    "english": "certainly",
+    "german": "sicherlich, gewiss; klar",
+    "pos": "adverb",
+    "example": "Certainly, I'll check that for you.",
+    "exampleDe": "Selbstverständlich, ich sehe das für Sie nach.",
+    "cloze": "Certainly",
+    "collocations": [
+      "certainly not – auf keinen Fall"
+    ],
+    "note": "Höflich-formell, z. B. im Service."
+  },
+  {
+    "id": "aa-adj-tiny",
+    "english": "tiny",
+    "german": "winzig",
+    "pos": "adjective",
+    "example": "Our hotel room was tiny but clean.",
+    "exampleDe": "Unser Hotelzimmer war winzig, aber sauber.",
+    "cloze": "tiny"
+  },
+  {
+    "id": "aa-adj-lovely",
+    "english": "lovely",
+    "german": "schön, nett, reizend",
+    "pos": "adjective",
+    "example": "What a lovely surprise!",
+    "exampleDe": "Was für eine schöne Überraschung!",
+    "cloze": "lovely",
+    "collocations": [
+      "lovely to meet you – schön, dich kennenzulernen"
+    ],
+    "note": "Sehr häufig, v. a. britisch: schön, nett, lecker – vielseitig einsetzbar."
+  },
+  {
+    "id": "aa-adv-surely",
+    "english": "surely",
+    "german": "bestimmt, doch",
+    "pos": "adverb",
+    "example": "Surely you've heard of this place?",
+    "exampleDe": "Du hast doch bestimmt schon von diesem Ort gehört?",
+    "cloze": "Surely",
+    "note": "Drückt Zweifel/Erwartung aus; nicht 'sicher' im Sinne von 'safe'."
+  },
+  {
+    "id": "aa-adj-nasty",
+    "english": "nasty",
+    "german": "fies, ekelhaft, böse",
+    "pos": "adjective",
+    "example": "That's a nasty cough you've got there.",
+    "exampleDe": "Du hast da einen fiesen Husten.",
+    "cloze": "nasty",
+    "collocations": [
+      "a nasty surprise – eine böse Überraschung"
+    ]
+  },
+  {
+    "id": "aa-adj-disgusting",
+    "english": "disgusting",
+    "german": "ekelhaft, widerlich",
+    "pos": "adjective",
+    "example": "The bathroom at the station was disgusting.",
+    "exampleDe": "Die Toilette am Bahnhof war ekelhaft.",
+    "cloze": "disgusting"
+  },
+  {
+    "id": "aa-adv-simply",
+    "english": "simply",
+    "german": "einfach, schlicht",
+    "pos": "adverb",
+    "example": "It's simply too expensive for us.",
+    "exampleDe": "Es ist für uns einfach zu teuer.",
+    "cloze": "simply"
+  },
+  {
+    "id": "aa-adj-ridiculous",
+    "english": "ridiculous",
+    "german": "lächerlich, absurd",
+    "pos": "adjective",
+    "example": "Forty euros for a sandwich? That's ridiculous.",
+    "exampleDe": "Vierzig Euro für ein Sandwich? Das ist lächerlich.",
+    "cloze": "ridiculous"
+  },
+  {
+    "id": "aa-adj-silly",
+    "english": "silly",
+    "german": "albern, dumm",
+    "pos": "adjective",
+    "example": "Don't be silly, it's no trouble at all.",
+    "exampleDe": "Ach was, das macht überhaupt keine Umstände.",
+    "cloze": "silly",
+    "collocations": [
+      "a silly question – eine dumme Frage"
+    ],
+    "note": "Milder als 'stupid'."
+  },
+  {
+    "id": "aa-adv-mostly",
+    "english": "mostly",
+    "german": "meistens, überwiegend",
+    "pos": "adverb",
+    "example": "The guests were mostly friends from work.",
+    "exampleDe": "Die Gäste waren größtenteils Freunde von der Arbeit.",
+    "cloze": "mostly"
+  },
+  {
+    "id": "aa-adj-fancy",
+    "english": "fancy",
+    "german": "schick, edel, ausgefallen",
+    "pos": "adjective",
+    "example": "We went to a really fancy restaurant for her birthday.",
+    "exampleDe": "Wir waren zu ihrem Geburtstag in einem richtig schicken Restaurant.",
+    "cloze": "fancy",
+    "collocations": [
+      "nothing fancy – nichts Besonderes"
+    ],
+    "note": "Als Verb (UK): 'Do you fancy a coffee?' = Lust auf."
+  },
+  {
+    "id": "aa-adj-posh",
+    "english": "posh",
+    "german": "vornehm, nobel",
+    "pos": "adjective",
+    "example": "The hotel looked a bit too posh for us.",
+    "exampleDe": "Das Hotel sah für uns ein bisschen zu nobel aus.",
+    "cloze": "posh",
+    "note": "Eher UK, leicht ironisch.",
+    "variant": "UK"
+  },
+  {
+    "id": "aa-adv-mainly",
+    "english": "mainly",
+    "german": "hauptsächlich",
+    "pos": "adverb",
+    "example": "I use the car mainly for the weekly shop.",
+    "exampleDe": "Ich nutze das Auto hauptsächlich für den Wocheneinkauf.",
+    "cloze": "mainly"
+  },
+  {
+    "id": "aa-adj-tacky",
+    "english": "tacky",
+    "german": "kitschig, geschmacklos",
+    "pos": "adjective",
+    "example": "The souvenir shops were all pretty tacky.",
+    "exampleDe": "Die Souvenirläden waren alle ziemlich kitschig.",
+    "cloze": "tacky"
+  },
+  {
+    "id": "aa-adj-shabby",
+    "english": "shabby",
+    "german": "heruntergekommen, schäbig",
+    "pos": "adjective",
+    "example": "The place looked a bit shabby from the outside.",
+    "exampleDe": "Der Laden sah von außen etwas heruntergekommen aus.",
+    "cloze": "shabby"
+  },
+  {
+    "id": "aa-adv-generally",
+    "english": "generally",
+    "german": "im Allgemeinen, meistens",
+    "pos": "adverb",
+    "example": "I generally get up around seven.",
+    "exampleDe": "Ich stehe in der Regel gegen sieben auf.",
+    "cloze": "generally",
+    "collocations": [
+      "generally speaking – im Allgemeinen"
+    ]
+  },
+  {
+    "id": "aa-adj-tight",
+    "english": "tight",
+    "german": "eng, fest, knapp",
+    "pos": "adjective",
+    "example": "These jeans are a bit too tight.",
+    "exampleDe": "Diese Jeans ist ein bisschen zu eng.",
+    "cloze": "tight",
+    "collocations": [
+      "tight schedule – knapper Zeitplan",
+      "money is tight – das Geld ist knapp"
+    ]
+  },
+  {
+    "id": "aa-adj-loose",
+    "english": "loose",
+    "german": "locker, lose",
+    "pos": "adjective",
+    "example": "The screw on the chair is loose.",
+    "exampleDe": "Die Schraube am Stuhl ist locker.",
+    "cloze": "loose",
+    "collocations": [
+      "loose change – Kleingeld"
+    ],
+    "note": "Aussprache: /luːs/ – nicht 'lose' (/luːz/ = verlieren)."
+  },
+  {
+    "id": "aa-adv-barely",
+    "english": "barely",
+    "german": "kaum, gerade so",
+    "pos": "adverb",
+    "example": "We barely made it to the gate on time.",
+    "exampleDe": "Wir haben es gerade so rechtzeitig zum Gate geschafft.",
+    "cloze": "barely",
+    "note": "Ähnlich wie 'hardly', oft mit Betonung auf 'knapp'."
+  },
+  {
+    "id": "aa-adj-rough",
+    "english": "rough",
+    "german": "rau, grob; mies",
+    "pos": "adjective",
+    "example": "It was a rough crossing, I felt sick the whole time.",
+    "exampleDe": "Die Überfahrt war rau, mir war die ganze Zeit schlecht.",
+    "cloze": "rough",
+    "collocations": [
+      "rough day – harter Tag",
+      "rough idea – grobe Vorstellung"
+    ],
+    "note": "Aussprache: /rʌf/."
+  },
+  {
+    "id": "aa-adj-steep",
+    "english": "steep",
+    "german": "steil; (Preis) happig",
+    "pos": "adjective",
+    "example": "The path up to the castle is quite steep.",
+    "exampleDe": "Der Weg hoch zur Burg ist ziemlich steil.",
+    "cloze": "steep",
+    "collocations": [
+      "steep price – saftiger Preis"
+    ]
+  },
+  {
+    "id": "aa-adv-even",
+    "english": "even",
+    "german": "sogar, selbst",
+    "pos": "adverb",
+    "example": "He didn't even say hello.",
+    "exampleDe": "Er hat nicht mal Hallo gesagt.",
+    "cloze": "even",
+    "collocations": [
+      "even if – selbst wenn",
+      "even though – obwohl"
+    ]
+  },
+  {
+    "id": "aa-adj-narrow",
+    "english": "narrow",
+    "german": "eng, schmal",
+    "pos": "adjective",
+    "example": "The streets in the old town are really narrow.",
+    "exampleDe": "Die Straßen in der Altstadt sind richtig eng.",
+    "cloze": "narrow",
+    "collocations": [
+      "narrow escape – knappes Entkommen"
+    ]
+  },
+  {
+    "id": "aa-adj-thick",
+    "english": "thick",
+    "german": "dick; dicht",
+    "pos": "adjective",
+    "example": "Be careful, the fog is really thick tonight.",
+    "exampleDe": "Pass auf, der Nebel ist heute Nacht wirklich dicht.",
+    "cloze": "thick",
+    "collocations": [
+      "thick skin – ein dickes Fell"
+    ],
+    "note": "Bei Personen umgangssprachlich: begriffsstutzig."
+  },
+  {
+    "id": "aa-adv-just",
+    "english": "just",
+    "german": "gerade eben, nur, einfach",
+    "pos": "adverb",
+    "example": "I've just got off the train.",
+    "exampleDe": "Ich bin gerade erst aus dem Zug gestiegen.",
+    "cloze": "just",
+    "collocations": [
+      "just in case – für den Fall der Fälle"
+    ],
+    "note": "Vielseitig: 'just' = gerade, nur, einfach."
+  },
+  {
+    "id": "aa-adj-flat",
+    "english": "flat",
+    "german": "flach, platt, eben",
+    "pos": "adjective",
+    "example": "I've got a flat tyre.",
+    "exampleDe": "Ich habe einen platten Reifen.",
+    "cloze": "flat",
+    "collocations": [
+      "flat tyre – platter Reifen"
+    ],
+    "note": "US: flat tire. UK: 'flat' = auch Wohnung."
+  },
+  {
+    "id": "aa-adj-sticky",
+    "english": "sticky",
+    "german": "klebrig",
+    "pos": "adjective",
+    "example": "The table was all sticky from the juice.",
+    "exampleDe": "Der Tisch war ganz klebrig vom Saft.",
+    "cloze": "sticky",
+    "collocations": [
+      "sticky note – Haftnotiz"
+    ]
+  },
+  {
+    "id": "aa-adv-somehow",
+    "english": "somehow",
+    "german": "irgendwie",
+    "pos": "adverb",
+    "example": "We'll get there on time somehow.",
+    "exampleDe": "Wir werden irgendwie rechtzeitig dort sein.",
+    "cloze": "somehow"
+  },
+  {
+    "id": "aa-adj-slippery",
+    "english": "slippery",
+    "german": "rutschig, glatt",
+    "pos": "adjective",
+    "example": "Watch out, the floor is slippery.",
+    "exampleDe": "Vorsicht, der Boden ist rutschig.",
+    "cloze": "slippery"
+  },
+  {
+    "id": "aa-adj-sore",
+    "english": "sore",
+    "german": "wund, schmerzend",
+    "pos": "adjective",
+    "example": "My legs are really sore after the hike.",
+    "exampleDe": "Meine Beine tun nach der Wanderung richtig weh.",
+    "cloze": "sore",
+    "collocations": [
+      "sore throat – Halsschmerzen"
+    ],
+    "note": "US umgangssprachlich auch: verärgert ('He's still sore about it')."
+  },
+  {
+    "id": "aa-adv-anymore",
+    "english": "anymore",
+    "german": "nicht mehr",
+    "pos": "adverb",
+    "example": "I don't work there anymore.",
+    "exampleDe": "Ich arbeite dort nicht mehr.",
+    "cloze": "anymore",
+    "note": "Nur in Verneinung/Fragen. UK auch 'any more'."
+  },
+  {
+    "id": "aa-adj-stiff",
+    "english": "stiff",
+    "german": "steif",
+    "pos": "adjective",
+    "example": "I woke up with a stiff neck.",
+    "exampleDe": "Ich bin mit einem steifen Nacken aufgewacht.",
+    "cloze": "stiff",
+    "collocations": [
+      "stiff neck – steifer Nacken"
+    ]
+  },
+  {
+    "id": "aa-adj-dizzy",
+    "english": "dizzy",
+    "german": "schwindlig",
+    "pos": "adjective",
+    "example": "I felt dizzy when I stood up too fast.",
+    "exampleDe": "Mir wurde schwindlig, als ich zu schnell aufgestanden bin.",
+    "cloze": "dizzy"
+  },
+  {
+    "id": "aa-adv-however",
+    "english": "however",
+    "german": "jedoch, aber; wie auch immer",
+    "pos": "adverb",
+    "example": "The hotel was nice. The breakfast, however, was disappointing.",
+    "exampleDe": "Das Hotel war schön. Das Frühstück war jedoch enttäuschend.",
+    "cloze": "however",
+    "note": "Formeller als 'but'; Komma davor und danach."
+  },
+  {
+    "id": "aa-adj-reasonable",
+    "english": "reasonable",
+    "german": "vernünftig, angemessen",
+    "pos": "adjective",
+    "example": "The prices at that café are very reasonable.",
+    "exampleDe": "Die Preise in dem Café sind sehr angemessen.",
+    "cloze": "reasonable",
+    "collocations": [
+      "a reasonable price – ein fairer Preis"
+    ],
+    "note": "Auch für Personen: 'a reasonable person'."
+  },
+  {
+    "id": "aa-adj-flexible",
+    "english": "flexible",
+    "german": "flexibel",
+    "pos": "adjective",
+    "example": "I'm pretty flexible on timing, whatever works for you.",
+    "exampleDe": "Ich bin zeitlich ziemlich flexibel, wie es dir passt.",
+    "cloze": "flexible",
+    "usage": "be flexible about sth"
+  },
+  {
+    "id": "aa-adv-therefore",
+    "english": "therefore",
+    "german": "deshalb, daher",
+    "pos": "adverb",
+    "example": "The road was closed. We therefore had to take a long detour.",
+    "exampleDe": "Die Straße war gesperrt. Wir mussten deshalb einen langen Umweg fahren.",
+    "cloze": "therefore",
+    "note": "Eher geschrieben/formell; gesprochen: 'so'."
+  },
+  {
+    "id": "aa-adj-experienced",
+    "english": "experienced",
+    "german": "erfahren",
+    "pos": "adjective",
+    "example": "We're looking for someone experienced with databases.",
+    "exampleDe": "Wir suchen jemanden, der Erfahrung mit Datenbanken hat.",
+    "cloze": "experienced"
+  },
+  {
+    "id": "aa-adj-responsible",
+    "english": "responsible",
+    "german": "verantwortlich, verantwortungsvoll",
+    "pos": "adjective",
+    "example": "Who's responsible for booking the room?",
+    "exampleDe": "Wer ist für die Raumbuchung zuständig?",
+    "cloze": "responsible",
+    "usage": "be responsible for sth"
+  },
+  {
+    "id": "aa-adv-besides",
+    "english": "besides",
+    "german": "außerdem, abgesehen davon",
+    "pos": "adverb",
+    "example": "I'm tired. Besides, it's getting late.",
+    "exampleDe": "Ich bin müde. Außerdem wird es spät.",
+    "cloze": "Besides",
+    "note": "'besides' (außerdem) ≠ 'beside' (neben)!"
+  },
+  {
+    "id": "aa-adj-valuable",
+    "english": "valuable",
+    "german": "wertvoll",
+    "pos": "adjective",
+    "example": "Thanks for the feedback, it's really valuable.",
+    "exampleDe": "Danke für das Feedback, es ist wirklich wertvoll.",
+    "cloze": "valuable",
+    "collocations": [
+      "valuable experience – wertvolle Erfahrung"
+    ]
+  },
+  {
+    "id": "aa-adj-essential",
+    "english": "essential",
+    "german": "unverzichtbar, wesentlich",
+    "pos": "adjective",
+    "example": "Good shoes are essential for this hike.",
+    "exampleDe": "Gute Schuhe sind für diese Wanderung unverzichtbar.",
+    "cloze": "essential",
+    "usage": "essential for / to sth"
+  },
+  {
+    "id": "aa-adv-altogether",
+    "english": "altogether",
+    "german": "insgesamt, ganz und gar",
+    "pos": "adverb",
+    "example": "Altogether it cost us about two hundred euros.",
+    "exampleDe": "Insgesamt hat es uns etwa zweihundert Euro gekostet.",
+    "cloze": "Altogether",
+    "collocations": [
+      "not altogether – nicht ganz"
+    ],
+    "note": "Nicht 'all together' (alle zusammen)."
+  },
+  {
+    "id": "aa-adj-relevant",
+    "english": "relevant",
+    "german": "relevant, passend",
+    "pos": "adjective",
+    "example": "Is this still relevant to what we're doing?",
+    "exampleDe": "Ist das für unser Vorhaben noch relevant?",
+    "cloze": "relevant",
+    "usage": "relevant to sth"
+  },
+  {
+    "id": "aa-adj-current",
+    "english": "current",
+    "german": "aktuell, derzeitig",
+    "pos": "adjective",
+    "example": "What's your current address?",
+    "exampleDe": "Wie lautet deine aktuelle Adresse?",
+    "cloze": "current",
+    "collocations": [
+      "current situation – aktuelle Lage"
+    ],
+    "note": "'Current' ist die richtige Übersetzung für 'aktuell' – nicht 'actual' (= tatsächlich)."
+  },
+  {
+    "id": "aa-adv-clearly",
+    "english": "clearly",
+    "german": "klar, deutlich, offensichtlich",
+    "pos": "adverb",
+    "example": "I can't see the board clearly from here.",
+    "exampleDe": "Ich kann die Tafel von hier aus nicht deutlich sehen.",
+    "cloze": "clearly",
+    "collocations": [
+      "speak clearly – deutlich sprechen"
+    ]
+  },
+  {
+    "id": "aa-adj-actual",
+    "english": "actual",
+    "german": "tatsächlich, eigentlich",
+    "pos": "adjective",
+    "example": "The actual cost was higher than we expected.",
+    "exampleDe": "Die tatsächlichen Kosten waren höher als erwartet.",
+    "cloze": "actual",
+    "collocations": [
+      "the actual meeting – das eigentliche Treffen"
+    ],
+    "note": "Falscher Freund: actual ≠ aktuell (= current)!"
+  },
+  {
+    "id": "aa-adj-tricky",
+    "english": "tricky",
+    "german": "knifflig, heikel",
+    "pos": "adjective",
+    "example": "Parking in the city centre can be tricky.",
+    "exampleDe": "Parken in der Innenstadt kann knifflig sein.",
+    "cloze": "tricky",
+    "collocations": [
+      "a tricky situation – eine heikle Lage"
+    ]
+  },
+  {
+    "id": "aa-adv-currently",
+    "english": "currently",
+    "german": "derzeit, momentan",
+    "pos": "adverb",
+    "example": "I'm currently living in Hamburg.",
+    "exampleDe": "Ich wohne derzeit in Hamburg.",
+    "cloze": "currently",
+    "note": "Für 'aktuell/zurzeit' nimmt man 'currently' oder 'at the moment' – nicht 'actually' (= eigentlich)."
+  },
+  {
+    "id": "aa-adj-straightforward",
+    "english": "straightforward",
+    "german": "unkompliziert, einfach",
+    "pos": "adjective",
+    "example": "The application process is pretty straightforward.",
+    "exampleDe": "Das Bewerbungsverfahren ist ziemlich unkompliziert.",
+    "cloze": "straightforward"
+  },
+  {
+    "id": "aa-adj-vague",
+    "english": "vague",
+    "german": "vage, ungenau",
+    "pos": "adjective",
+    "example": "His directions were pretty vague.",
+    "exampleDe": "Seine Wegbeschreibung war ziemlich ungenau.",
+    "cloze": "vague",
+    "collocations": [
+      "a vague idea – eine vage Idee"
+    ],
+    "note": "Aussprache: /veɪɡ/."
+  },
+  {
+    "id": "aa-adv-finally",
+    "english": "finally",
+    "german": "endlich, schließlich",
+    "pos": "adverb",
+    "example": "Finally! I've been waiting for ages.",
+    "exampleDe": "Endlich! Ich warte schon ewig.",
+    "cloze": "Finally"
+  },
+  {
+    "id": "aa-adj-urgent",
+    "english": "urgent",
+    "german": "dringend",
+    "pos": "adjective",
+    "example": "Is it urgent, or can it wait until Monday?",
+    "exampleDe": "Ist es dringend, oder kann es bis Montag warten?",
+    "cloze": "urgent",
+    "collocations": [
+      "urgent care – Notfallambulanz (US)"
+    ]
+  },
+  {
+    "id": "aa-adj-overdue",
+    "english": "overdue",
+    "german": "überfällig",
+    "pos": "adjective",
+    "example": "This library book is two weeks overdue.",
+    "exampleDe": "Dieses Bibliotheksbuch ist seit zwei Wochen überfällig.",
+    "cloze": "overdue",
+    "collocations": [
+      "long overdue – längst überfällig"
+    ]
+  },
+  {
+    "id": "aa-adv-nowadays",
+    "english": "nowadays",
+    "german": "heutzutage",
+    "pos": "adverb",
+    "example": "Nowadays, almost everyone pays by card.",
+    "exampleDe": "Heutzutage zahlen fast alle mit Karte.",
+    "cloze": "Nowadays"
+  },
+  {
+    "id": "aa-adj-mandatory",
+    "english": "mandatory",
+    "german": "verpflichtend, Pflicht-",
+    "pos": "adjective",
+    "example": "Wearing a helmet is mandatory here.",
+    "exampleDe": "Das Tragen eines Helms ist hier Pflicht.",
+    "cloze": "mandatory",
+    "collocations": [
+      "mandatory fields – Pflichtfelder"
+    ]
+  },
+  {
+    "id": "aa-adj-upcoming",
+    "english": "upcoming",
+    "german": "bevorstehend, kommend",
+    "pos": "adjective",
+    "example": "What are your plans for the upcoming holidays?",
+    "exampleDe": "Was hast du für die kommenden Ferien vor?",
+    "cloze": "upcoming",
+    "collocations": [
+      "the upcoming election – die bevorstehende Wahl"
+    ],
+    "note": "Steht vor dem Nomen."
+  },
+  {
+    "id": "aa-adv-roughly",
+    "english": "roughly",
+    "german": "ungefähr, grob",
+    "pos": "adverb",
+    "example": "It takes roughly two hours by car.",
+    "exampleDe": "Mit dem Auto dauert es ungefähr zwei Stunden.",
+    "cloze": "roughly"
+  },
+  {
+    "id": "aa-adj-previous",
+    "english": "previous",
+    "german": "vorherig, früher",
+    "pos": "adjective",
+    "example": "In my previous job I worked mostly from home.",
+    "exampleDe": "In meinem vorherigen Job habe ich hauptsächlich von zu Hause gearbeitet.",
+    "cloze": "previous",
+    "collocations": [
+      "previous experience – frühere Erfahrung"
+    ]
+  },
+  {
+    "id": "aa-adj-recent",
+    "english": "recent",
+    "german": "neu, aktuell, aus letzter Zeit",
+    "pos": "adjective",
+    "example": "Is that a recent photo?",
+    "exampleDe": "Ist das ein aktuelles Foto?",
+    "cloze": "recent",
+    "collocations": [
+      "in recent years – in den letzten Jahren"
+    ]
+  },
+  {
+    "id": "aa-adv-extremely",
+    "english": "extremely",
+    "german": "extrem, äußerst",
+    "pos": "adverb",
+    "example": "The service was extremely slow.",
+    "exampleDe": "Der Service war extrem langsam.",
+    "cloze": "extremely"
+  },
+  {
+    "id": "aa-adj-entire",
+    "english": "entire",
+    "german": "ganz, gesamt",
+    "pos": "adjective",
+    "example": "I spent the entire weekend cleaning.",
+    "exampleDe": "Ich habe das ganze Wochenende mit Putzen verbracht.",
+    "cloze": "entire",
+    "collocations": [
+      "the entire family – die ganze Familie"
+    ],
+    "note": "Stärker als 'whole'."
+  },
+  {
+    "id": "aa-adj-particular",
+    "english": "particular",
+    "german": "bestimmt, speziell; wählerisch",
+    "pos": "adjective",
+    "example": "Is there any particular reason you're asking?",
+    "exampleDe": "Gibt es einen bestimmten Grund, warum du fragst?",
+    "cloze": "particular",
+    "collocations": [
+      "in particular – insbesondere"
+    ]
+  },
+  {
+    "id": "aa-adv-incredibly",
+    "english": "incredibly",
+    "german": "unglaublich",
+    "pos": "adverb",
+    "example": "It was incredibly kind of you to help.",
+    "exampleDe": "Es war unglaublich nett von dir zu helfen.",
+    "cloze": "incredibly"
+  },
+  {
+    "id": "aa-adj-similar",
+    "english": "similar",
+    "german": "ähnlich",
+    "pos": "adjective",
+    "example": "Our phones are very similar.",
+    "exampleDe": "Unsere Handys sind sich sehr ähnlich.",
+    "cloze": "similar",
+    "usage": "similar to sth",
+    "note": "Danach 'to', nicht 'with'."
+  },
+  {
+    "id": "aa-adj-regular",
+    "english": "regular",
+    "german": "regelmäßig; normal",
+    "pos": "adjective",
+    "example": "Do you want a regular or a large coffee?",
+    "exampleDe": "Möchtest du einen normalen oder einen großen Kaffee?",
+    "cloze": "regular",
+    "collocations": [
+      "regular customer – Stammkunde"
+    ],
+    "note": "Im Café/Restaurant: 'regular' = mittel/normal."
+  },
+  {
+    "id": "aa-adv-fairly",
+    "english": "fairly",
+    "german": "ziemlich, recht",
+    "pos": "adverb",
+    "example": "The hotel is fairly close to the beach.",
+    "exampleDe": "Das Hotel ist ziemlich nah am Strand.",
+    "cloze": "fairly",
+    "collocations": [
+      "fairly good – recht gut"
+    ],
+    "note": "Schwächer als 'very'."
+  },
+  {
+    "id": "aa-adj-major",
+    "english": "major",
+    "german": "groß, bedeutend, wichtig",
+    "pos": "adjective",
+    "example": "That's a major problem for us.",
+    "exampleDe": "Das ist für uns ein großes Problem.",
+    "cloze": "major",
+    "collocations": [
+      "a major issue – ein großes Problem"
+    ],
+    "note": "Gegenteil: minor."
+  },
+  {
+    "id": "aa-adj-minor",
+    "english": "minor",
+    "german": "gering, klein",
+    "pos": "adjective",
+    "example": "It was only a minor accident, nobody got hurt.",
+    "exampleDe": "Es war nur ein kleiner Unfall, niemand wurde verletzt.",
+    "cloze": "minor",
+    "collocations": [
+      "minor injury – leichte Verletzung"
+    ]
+  },
+  {
+    "id": "aa-adv-slightly",
+    "english": "slightly",
+    "german": "leicht, etwas",
+    "pos": "adverb",
+    "example": "The room was slightly smaller than I expected.",
+    "exampleDe": "Das Zimmer war etwas kleiner als erwartet.",
+    "cloze": "slightly"
+  },
+  {
+    "id": "aa-adj-spare",
+    "english": "spare",
+    "german": "übrig, Ersatz-",
+    "pos": "adjective",
+    "example": "We've got a spare room if you want to stay over.",
+    "exampleDe": "Wir haben ein Gästezimmer, falls du über Nacht bleiben willst.",
+    "cloze": "spare",
+    "collocations": [
+      "spare time – Freizeit",
+      "spare key – Zweitschlüssel",
+      "spare room – Gästezimmer"
+    ]
+  },
+  {
+    "id": "aa-adj-ordinary",
+    "english": "ordinary",
+    "german": "gewöhnlich, normal",
+    "pos": "adjective",
+    "example": "It was just an ordinary Tuesday.",
+    "exampleDe": "Es war ein ganz gewöhnlicher Dienstag.",
+    "cloze": "ordinary",
+    "collocations": [
+      "out of the ordinary – außergewöhnlich"
+    ]
+  },
+  {
+    "id": "aa-adv-properly",
+    "english": "properly",
+    "german": "richtig, ordentlich",
+    "pos": "adverb",
+    "example": "I haven't slept properly in days.",
+    "exampleDe": "Ich habe seit Tagen nicht richtig geschlafen.",
+    "cloze": "properly"
+  },
+  {
+    "id": "aa-adj-typical",
+    "english": "typical",
+    "german": "typisch",
+    "pos": "adjective",
+    "example": "That's typical! The bus just left.",
+    "exampleDe": "Typisch! Der Bus ist gerade weggefahren.",
+    "cloze": "typical",
+    "usage": "typical of sb"
+  },
+  {
+    "id": "aa-adj-common",
+    "english": "common",
+    "german": "häufig, verbreitet",
+    "pos": "adjective",
+    "example": "It's a really common mistake.",
+    "exampleDe": "Das ist ein sehr häufiger Fehler.",
+    "cloze": "common",
+    "collocations": [
+      "common sense – gesunder Menschenverstand"
+    ],
+    "note": "Nicht 'gemein' (= mean)!"
+  },
+  {
+    "id": "aa-adv-afterwards",
+    "english": "afterwards",
+    "german": "danach, anschließend",
+    "pos": "adverb",
+    "example": "We can grab a drink afterwards.",
+    "exampleDe": "Danach können wir was trinken gehen.",
+    "cloze": "afterwards",
+    "note": "US: auch 'afterward'."
+  },
+  {
+    "id": "aa-adj-rare",
+    "english": "rare",
+    "german": "selten",
+    "pos": "adjective",
+    "example": "It's rare to find a parking space round here.",
+    "exampleDe": "Hier in der Gegend findet man selten einen Parkplatz.",
+    "cloze": "rare",
+    "collocations": [
+      "a rare opportunity – eine seltene Gelegenheit"
+    ],
+    "note": "Beim Steak: 'rare' = blutig."
+  },
+  {
+    "id": "aa-adj-various",
+    "english": "various",
+    "german": "verschiedene, diverse",
+    "pos": "adjective",
+    "example": "We talked about various things over dinner.",
+    "exampleDe": "Wir haben beim Abendessen über verschiedene Sachen gesprochen.",
+    "cloze": "various",
+    "note": "Wird mit Plural verwendet; steht vor dem Nomen."
+  },
+  {
+    "id": "aa-adv-overall",
+    "english": "overall",
+    "german": "insgesamt, im Großen und Ganzen",
+    "pos": "adverb",
+    "example": "Overall, it was a really good trip.",
+    "exampleDe": "Insgesamt war es eine richtig gute Reise.",
+    "cloze": "Overall"
+  },
+  {
+    "id": "aa-adj-sensitive",
+    "english": "sensitive",
+    "german": "empfindlich, sensibel; heikel",
+    "pos": "adjective",
+    "example": "I have really sensitive skin.",
+    "exampleDe": "Ich habe sehr empfindliche Haut.",
+    "cloze": "sensitive",
+    "usage": "be sensitive to sth",
+    "collocations": [
+      "a sensitive topic – ein heikles Thema"
+    ],
+    "note": "'sensitive' = empfindlich/sensibel; 'sensible' = vernünftig!"
+  },
+  {
+    "id": "aa-adj-gentle",
+    "english": "gentle",
+    "german": "sanft, behutsam",
+    "pos": "adjective",
+    "example": "Be gentle with the cat, she's quite old.",
+    "exampleDe": "Sei behutsam mit der Katze, sie ist schon ziemlich alt.",
+    "cloze": "gentle",
+    "collocations": [
+      "gentle reminder – freundliche Erinnerung"
+    ]
+  },
+  {
+    "id": "aa-adj-proud",
+    "english": "proud",
+    "german": "stolz",
+    "pos": "adjective",
+    "example": "We're so proud of you!",
+    "exampleDe": "Wir sind so stolz auf dich!",
+    "cloze": "proud",
+    "usage": "be proud of sb / sth"
+  },
+  {
+    "id": "aa-adj-ashamed",
+    "english": "ashamed",
+    "german": "beschämt",
+    "pos": "adjective",
+    "example": "I'm ashamed to admit I've never read it.",
+    "exampleDe": "Ich schäme mich zuzugeben, dass ich es nie gelesen habe.",
+    "cloze": "ashamed",
+    "usage": "be ashamed of sth / to do sth"
+  },
+  {
+    "id": "aa-adv-hopefully",
+    "english": "hopefully",
+    "german": "hoffentlich",
+    "pos": "adverb",
+    "example": "Hopefully, the weather will be better tomorrow.",
+    "exampleDe": "Hoffentlich ist das Wetter morgen besser.",
+    "cloze": "Hopefully"
+  },
+  {
+    "id": "aa-adj-guilty",
+    "english": "guilty",
+    "german": "schuldig; schuldbewusst",
+    "pos": "adjective",
+    "example": "I felt guilty about cancelling at the last minute.",
+    "exampleDe": "Ich fühlte mich schuldig, weil ich in letzter Minute abgesagt hatte.",
+    "cloze": "guilty",
+    "usage": "feel guilty about sth",
+    "collocations": [
+      "guilty conscience – schlechtes Gewissen"
+    ]
+  },
+  {
+    "id": "aa-adj-glad",
+    "english": "glad",
+    "german": "froh",
+    "pos": "adjective",
+    "example": "I'm glad you could make it.",
+    "exampleDe": "Schön, dass du kommen konntest.",
+    "cloze": "glad",
+    "usage": "be glad to do sth / that..."
+  },
+  {
+    "id": "aa-adv-personally",
+    "english": "personally",
+    "german": "persönlich, meiner Meinung nach",
+    "pos": "adverb",
+    "example": "Personally, I'd rather stay in tonight.",
+    "exampleDe": "Ich persönlich bleibe heute Abend lieber zu Hause.",
+    "cloze": "Personally"
+  },
+  {
+    "id": "aa-adj-sorry",
+    "english": "sorry",
+    "german": "leid (es tut mir leid); bedauernswert",
+    "pos": "adjective",
+    "example": "I'm sorry to hear that.",
+    "exampleDe": "Das tut mir leid zu hören.",
+    "cloze": "sorry",
+    "usage": "be sorry about / to hear...",
+    "collocations": [
+      "feel sorry for sb – jdn. bemitleiden, Mitleid mit jdm. haben"
+    ]
+  },
+  {
+    "id": "aa-adj-certain",
+    "english": "certain",
+    "german": "sicher, gewiss",
+    "pos": "adjective",
+    "example": "I'm not certain which exit to take.",
+    "exampleDe": "Ich bin nicht sicher, welche Ausfahrt ich nehmen soll.",
+    "cloze": "certain",
+    "usage": "be certain about sth / that...",
+    "collocations": [
+      "a certain amount – eine gewisse Menge"
+    ],
+    "note": "Vor Nomen auch 'gewiss/bestimmt'."
+  },
+  {
+    "id": "aa-adv-frankly",
+    "english": "frankly",
+    "german": "offen gesagt",
+    "pos": "adverb",
+    "example": "Frankly, I think it's a waste of money.",
+    "exampleDe": "Offen gesagt halte ich es für Geldverschwendung.",
+    "cloze": "Frankly"
+  },
+  {
+    "id": "aa-adj-willing",
+    "english": "willing",
+    "german": "bereit, willens",
+    "pos": "adjective",
+    "example": "Would you be willing to switch seats with me?",
+    "exampleDe": "Wären Sie bereit, mit mir den Platz zu tauschen?",
+    "cloze": "willing",
+    "usage": "be willing to do sth"
+  },
+  {
+    "id": "aa-adj-eager",
+    "english": "eager",
+    "german": "eifrig, gespannt",
+    "pos": "adjective",
+    "example": "The kids are eager to go to the zoo.",
+    "exampleDe": "Die Kinder können es kaum erwarten, in den Zoo zu gehen.",
+    "cloze": "eager",
+    "usage": "be eager to do sth"
+  },
+  {
+    "id": "aa-adv-occasionally",
+    "english": "occasionally",
+    "german": "gelegentlich, ab und zu",
+    "pos": "adverb",
+    "example": "We occasionally meet for coffee after work.",
+    "exampleDe": "Wir treffen uns ab und zu nach der Arbeit auf einen Kaffee.",
+    "cloze": "occasionally"
+  },
+  {
+    "id": "aa-adj-keen",
+    "english": "keen",
+    "german": "begeistert, interessiert",
+    "pos": "adjective",
+    "example": "She's really keen on hiking.",
+    "exampleDe": "Sie ist ganz begeistert vom Wandern.",
+    "cloze": "keen",
+    "usage": "be keen on sth / to do sth",
+    "note": "Eher britisch. US: 'into' oder 'eager'.",
+    "variant": "UK"
+  },
+  {
+    "id": "aa-adj-careful",
+    "english": "careful",
+    "german": "vorsichtig, sorgfältig",
+    "pos": "adjective",
+    "example": "Be careful, the plate is hot!",
+    "exampleDe": "Vorsicht, der Teller ist heiß!",
+    "cloze": "careful",
+    "usage": "be careful with sth"
+  },
+  {
+    "id": "aa-adv-regardless",
+    "english": "regardless",
+    "german": "trotzdem, unabhängig davon",
+    "pos": "adverb",
+    "example": "It might rain, but we're going regardless.",
+    "exampleDe": "Vielleicht regnet es, aber wir gehen trotzdem.",
+    "cloze": "regardless",
+    "usage": "regardless of sth",
+    "collocations": [
+      "regardless of – unabhängig von"
+    ]
+  },
+  {
+    "id": "aa-adj-reluctant",
+    "english": "reluctant",
+    "german": "widerwillig, zögerlich",
+    "pos": "adjective",
+    "example": "He seemed reluctant to talk about it.",
+    "exampleDe": "Er schien nicht gern darüber reden zu wollen.",
+    "cloze": "reluctant",
+    "usage": "be reluctant to do sth"
+  },
+  {
+    "id": "aa-adj-capable",
+    "english": "capable",
+    "german": "fähig, kompetent",
+    "pos": "adjective",
+    "example": "She's more than capable of running the team.",
+    "exampleDe": "Sie ist durchaus in der Lage, das Team zu leiten.",
+    "cloze": "capable",
+    "usage": "be capable of sth / doing sth"
+  },
+  {
+    "id": "aa-adv-immediately",
+    "english": "immediately",
+    "german": "sofort, umgehend",
+    "pos": "adverb",
+    "example": "Please call me immediately if anything changes.",
+    "exampleDe": "Bitte rufen Sie mich sofort an, wenn sich etwas ändert.",
+    "cloze": "immediately",
+    "note": "Synonym: 'right away'."
+  },
+  {
+    "id": "aa-adj-mad",
+    "english": "mad",
+    "german": "wütend (US); verrückt",
+    "pos": "adjective",
+    "example": "My dad was mad when I got home so late.",
+    "exampleDe": "Mein Vater war sauer, als ich so spät nach Hause kam.",
+    "cloze": "mad",
+    "usage": "be mad at sb",
+    "collocations": [
+      "mad about sth – verrückt nach etwas"
+    ],
+    "note": "Im Sinne von 'sauer' v. a. US; im UK heißt 'mad' meist 'verrückt' (sauer = 'angry').",
+    "variant": "US"
+  },
+  {
+    "id": "aa-adj-cute",
+    "english": "cute",
+    "german": "süß, niedlich",
+    "pos": "adjective",
+    "example": "Look at that cute little dog!",
+    "exampleDe": "Schau dir diesen süßen kleinen Hund an!",
+    "cloze": "cute"
+  },
+  {
+    "id": "aa-adv-ever",
+    "english": "ever",
+    "german": "jemals",
+    "pos": "adverb",
+    "example": "Have you ever been to Scotland?",
+    "exampleDe": "Warst du schon mal in Schottland?",
+    "cloze": "ever",
+    "collocations": [
+      "hardly ever – fast nie"
+    ],
+    "note": "Meist in Fragen, Verneinungen oder mit Superlativen."
+  },
+  {
+    "id": "aa-adj-sweet",
+    "english": "sweet",
+    "german": "süß, lieb, nett",
+    "pos": "adjective",
+    "example": "That's so sweet of you!",
+    "exampleDe": "Das ist so lieb von dir!",
+    "cloze": "sweet",
+    "usage": "it's sweet of sb to do sth",
+    "note": "Auch für nette Menschen und Gesten, nicht nur für Geschmack."
+  },
+  {
+    "id": "aa-adj-lame",
+    "english": "lame",
+    "german": "lahm, uninteressant",
+    "pos": "adjective",
+    "example": "That excuse is pretty lame.",
+    "exampleDe": "Die Ausrede ist ziemlich lahm.",
+    "cloze": "lame",
+    "note": "Umgangssprachlich."
+  },
+  {
+    "id": "aa-adv-somewhat",
+    "english": "somewhat",
+    "german": "etwas, einigermaßen",
+    "pos": "adverb",
+    "example": "I was somewhat surprised by the answer.",
+    "exampleDe": "Ich war von der Antwort etwas überrascht.",
+    "cloze": "somewhat",
+    "note": "Etwas gehobener."
+  },
+  {
+    "id": "aa-adj-sketchy",
+    "english": "sketchy",
+    "german": "zwielichtig, fragwürdig",
+    "pos": "adjective",
+    "example": "That website looks a bit sketchy.",
+    "exampleDe": "Diese Website sieht ein bisschen fragwürdig aus.",
+    "cloze": "sketchy",
+    "note": "Eher US, umgangssprachlich.",
+    "variant": "US"
+  },
+  {
+    "id": "aa-adj-shady",
+    "english": "shady",
+    "german": "zwielichtig, dubios",
+    "pos": "adjective",
+    "example": "I wouldn't trust him, he seems shady.",
+    "exampleDe": "Ich würde ihm nicht trauen, er wirkt dubios.",
+    "cloze": "shady",
+    "note": "Auch: schattig ('a shady spot')."
+  },
+  {
+    "id": "aa-adj-legit",
+    "english": "legit",
+    "german": "seriös, echt",
+    "pos": "adjective",
+    "example": "Is this website legit or a scam?",
+    "exampleDe": "Ist diese Seite seriös oder Betrug?",
+    "cloze": "legit",
+    "note": "Kurzform von 'legitimate', umgangssprachlich."
+  },
+  {
+    "id": "aa-adj-fluent",
+    "english": "fluent",
+    "german": "fließend",
+    "pos": "adjective",
+    "example": "She's fluent in four languages.",
+    "exampleDe": "Sie spricht vier Sprachen fließend.",
+    "cloze": "fluent",
+    "usage": "be fluent in a language"
+  },
+  {
+    "id": "aa-adj-pricey",
+    "english": "pricey",
+    "german": "teuer, kostspielig",
+    "pos": "adjective",
+    "example": "The restaurant was nice but a bit pricey.",
+    "exampleDe": "Das Restaurant war schön, aber etwas teuer.",
+    "cloze": "pricey",
+    "note": "Lockerer als 'expensive'."
+  },
+  {
+    "id": "aa-adj-overrated",
+    "english": "overrated",
+    "german": "überbewertet",
+    "pos": "adjective",
+    "example": "Honestly, I think that film is overrated.",
+    "exampleDe": "Ehrlich gesagt finde ich den Film überbewertet.",
+    "cloze": "overrated",
+    "note": "Gegenteil: underrated."
+  },
+  {
+    "id": "aa-adj-gross",
+    "english": "gross",
+    "german": "eklig, widerlich",
+    "pos": "adjective",
+    "example": "Ew, that's gross! Don't touch it.",
+    "exampleDe": "Igitt, das ist eklig! Fass es nicht an.",
+    "cloze": "gross",
+    "note": "Umgangssprachlich. Nicht 'gross' = 'groß'! Als Fachbegriff: brutto."
+  },
+  {
+    "id": "aa-adj-random",
+    "english": "random",
+    "german": "zufällig, willkürlich; komisch",
+    "pos": "adjective",
+    "example": "That's so random! Why did he text me?",
+    "exampleDe": "Das ist so komisch! Warum hat er mir geschrieben?",
+    "cloze": "random",
+    "collocations": [
+      "at random – zufällig"
+    ],
+    "note": "Umgangssprachlich: 'random' = völlig unerwartet/merkwürdig."
+  },
+  {
+    "id": "aa-adj-hungover",
+    "english": "hungover",
+    "german": "verkatert",
+    "pos": "adjective",
+    "example": "I was so hungover on Sunday that I stayed in bed.",
+    "exampleDe": "Ich war am Sonntag so verkatert, dass ich im Bett geblieben bin.",
+    "cloze": "hungover"
+  },
+  {
+    "id": "aa-adj-eventual",
+    "english": "eventual",
+    "german": "letztendlich, schließlich",
+    "pos": "adjective",
+    "example": "The eventual winner was a young Spanish player.",
+    "exampleDe": "Sieger wurde am Ende ein junger spanischer Spieler.",
+    "cloze": "eventual",
+    "note": "Falscher Freund: eventual ≠ eventuell (= possible / perhaps)!"
+  }
+]

@@ -1,0 +1,3599 @@
+[
+  {
+    "id": "verb-be",
+    "english": "to be",
+    "german": "sein",
+    "pos": "verb",
+    "example": "Where were you last night? I tried calling you.",
+    "exampleDe": "Wo warst du gestern Abend? Ich habe versucht, dich anzurufen.",
+    "cloze": "were",
+    "usage": "be + Adjektiv/Nomen/Ort; there is/are",
+    "collocations": [
+      "be late – zu spät sein",
+      "be on time – pünktlich sein",
+      "be in a hurry – es eilig haben"
+    ],
+    "note": "Unregelmäßig: am/is/are – was/were – been."
+  },
+  {
+    "id": "verb-have",
+    "english": "to have",
+    "german": "haben, essen/trinken, erleben",
+    "pos": "verb",
+    "example": "We had a great time in Lisbon last summer.",
+    "exampleDe": "Wir hatten letzten Sommer in Lissabon eine tolle Zeit.",
+    "cloze": "had a great time",
+    "usage": "have + Nomen; have to + Verb (müssen)",
+    "collocations": [
+      "have a look – einen Blick darauf werfen",
+      "have lunch – zu Mittag essen",
+      "have a good time – Spaß haben",
+      "have a problem – ein Problem haben"
+    ],
+    "note": "Auch für Essen/Trinken: have breakfast, have a coffee."
+  },
+  {
+    "id": "verb-do",
+    "english": "to do",
+    "german": "tun, machen",
+    "pos": "verb",
+    "example": "What do you do for a living?",
+    "exampleDe": "Was machst du beruflich?",
+    "cloze": "do for a living",
+    "usage": "do + Tätigkeit; Hilfsverb in Fragen/Verneinung",
+    "collocations": [
+      "do the dishes – abspülen",
+      "do homework – Hausaufgaben machen",
+      "do your best – sein Bestes geben",
+      "do business – Geschäfte machen"
+    ],
+    "note": "do = Tätigkeit, make = herstellen/erzeugen."
+  },
+  {
+    "id": "verb-say",
+    "english": "to say",
+    "german": "sagen",
+    "pos": "verb",
+    "example": "She said she'd call back in ten minutes.",
+    "exampleDe": "Sie hat gesagt, sie ruft in zehn Minuten zurück.",
+    "cloze": "said",
+    "usage": "say sth (to sb); say that ...",
+    "collocations": [
+      "say hello – hallo sagen",
+      "say sorry – sich entschuldigen",
+      "say something – etwas sagen"
+    ],
+    "note": "Die Person steht bei say nur mit to: say to me – aber tell me."
+  },
+  {
+    "id": "verb-get",
+    "english": "to get",
+    "german": "bekommen, holen, werden, ankommen",
+    "pos": "verb",
+    "example": "Can I get you something to drink?",
+    "exampleDe": "Kann ich dir etwas zu trinken holen?",
+    "cloze": "get",
+    "usage": "get + Nomen; get + Adjektiv (werden); get to + Ort",
+    "collocations": [
+      "get a job – eine Stelle bekommen",
+      "get tired – müde werden",
+      "get home – nach Hause kommen",
+      "get the point – den Sinn verstehen"
+    ],
+    "note": "Sehr vielseitig. Falscher Freund: become heißt werden, nicht bekommen – bekommen ist get."
+  },
+  {
+    "id": "verb-make",
+    "english": "to make",
+    "german": "machen, herstellen, verdienen",
+    "pos": "verb",
+    "example": "Can you make sure the door is locked?",
+    "exampleDe": "Kannst du sicherstellen, dass die Tür abgeschlossen ist?",
+    "cloze": "make sure",
+    "usage": "make + Nomen; make sb do sth",
+    "collocations": [
+      "make a decision – eine Entscheidung treffen",
+      "make a mistake – einen Fehler machen",
+      "make sense – Sinn ergeben",
+      "make money – Geld verdienen"
+    ]
+  },
+  {
+    "id": "verb-go",
+    "english": "to go",
+    "german": "gehen, fahren, reisen",
+    "pos": "verb",
+    "example": "We're going to Spain next month.",
+    "exampleDe": "Wir fahren nächsten Monat nach Spanien.",
+    "cloze": "going to",
+    "usage": "go to + Ort; go + -ing (Aktivitäten)",
+    "collocations": [
+      "go shopping – einkaufen gehen",
+      "go for a walk – spazieren gehen",
+      "go abroad – ins Ausland gehen",
+      "go wrong – schiefgehen"
+    ],
+    "note": "Unregelmäßig: went – gone."
+  },
+  {
+    "id": "verb-know",
+    "english": "to know",
+    "german": "wissen, kennen",
+    "pos": "verb",
+    "example": "I don't know him very well, to be honest.",
+    "exampleDe": "Ich kenne ihn ehrlich gesagt nicht besonders gut.",
+    "cloze": "don't know",
+    "usage": "know sth; know sb; know how to do sth",
+    "collocations": [
+      "know the answer – die Antwort wissen",
+      "know how to – wissen, wie man",
+      "you never know – man weiß nie"
+    ],
+    "note": "Steht für wissen und kennen. Keine Verlaufsform: nicht 'I am knowing'."
+  },
+  {
+    "id": "verb-take",
+    "english": "to take",
+    "german": "nehmen, dauern, (hin)bringen",
+    "pos": "verb",
+    "example": "It takes about twenty minutes to get there.",
+    "exampleDe": "Man braucht etwa zwanzig Minuten, um dorthin zu kommen.",
+    "cloze": "takes",
+    "usage": "take + Nomen; it takes + Zeit + to do sth",
+    "collocations": [
+      "take a photo – ein Foto machen",
+      "take a break – eine Pause machen",
+      "take a taxi – ein Taxi nehmen",
+      "take care – pass auf dich auf, mach's gut"
+    ],
+    "note": "Unregelmäßig: took – taken."
+  },
+  {
+    "id": "verb-see",
+    "english": "to see",
+    "german": "sehen, treffen, verstehen",
+    "pos": "verb",
+    "example": "Have you seen my keys anywhere?",
+    "exampleDe": "Hast du irgendwo meine Schlüssel gesehen?",
+    "cloze": "seen",
+    "usage": "see sb/sth; see that ...",
+    "collocations": [
+      "see a doctor – zum Arzt gehen",
+      "I see – ich verstehe",
+      "see you later – bis später",
+      "see a movie – einen Film sehen"
+    ],
+    "note": "see = sehen/bemerken, look = bewusst hinschauen, watch = zuschauen."
+  },
+  {
+    "id": "verb-come",
+    "english": "to come",
+    "german": "kommen",
+    "pos": "verb",
+    "example": "Are you coming to the party on Saturday?",
+    "exampleDe": "Kommst du am Samstag zur Party?",
+    "cloze": "coming",
+    "usage": "come to + Ort; come from + Herkunft",
+    "collocations": [
+      "come from – kommen aus",
+      "come true – wahr werden",
+      "come on – komm schon",
+      "come with me – komm mit"
+    ],
+    "note": "Unregelmäßig: came – come."
+  },
+  {
+    "id": "verb-think",
+    "english": "to think",
+    "german": "denken, glauben, meinen",
+    "pos": "verb",
+    "example": "I think we should leave before it gets too late.",
+    "exampleDe": "Ich finde, wir sollten gehen, bevor es zu spät wird.",
+    "cloze": "think",
+    "usage": "think (that) ...; think about/of sth",
+    "collocations": [
+      "think about – nachdenken über",
+      "think twice – es sich zweimal überlegen",
+      "I don't think so – ich glaube nicht"
+    ],
+    "note": "Verneinung meist vorgezogen: I don't think it's good (nicht: I think it's not good)."
+  },
+  {
+    "id": "verb-look",
+    "english": "to look",
+    "german": "schauen, aussehen",
+    "pos": "verb",
+    "example": "You look tired. Did you sleep okay?",
+    "exampleDe": "Du siehst müde aus. Hast du gut geschlafen?",
+    "cloze": "look tired",
+    "usage": "look at sth; look + Adjektiv; look like sth",
+    "collocations": [
+      "look at – ansehen",
+      "look forward to – sich freuen auf",
+      "look like – aussehen wie",
+      "look good – gut aussehen"
+    ]
+  },
+  {
+    "id": "verb-want",
+    "english": "to want",
+    "german": "wollen, möchten",
+    "pos": "verb",
+    "example": "Do you want to grab lunch together tomorrow?",
+    "exampleDe": "Hast du Lust, morgen zusammen Mittag zu essen?",
+    "cloze": "want to",
+    "usage": "want sth; want to do sth; want sb to do sth",
+    "collocations": [
+      "want to know – wissen wollen",
+      "want sb to – wollen, dass jemand"
+    ],
+    "note": "Nach want kein that-Satz: I want you to come (nicht: I want that you come)."
+  },
+  {
+    "id": "verb-give",
+    "english": "to give",
+    "german": "geben, schenken",
+    "pos": "verb",
+    "example": "Could you give me a hand with these bags?",
+    "exampleDe": "Könntest du mir mit diesen Taschen helfen?",
+    "cloze": "give me a hand",
+    "usage": "give sb sth; give sth to sb",
+    "collocations": [
+      "give a talk – einen Vortrag halten",
+      "give advice – Rat geben",
+      "give up – aufgeben",
+      "give sb a ride – jdn mitnehmen"
+    ],
+    "note": "Unregelmäßig: gave – given."
+  },
+  {
+    "id": "verb-use",
+    "english": "to use",
+    "german": "benutzen, verwenden",
+    "pos": "verb",
+    "example": "Can I use your phone to make a quick call?",
+    "exampleDe": "Kann ich dein Handy benutzen, um kurz zu telefonieren?",
+    "cloze": "use",
+    "usage": "use sth (for doing sth)",
+    "collocations": [
+      "use a computer – einen Computer benutzen",
+      "use up – aufbrauchen",
+      "be used to – gewohnt sein"
+    ],
+    "note": "Aussprache: Verb /juːz/, Nomen /juːs/."
+  },
+  {
+    "id": "verb-find",
+    "english": "to find",
+    "german": "finden, feststellen",
+    "pos": "verb",
+    "example": "I couldn't find a parking space anywhere.",
+    "exampleDe": "Ich habe nirgends einen Parkplatz gefunden.",
+    "cloze": "find",
+    "usage": "find sth; find sb + Adjektiv; find out",
+    "collocations": [
+      "find a solution – eine Lösung finden",
+      "find out – herausfinden",
+      "find it hard to – es schwierig finden"
+    ],
+    "note": "Unregelmäßig: found – found."
+  },
+  {
+    "id": "verb-tell",
+    "english": "to tell",
+    "german": "erzählen, sagen",
+    "pos": "verb",
+    "example": "Did she tell you about the new job?",
+    "exampleDe": "Hat sie dir von dem neuen Job erzählt?",
+    "cloze": "tell you",
+    "usage": "tell sb sth; tell sb to do sth",
+    "collocations": [
+      "tell the truth – die Wahrheit sagen",
+      "tell a story – eine Geschichte erzählen",
+      "tell the difference – den Unterschied erkennen",
+      "tell a lie – lügen"
+    ],
+    "note": "tell + Person direkt (tell me), say ohne Person oder mit to (say to me). Ohne Person nur in festen Wendungen: tell the truth, tell a joke."
+  },
+  {
+    "id": "verb-ask",
+    "english": "to ask",
+    "german": "fragen, bitten",
+    "pos": "verb",
+    "example": "Just ask if you need anything else.",
+    "exampleDe": "Frag einfach, wenn du noch etwas brauchst.",
+    "cloze": "ask",
+    "usage": "ask sb sth; ask sb to do sth; ask for sth",
+    "collocations": [
+      "ask a question – eine Frage stellen",
+      "ask for help – um Hilfe bitten",
+      "ask for directions – nach dem Weg fragen",
+      "ask sb out – jdn um ein Date bitten"
+    ]
+  },
+  {
+    "id": "verb-work",
+    "english": "to work",
+    "german": "arbeiten, funktionieren",
+    "pos": "verb",
+    "example": "The wifi isn't working again.",
+    "exampleDe": "Das WLAN funktioniert schon wieder nicht.",
+    "cloze": "working",
+    "usage": "work for/at/in; work on sth; it works",
+    "collocations": [
+      "work out – klappen, trainieren",
+      "work from home – von zu Hause arbeiten",
+      "work hard – hart arbeiten",
+      "it works – es funktioniert"
+    ]
+  },
+  {
+    "id": "verb-seem",
+    "english": "to seem",
+    "german": "scheinen",
+    "pos": "verb",
+    "example": "It seems like nobody knows what's going on.",
+    "exampleDe": "Es scheint, als wüsste niemand, was los ist.",
+    "cloze": "seems like",
+    "usage": "seem + Adjektiv; seem to do sth; it seems that ...",
+    "collocations": [
+      "seem fine – in Ordnung wirken",
+      "it seems that – es scheint, dass",
+      "seem to be – zu sein scheinen"
+    ]
+  },
+  {
+    "id": "verb-feel",
+    "english": "to feel",
+    "german": "(sich) fühlen, sich anfühlen",
+    "pos": "verb",
+    "example": "I don't feel like cooking tonight.",
+    "exampleDe": "Ich habe heute Abend keine Lust zu kochen.",
+    "cloze": "feel like",
+    "usage": "feel + Adjektiv; feel like + -ing",
+    "collocations": [
+      "feel like doing – Lust haben, etw. zu tun",
+      "feel better – sich besser fühlen",
+      "feel free to – du kannst gerne",
+      "feel sick – sich übel fühlen"
+    ]
+  },
+  {
+    "id": "verb-try",
+    "english": "to try",
+    "german": "versuchen, ausprobieren",
+    "pos": "verb",
+    "example": "Have you tried the pasta here? It's amazing.",
+    "exampleDe": "Hast du hier schon die Pasta probiert? Die ist fantastisch.",
+    "cloze": "tried",
+    "usage": "try to do sth (versuchen); try doing sth (ausprobieren)",
+    "collocations": [
+      "try your best – sein Bestes geben",
+      "try on – anprobieren",
+      "try out – ausprobieren",
+      "try again – es nochmal versuchen"
+    ]
+  },
+  {
+    "id": "verb-leave",
+    "english": "to leave",
+    "german": "(weg)gehen, abfahren, verlassen, (liegen) lassen",
+    "pos": "verb",
+    "example": "Our flight leaves at six, so we should get going.",
+    "exampleDe": "Unser Flug geht um sechs, wir sollten also langsam los.",
+    "cloze": "leaves",
+    "usage": "leave + Ort; leave sth somewhere",
+    "collocations": [
+      "leave a message – eine Nachricht hinterlassen",
+      "leave early – früher gehen",
+      "leave sth behind – etwas zurücklassen",
+      "leave alone – in Ruhe lassen"
+    ],
+    "note": "Unregelmäßig: left – left."
+  },
+  {
+    "id": "verb-call",
+    "english": "to call",
+    "german": "anrufen, nennen, rufen",
+    "pos": "verb",
+    "example": "I'll call you as soon as I land.",
+    "exampleDe": "Ich rufe dich an, sobald ich gelandet bin.",
+    "cloze": "call you",
+    "usage": "call sb; call sb/sth + Name",
+    "collocations": [
+      "call back – zurückrufen",
+      "call a taxi – ein Taxi rufen",
+      "call in sick – sich krankmelden",
+      "be called – heißen"
+    ],
+    "note": "Auch sehr üblich: give sb a call (jdn anrufen). UK auch: ring sb."
+  },
+  {
+    "id": "verb-need",
+    "english": "to need",
+    "german": "brauchen, müssen",
+    "pos": "verb",
+    "example": "You don't need to bring anything, just yourself.",
+    "exampleDe": "Du musst nichts mitbringen, nur dich selbst.",
+    "cloze": "don't need to",
+    "usage": "need sth; need to do sth",
+    "collocations": [
+      "need help – Hilfe brauchen",
+      "need to know – wissen müssen",
+      "no need – nicht nötig"
+    ],
+    "note": "don't need to = nicht müssen, mustn't = nicht dürfen."
+  },
+  {
+    "id": "verb-mean",
+    "english": "to mean",
+    "german": "bedeuten, meinen",
+    "pos": "verb",
+    "example": "What do you mean by that?",
+    "exampleDe": "Was meinst du damit?",
+    "cloze": "mean",
+    "usage": "mean sth; mean to do sth; mean + -ing",
+    "collocations": [
+      "I mean – ich meine",
+      "mean it – es ernst meinen",
+      "didn't mean to – wollte nicht"
+    ],
+    "note": "Unregelmäßig: meant /ment/ – meant."
+  },
+  {
+    "id": "verb-keep",
+    "english": "to keep",
+    "german": "behalten, halten, bleiben",
+    "pos": "verb",
+    "example": "Keep the change, thanks for your help.",
+    "exampleDe": "Behalten Sie das Wechselgeld, danke für Ihre Hilfe.",
+    "cloze": "Keep",
+    "usage": "keep sth; keep + Adjektiv; keep doing sth",
+    "collocations": [
+      "keep in touch – in Kontakt bleiben",
+      "keep calm – ruhig bleiben",
+      "keep a secret – ein Geheimnis bewahren",
+      "keep going – weitermachen"
+    ],
+    "note": "Unregelmäßig: kept – kept."
+  },
+  {
+    "id": "verb-let",
+    "english": "to let",
+    "german": "lassen, erlauben",
+    "pos": "verb",
+    "example": "Let me know if you need anything.",
+    "exampleDe": "Sag mir Bescheid, wenn du etwas brauchst.",
+    "cloze": "Let me know",
+    "usage": "let sb do sth (ohne to)",
+    "collocations": [
+      "let me know – gib mir Bescheid",
+      "let go – loslassen",
+      "let's go – lass uns gehen"
+    ],
+    "note": "let + Person + Verb ohne to. Unregelmäßig: let – let."
+  },
+  {
+    "id": "verb-begin",
+    "english": "to begin",
+    "german": "anfangen, beginnen",
+    "pos": "verb",
+    "example": "The movie begins at eight, so don't be late.",
+    "exampleDe": "Der Film beginnt um acht, also komm nicht zu spät.",
+    "cloze": "begins",
+    "usage": "begin + to do/doing sth",
+    "collocations": [
+      "begin with – anfangen mit",
+      "to begin with – zunächst",
+      "begin to understand – anfangen zu verstehen"
+    ],
+    "note": "Im Gespräch sagt man meist start. Unregelmäßig: began – begun."
+  },
+  {
+    "id": "verb-help",
+    "english": "to help",
+    "german": "helfen",
+    "pos": "verb",
+    "example": "Could you help me carry this upstairs?",
+    "exampleDe": "Könntest du mir helfen, das nach oben zu tragen?",
+    "cloze": "help me carry",
+    "usage": "help sb (to) do sth; help with sth",
+    "collocations": [
+      "help yourself – bedien dich",
+      "can't help doing – nicht anders können als",
+      "help out – aushelfen"
+    ],
+    "note": "Nach help kann to wegfallen: help me carry."
+  },
+  {
+    "id": "verb-talk",
+    "english": "to talk",
+    "german": "reden, sprechen",
+    "pos": "verb",
+    "example": "We need to talk about last night.",
+    "exampleDe": "Wir müssen über gestern Abend reden.",
+    "cloze": "talk about",
+    "usage": "talk to/with sb; talk about sth",
+    "collocations": [
+      "talk to sb – mit jemandem reden",
+      "talk about – reden über",
+      "small talk – Smalltalk",
+      "talk it over – besprechen"
+    ],
+    "note": "talk = sich unterhalten, speak = eher formell/Sprachen."
+  },
+  {
+    "id": "verb-turn",
+    "english": "to turn",
+    "german": "drehen, abbiegen, werden",
+    "pos": "verb",
+    "example": "Turn left at the traffic lights.",
+    "exampleDe": "Biegen Sie an der Ampel links ab.",
+    "cloze": "Turn left",
+    "usage": "turn + Richtung; turn + Adjektiv (werden)",
+    "collocations": [
+      "turn left – links abbiegen",
+      "turn around – sich umdrehen",
+      "turn out – sich herausstellen",
+      "turn into – werden zu"
+    ]
+  },
+  {
+    "id": "verb-start",
+    "english": "to start",
+    "german": "anfangen, starten",
+    "pos": "verb",
+    "example": "When does the meeting start?",
+    "exampleDe": "Wann fängt das Meeting an?",
+    "cloze": "start",
+    "usage": "start + to do/doing sth",
+    "collocations": [
+      "start a business – ein Unternehmen gründen",
+      "start the car – das Auto starten",
+      "start over – von vorn anfangen"
+    ]
+  },
+  {
+    "id": "verb-show",
+    "english": "to show",
+    "german": "zeigen",
+    "pos": "verb",
+    "example": "Can you show me how this works?",
+    "exampleDe": "Kannst du mir zeigen, wie das funktioniert?",
+    "cloze": "show me",
+    "usage": "show sb sth; show sth to sb",
+    "collocations": [
+      "show up – auftauchen",
+      "show around – herumführen",
+      "show off – angeben"
+    ],
+    "note": "Unregelmäßig: showed – shown."
+  },
+  {
+    "id": "verb-hear",
+    "english": "to hear",
+    "german": "hören",
+    "pos": "verb",
+    "example": "Sorry, I didn't hear what you said.",
+    "exampleDe": "Entschuldige, ich habe nicht gehört, was du gesagt hast.",
+    "cloze": "didn't hear",
+    "usage": "hear sth; hear sb do sth; hear about/of sth",
+    "collocations": [
+      "hear from – von jemandem hören",
+      "hear about – hören von",
+      "I can't hear you – ich kann dich nicht hören"
+    ],
+    "note": "hear = Geräusche wahrnehmen, listen = aufmerksam zuhören."
+  },
+  {
+    "id": "verb-play",
+    "english": "to play",
+    "german": "spielen",
+    "pos": "verb",
+    "example": "The kids are playing outside in the garden.",
+    "exampleDe": "Die Kinder spielen draußen im Garten.",
+    "cloze": "playing",
+    "usage": "play + Spiel/Sport; play + Instrument (the)",
+    "collocations": [
+      "play football – Fußball spielen",
+      "play the guitar – Gitarre spielen",
+      "play a role – eine Rolle spielen",
+      "play music – Musik abspielen"
+    ]
+  },
+  {
+    "id": "verb-run",
+    "english": "to run",
+    "german": "laufen, rennen, leiten",
+    "pos": "verb",
+    "example": "I run three times a week before work.",
+    "exampleDe": "Ich gehe dreimal die Woche vor der Arbeit joggen.",
+    "cloze": "run",
+    "usage": "run + Ort; run a business",
+    "collocations": [
+      "run out of – ausgehen, nicht mehr haben",
+      "run a business – ein Geschäft führen",
+      "run late – sich verspäten",
+      "go for a run – joggen gehen"
+    ],
+    "note": "Unregelmäßig: ran – run."
+  },
+  {
+    "id": "verb-move",
+    "english": "to move",
+    "german": "bewegen, umziehen",
+    "pos": "verb",
+    "example": "They moved to Berlin two years ago.",
+    "exampleDe": "Sie sind vor zwei Jahren nach Berlin gezogen.",
+    "cloze": "moved",
+    "usage": "move to + Ort; move sth",
+    "collocations": [
+      "move house – umziehen",
+      "move on – weitermachen",
+      "move out – ausziehen",
+      "move in – einziehen"
+    ]
+  },
+  {
+    "id": "verb-like",
+    "english": "to like",
+    "german": "mögen, gernhaben",
+    "pos": "verb",
+    "example": "I really like your jacket. Where did you get it?",
+    "exampleDe": "Ich mag deine Jacke wirklich. Wo hast du sie her?",
+    "cloze": "like",
+    "usage": "like sth; like doing sth; would like to",
+    "collocations": [
+      "would like – möchte",
+      "like doing – etwas gern tun",
+      "feel like – Lust haben"
+    ],
+    "note": "would like = möchte (höflich)."
+  },
+  {
+    "id": "verb-live",
+    "english": "to live",
+    "german": "leben, wohnen",
+    "pos": "verb",
+    "example": "Where do you live now?",
+    "exampleDe": "Wo wohnst du jetzt?",
+    "cloze": "live",
+    "usage": "live in + Ort; live on sth",
+    "collocations": [
+      "live in – wohnen in",
+      "live alone – allein leben",
+      "live on – leben von",
+      "live together – zusammenleben"
+    ],
+    "note": "Aussprache Verb: /lɪv/; Adjektiv live: /laɪv/."
+  },
+  {
+    "id": "verb-believe",
+    "english": "to believe",
+    "german": "glauben",
+    "pos": "verb",
+    "example": "I can't believe it's already October.",
+    "exampleDe": "Ich kann nicht glauben, dass es schon Oktober ist.",
+    "cloze": "believe",
+    "usage": "believe sth; believe in sth/sb",
+    "collocations": [
+      "believe in – glauben an",
+      "can't believe – nicht fassen können",
+      "believe me – glaub mir"
+    ],
+    "note": "believe in = an etwas glauben; believe sb = jemandem glauben."
+  },
+  {
+    "id": "verb-bring",
+    "english": "to bring",
+    "german": "mitbringen, bringen",
+    "pos": "verb",
+    "example": "Don't forget to bring your passport tomorrow.",
+    "exampleDe": "Vergiss nicht, morgen deinen Reisepass mitzubringen.",
+    "cloze": "bring",
+    "usage": "bring sth (to sb); bring sb sth",
+    "collocations": [
+      "bring up – ansprechen, erziehen",
+      "bring back – zurückbringen",
+      "bring along – mitbringen"
+    ],
+    "note": "bring = zum Sprecher hin, take = vom Sprecher weg. Unregelmäßig: brought."
+  },
+  {
+    "id": "verb-happen",
+    "english": "to happen",
+    "german": "passieren, geschehen",
+    "pos": "verb",
+    "example": "What happened to your phone? The screen is cracked.",
+    "exampleDe": "Was ist mit deinem Handy passiert? Das Display ist kaputt.",
+    "cloze": "happened",
+    "usage": "happen to sb/sth; it happens",
+    "collocations": [
+      "what happened – was ist passiert",
+      "happen to do sth – etw. zufällig tun",
+      "it happens – so was kommt vor"
+    ]
+  },
+  {
+    "id": "verb-write",
+    "english": "to write",
+    "german": "schreiben",
+    "pos": "verb",
+    "example": "She wrote me a really sweet message on my birthday.",
+    "exampleDe": "Sie hat mir zum Geburtstag eine total liebe Nachricht geschrieben.",
+    "cloze": "wrote",
+    "usage": "write sth (to sb)",
+    "collocations": [
+      "write an email – eine E-Mail schreiben",
+      "write down – aufschreiben",
+      "write back – zurückschreiben"
+    ],
+    "note": "Unregelmäßig: wrote – written."
+  },
+  {
+    "id": "verb-sit",
+    "english": "to sit",
+    "german": "sitzen, sich setzen",
+    "pos": "verb",
+    "example": "Please sit down, I'll be right with you.",
+    "exampleDe": "Bitte setzen Sie sich, ich bin gleich bei Ihnen.",
+    "cloze": "sit down",
+    "usage": "sit + Ort; sit down",
+    "collocations": [
+      "sit down – sich hinsetzen",
+      "sit back – sich zurücklehnen",
+      "sit next to – sitzen neben"
+    ],
+    "note": "Unregelmäßig: sat – sat."
+  },
+  {
+    "id": "verb-stand",
+    "english": "to stand",
+    "german": "stehen, aufstehen, ertragen",
+    "pos": "verb",
+    "example": "I can't stand waiting in long lines.",
+    "exampleDe": "Ich kann es nicht ausstehen, in langen Schlangen zu warten.",
+    "cloze": "can't stand",
+    "usage": "stand + Ort; can't stand sth/doing sth",
+    "collocations": [
+      "stand up – aufstehen",
+      "stand in line – Schlange stehen",
+      "can't stand – nicht ausstehen können",
+      "stand for – stehen für"
+    ],
+    "note": "Unregelmäßig: stood – stood."
+  },
+  {
+    "id": "verb-lose",
+    "english": "to lose",
+    "german": "verlieren",
+    "pos": "verb",
+    "example": "I lost my wallet on the train yesterday.",
+    "exampleDe": "Ich habe gestern meine Geldbörse im Zug verloren.",
+    "cloze": "lost",
+    "usage": "lose sth",
+    "collocations": [
+      "lose weight – abnehmen",
+      "lose track of – aus den Augen verlieren",
+      "lose your way – sich verirren",
+      "lose touch – den Kontakt verlieren"
+    ],
+    "note": "Nicht verwechseln: lose (verlieren) und loose (locker)."
+  },
+  {
+    "id": "verb-pay",
+    "english": "to pay",
+    "german": "bezahlen",
+    "pos": "verb",
+    "example": "Can I pay by card, or is it cash only?",
+    "exampleDe": "Kann ich mit Karte zahlen oder nur bar?",
+    "cloze": "pay by card",
+    "usage": "pay (sb) (for sth); pay sth to sb",
+    "collocations": [
+      "pay cash – bar bezahlen",
+      "pay attention – aufpassen",
+      "pay a bill – Rechnung bezahlen",
+      "pay back – zurückzahlen"
+    ],
+    "note": "Unregelmäßig: paid – paid. pay for sth, aber pay the bill."
+  },
+  {
+    "id": "verb-meet",
+    "english": "to meet",
+    "german": "treffen, kennenlernen",
+    "pos": "verb",
+    "example": "Nice to meet you! I've heard a lot about you.",
+    "exampleDe": "Schön, dich kennenzulernen! Ich habe schon viel von dir gehört.",
+    "cloze": "meet you",
+    "usage": "meet sb; meet up",
+    "collocations": [
+      "meet up – sich treffen",
+      "meet a deadline – eine Frist einhalten",
+      "meet someone – jemanden kennenlernen"
+    ],
+    "note": "Unregelmäßig: met – met."
+  },
+  {
+    "id": "verb-borrow",
+    "english": "to borrow",
+    "german": "ausleihen, sich leihen",
+    "pos": "verb",
+    "example": "Can I borrow your charger for a minute?",
+    "exampleDe": "Kann ich mir kurz dein Ladekabel ausleihen?",
+    "cloze": "borrow",
+    "usage": "borrow sth from sb",
+    "collocations": [
+      "borrow money – sich Geld leihen",
+      "borrow a book – ein Buch ausleihen"
+    ],
+    "note": "borrow = sich leihen, lend = verleihen."
+  },
+  {
+    "id": "verb-cancel",
+    "english": "to cancel",
+    "german": "absagen, stornieren",
+    "pos": "verb",
+    "example": "I had to cancel my appointment because I was sick.",
+    "exampleDe": "Ich musste meinen Termin absagen, weil ich krank war.",
+    "cloze": "cancel",
+    "usage": "cancel sth",
+    "collocations": [
+      "cancel a flight – einen Flug stornieren",
+      "cancel a reservation – eine Reservierung stornieren",
+      "be cancelled – ausfallen"
+    ],
+    "note": "US meist canceled, UK cancelled."
+  },
+  {
+    "id": "verb-book",
+    "english": "to book",
+    "german": "buchen, reservieren",
+    "pos": "verb",
+    "example": "We booked a table for four at eight.",
+    "exampleDe": "Wir haben um acht einen Tisch für vier reserviert.",
+    "cloze": "booked a table",
+    "usage": "book sth (for sb)",
+    "collocations": [
+      "book a room – ein Zimmer buchen",
+      "book a flight – einen Flug buchen",
+      "fully booked – ausgebucht"
+    ],
+    "note": "Als Nomen: Buch."
+  },
+  {
+    "id": "verb-rent",
+    "english": "to rent",
+    "german": "mieten, vermieten",
+    "pos": "verb",
+    "example": "We rented a car for the whole week.",
+    "exampleDe": "Wir haben für die ganze Woche ein Auto gemietet.",
+    "cloze": "rented",
+    "usage": "rent sth (from sb); rent sth out",
+    "collocations": [
+      "rent a flat – eine Wohnung mieten",
+      "rent out – vermieten",
+      "for rent – zu vermieten"
+    ],
+    "note": "UK auch: hire a car; rent ist aber in beiden Varianten üblich."
+  },
+  {
+    "id": "verb-recommend",
+    "english": "to recommend",
+    "german": "empfehlen",
+    "pos": "verb",
+    "example": "Can you recommend a good restaurant around here?",
+    "exampleDe": "Kannst du ein gutes Restaurant hier in der Nähe empfehlen?",
+    "cloze": "recommend",
+    "usage": "recommend sth (to sb); recommend doing sth",
+    "collocations": [
+      "highly recommend – sehr empfehlen",
+      "recommend a book – ein Buch empfehlen"
+    ],
+    "note": "Üblich: recommend doing sth oder recommend that sb do sth. 'recommend sb to do' gilt als ungeschickt."
+  },
+  {
+    "id": "verb-improve",
+    "english": "to improve",
+    "german": "verbessern, besser werden",
+    "pos": "verb",
+    "example": "My English has improved a lot since I moved here.",
+    "exampleDe": "Mein Englisch ist viel besser geworden, seit ich hierhergezogen bin.",
+    "cloze": "has improved",
+    "usage": "improve sth; sth improves",
+    "collocations": [
+      "improve your skills – seine Fähigkeiten verbessern",
+      "improve a lot – sich stark verbessern"
+    ]
+  },
+  {
+    "id": "verb-afford",
+    "english": "to afford",
+    "german": "sich leisten",
+    "pos": "verb",
+    "example": "We can't afford to eat out every weekend.",
+    "exampleDe": "Wir können es uns nicht leisten, jedes Wochenende auswärts zu essen.",
+    "cloze": "can't afford",
+    "usage": "can/can't afford sth / to do sth",
+    "collocations": [
+      "can afford – sich leisten können",
+      "afford a car – sich ein Auto leisten"
+    ],
+    "note": "Meist mit can/could."
+  },
+  {
+    "id": "verb-complain",
+    "english": "to complain",
+    "german": "sich beschweren",
+    "pos": "verb",
+    "example": "Nobody complained about the noise last night.",
+    "exampleDe": "Niemand hat sich gestern Nacht über den Lärm beschwert.",
+    "cloze": "complained",
+    "usage": "complain about sth; complain to sb",
+    "collocations": [
+      "complain about – sich beschweren über",
+      "complain to the manager – sich beim Chef beschweren"
+    ]
+  },
+  {
+    "id": "verb-apologize",
+    "english": "to apologize",
+    "german": "sich entschuldigen",
+    "pos": "verb",
+    "example": "I apologize for the confusion. It was my mistake.",
+    "exampleDe": "Ich entschuldige mich für die Verwirrung. Das war mein Fehler.",
+    "cloze": "apologize",
+    "usage": "apologize (to sb) for sth",
+    "collocations": [
+      "apologize for – sich entschuldigen für",
+      "apologize to sb – sich bei jdm entschuldigen"
+    ],
+    "note": "UK auch: apologise. Im Alltag oft nur: sorry."
+  },
+  {
+    "id": "verb-deal",
+    "english": "to deal",
+    "german": "umgehen (mit), sich kümmern (um), (Karten) geben",
+    "pos": "verb",
+    "example": "She knows how to deal with difficult customers.",
+    "exampleDe": "Sie weiß, wie man mit schwierigen Kunden umgeht.",
+    "cloze": "deal with",
+    "usage": "deal with sb/sth",
+    "collocations": [
+      "deal with – umgehen mit",
+      "deal with a problem – ein Problem angehen",
+      "deal the cards – die Karten geben"
+    ],
+    "note": "Unregelmäßig: dealt /delt/ – dealt."
+  },
+  {
+    "id": "verb-manage",
+    "english": "to manage",
+    "german": "schaffen, leiten",
+    "pos": "verb",
+    "example": "Did you manage to finish the report on time?",
+    "exampleDe": "Hast du es geschafft, den Bericht rechtzeitig fertigzustellen?",
+    "cloze": "manage to finish",
+    "usage": "manage to do sth; manage a team",
+    "collocations": [
+      "manage to – es schaffen",
+      "manage a team – ein Team leiten",
+      "I can manage – ich komme klar"
+    ]
+  },
+  {
+    "id": "verb-expect",
+    "english": "to expect",
+    "german": "erwarten, rechnen mit",
+    "pos": "verb",
+    "example": "I didn't expect so many people to show up.",
+    "exampleDe": "Ich hatte nicht erwartet, dass so viele Leute kommen.",
+    "cloze": "expect",
+    "usage": "expect sth; expect sb to do sth",
+    "collocations": [
+      "expect the worst – das Schlimmste erwarten",
+      "be expecting a baby – ein Baby erwarten",
+      "as expected – wie erwartet"
+    ],
+    "note": "expect ≠ warten: wait for."
+  },
+  {
+    "id": "verb-suggest",
+    "english": "to suggest",
+    "german": "vorschlagen",
+    "pos": "verb",
+    "example": "I suggest we meet earlier so we have more time.",
+    "exampleDe": "Ich schlage vor, dass wir uns früher treffen, damit wir mehr Zeit haben.",
+    "cloze": "suggest",
+    "usage": "suggest doing sth; suggest (that) sb do sth",
+    "collocations": [
+      "suggest an idea – eine Idee vorschlagen",
+      "suggest a time – eine Uhrzeit vorschlagen"
+    ],
+    "note": "Nicht: suggest sb to do sth."
+  },
+  {
+    "id": "verb-decide",
+    "english": "to decide",
+    "german": "entscheiden, beschließen",
+    "pos": "verb",
+    "example": "We still haven't decided where to go on holiday.",
+    "exampleDe": "Wir haben uns noch nicht entschieden, wohin wir in den Urlaub fahren.",
+    "cloze": "decided",
+    "usage": "decide to do sth; decide on sth",
+    "collocations": [
+      "decide on – sich entscheiden für",
+      "decide against – sich dagegen entscheiden",
+      "can't decide – sich nicht entscheiden können"
+    ]
+  },
+  {
+    "id": "verb-remember",
+    "english": "to remember",
+    "german": "sich erinnern, daran denken",
+    "pos": "verb",
+    "example": "Do you remember where we parked the car?",
+    "exampleDe": "Weißt du noch, wo wir das Auto geparkt haben?",
+    "cloze": "remember",
+    "usage": "remember doing sth (zurückdenken); remember to do sth (daran denken)",
+    "collocations": [
+      "remember to – daran denken zu",
+      "remember my name – sich an meinen Namen erinnern"
+    ],
+    "note": "remember to do = nicht vergessen, remember doing = Erinnerung an Vergangenes."
+  },
+  {
+    "id": "verb-forget",
+    "english": "to forget",
+    "german": "vergessen",
+    "pos": "verb",
+    "example": "Don't forget to lock the door when you leave.",
+    "exampleDe": "Vergiss nicht, die Tür abzuschließen, wenn du gehst.",
+    "cloze": "forget to",
+    "usage": "forget (to do) sth; forget about sth",
+    "collocations": [
+      "forget about it – vergiss es",
+      "forget to – vergessen zu",
+      "forget my password – mein Passwort vergessen"
+    ],
+    "note": "Unregelmäßig: forgot – forgotten."
+  },
+  {
+    "id": "verb-wonder",
+    "english": "to wonder",
+    "german": "sich fragen",
+    "pos": "verb",
+    "example": "I wonder if she's still angry with me.",
+    "exampleDe": "Ich frage mich, ob sie immer noch sauer auf mich ist.",
+    "cloze": "wonder if",
+    "usage": "wonder if/whether/why ...",
+    "collocations": [
+      "I wonder – ich frage mich",
+      "no wonder – kein Wunder",
+      "wonder why – sich fragen warum"
+    ],
+    "note": "Falscher Freund: I wonder = ich frage mich, nicht ich wundere mich (= I'm surprised)."
+  },
+  {
+    "id": "verb-mention",
+    "english": "to mention",
+    "german": "erwähnen",
+    "pos": "verb",
+    "example": "She never mentioned that she was moving abroad.",
+    "exampleDe": "Sie hat nie erwähnt, dass sie ins Ausland zieht.",
+    "cloze": "mentioned",
+    "usage": "mention sth (to sb)",
+    "collocations": [
+      "don't mention it – gern geschehen",
+      "mention a name – einen Namen erwähnen"
+    ],
+    "note": "Nicht: mention about."
+  },
+  {
+    "id": "verb-explain",
+    "english": "to explain",
+    "german": "erklären",
+    "pos": "verb",
+    "example": "Could you explain how the app works?",
+    "exampleDe": "Könntest du erklären, wie die App funktioniert?",
+    "cloze": "explain",
+    "usage": "explain sth (to sb)",
+    "collocations": [
+      "explain why – erklären warum",
+      "explain yourself – sich erklären"
+    ],
+    "note": "Richtig: explain it to me (nicht: explain me)."
+  },
+  {
+    "id": "verb-agree",
+    "english": "to agree",
+    "german": "zustimmen, übereinstimmen",
+    "pos": "verb",
+    "example": "I totally agree with you on that one.",
+    "exampleDe": "Da stimme ich dir völlig zu.",
+    "cloze": "agree with",
+    "usage": "agree with sb; agree to do sth; agree on sth",
+    "collocations": [
+      "agree with – zustimmen",
+      "agree on – sich einigen auf",
+      "I couldn't agree more – da stimme ich voll zu"
+    ],
+    "note": "Kein 'am agree': I agree."
+  },
+  {
+    "id": "verb-avoid",
+    "english": "to avoid",
+    "german": "vermeiden, meiden",
+    "pos": "verb",
+    "example": "I try to avoid driving in the city centre.",
+    "exampleDe": "Ich versuche zu vermeiden, in der Innenstadt Auto zu fahren.",
+    "cloze": "avoid driving",
+    "usage": "avoid + -ing",
+    "collocations": [
+      "avoid traffic – Verkehr meiden",
+      "avoid the question – der Frage ausweichen",
+      "avoid problems – Probleme vermeiden"
+    ],
+    "note": "Folgt ein Verb, dann mit -ing: avoid driving (nicht: avoid to drive)."
+  },
+  {
+    "id": "verb-buy",
+    "english": "to buy",
+    "german": "kaufen",
+    "pos": "verb",
+    "example": "Where did you buy those shoes? They look great.",
+    "exampleDe": "Wo hast du die Schuhe gekauft? Sie sehen toll aus.",
+    "cloze": "buy",
+    "usage": "buy sth (for sb); buy sb sth",
+    "collocations": [
+      "buy online – online kaufen",
+      "buy a ticket – ein Ticket kaufen",
+      "buy sb a drink – jdm einen Drink ausgeben"
+    ],
+    "note": "Unregelmäßig: bought – bought."
+  },
+  {
+    "id": "verb-sell",
+    "english": "to sell",
+    "german": "verkaufen",
+    "pos": "verb",
+    "example": "They're selling their house and moving to the coast.",
+    "exampleDe": "Sie verkaufen ihr Haus und ziehen an die Küste.",
+    "cloze": "selling",
+    "usage": "sell sth (to sb) (for + Preis)",
+    "collocations": [
+      "sell out – ausverkauft sein",
+      "for sale – zu verkaufen",
+      "sell online – online verkaufen"
+    ],
+    "note": "Unregelmäßig: sold – sold."
+  },
+  {
+    "id": "verb-eat",
+    "english": "to eat",
+    "german": "essen",
+    "pos": "verb",
+    "example": "Have you eaten yet, or should we order something?",
+    "exampleDe": "Hast du schon gegessen, oder sollen wir etwas bestellen?",
+    "cloze": "eaten",
+    "usage": "eat sth; eat out",
+    "collocations": [
+      "eat out – auswärts essen",
+      "eat breakfast – frühstücken",
+      "eat well – sich gut ernähren"
+    ],
+    "note": "Unregelmäßig: ate – eaten."
+  },
+  {
+    "id": "verb-drink",
+    "english": "to drink",
+    "german": "trinken",
+    "pos": "verb",
+    "example": "Would you like something to drink?",
+    "exampleDe": "Möchten Sie etwas zu trinken?",
+    "cloze": "drink",
+    "usage": "drink sth; have a drink",
+    "collocations": [
+      "have a drink – etwas trinken gehen",
+      "drink water – Wasser trinken",
+      "drink and drive – betrunken Auto fahren"
+    ],
+    "note": "Unregelmäßig: drank – drunk."
+  },
+  {
+    "id": "verb-sleep",
+    "english": "to sleep",
+    "german": "schlafen",
+    "pos": "verb",
+    "example": "I barely slept last night because of the noise.",
+    "exampleDe": "Ich habe letzte Nacht wegen des Lärms kaum geschlafen.",
+    "cloze": "slept",
+    "usage": "sleep + Ort; sleep well",
+    "collocations": [
+      "sleep well – gut schlafen",
+      "sleep in – ausschlafen",
+      "go to sleep – einschlafen",
+      "sleep over – übernachten"
+    ],
+    "note": "Unregelmäßig: slept – slept."
+  },
+  {
+    "id": "verb-wait",
+    "english": "to wait",
+    "german": "warten",
+    "pos": "verb",
+    "example": "Wait here, I'll be back in a minute.",
+    "exampleDe": "Warte hier, ich bin gleich wieder da.",
+    "cloze": "Wait",
+    "usage": "wait for sb/sth; wait to do sth",
+    "collocations": [
+      "wait for – warten auf",
+      "wait a minute – einen Moment",
+      "can't wait – kaum erwarten können",
+      "wait in line – anstehen"
+    ],
+    "note": "wait for + Objekt; ohne for: Just wait!"
+  },
+  {
+    "id": "verb-stay",
+    "english": "to stay",
+    "german": "bleiben, übernachten",
+    "pos": "verb",
+    "example": "We're staying at a small hotel near the station.",
+    "exampleDe": "Wir wohnen in einem kleinen Hotel in Bahnhofsnähe.",
+    "cloze": "staying at",
+    "usage": "stay + Ort/Adjektiv",
+    "collocations": [
+      "stay in touch – in Kontakt bleiben",
+      "stay overnight – übernachten",
+      "stay calm – ruhig bleiben",
+      "stay at home – zu Hause bleiben"
+    ]
+  },
+  {
+    "id": "verb-learn",
+    "english": "to learn",
+    "german": "lernen, erfahren",
+    "pos": "verb",
+    "example": "I'd love to learn how to cook properly.",
+    "exampleDe": "Ich würde gern richtig kochen lernen.",
+    "cloze": "learn how to cook",
+    "usage": "learn sth; learn to do sth",
+    "collocations": [
+      "learn a language – eine Sprache lernen",
+      "learn by heart – auswendig lernen",
+      "learn from – lernen aus"
+    ]
+  },
+  {
+    "id": "verb-teach",
+    "english": "to teach",
+    "german": "unterrichten, beibringen",
+    "pos": "verb",
+    "example": "My dad taught me how to ride a bike.",
+    "exampleDe": "Mein Vater hat mir das Radfahren beigebracht.",
+    "cloze": "taught me",
+    "usage": "teach sb (sth/how to do sth)",
+    "collocations": [
+      "teach English – Englisch unterrichten",
+      "teach yourself – sich selbst beibringen"
+    ],
+    "note": "Unregelmäßig: taught – taught."
+  },
+  {
+    "id": "verb-read",
+    "english": "to read",
+    "german": "lesen",
+    "pos": "verb",
+    "example": "Have you read the email I sent this morning?",
+    "exampleDe": "Hast du die E-Mail gelesen, die ich heute Morgen geschickt habe?",
+    "cloze": "read",
+    "usage": "read sth; read about sth",
+    "collocations": [
+      "read aloud – laut vorlesen",
+      "read the news – Nachrichten lesen"
+    ],
+    "note": "Vergangenheit: read /red/ – read /red/."
+  },
+  {
+    "id": "verb-speak",
+    "english": "to speak",
+    "german": "sprechen",
+    "pos": "verb",
+    "example": "Do you speak English or German at work?",
+    "exampleDe": "Sprichst du bei der Arbeit Englisch oder Deutsch?",
+    "cloze": "speak",
+    "usage": "speak + Sprache; speak to sb",
+    "collocations": [
+      "speak English – Englisch sprechen",
+      "speak up – lauter sprechen",
+      "speak to sb – mit jdm sprechen",
+      "speaking of – apropos, wo wir gerade von ... reden"
+    ],
+    "note": "Unregelmäßig: spoke – spoken."
+  },
+  {
+    "id": "verb-listen",
+    "english": "to listen",
+    "german": "zuhören",
+    "pos": "verb",
+    "example": "Listen to this song, it's so catchy!",
+    "exampleDe": "Hör dir diesen Song an, er ist so eingängig!",
+    "cloze": "Listen to",
+    "usage": "listen to sb/sth",
+    "collocations": [
+      "listen to music – Musik hören",
+      "listen carefully – genau zuhören",
+      "listen up – alle mal herhören"
+    ],
+    "note": "Immer listen to: nicht 'listen music'."
+  },
+  {
+    "id": "verb-watch",
+    "english": "to watch",
+    "german": "anschauen, aufpassen",
+    "pos": "verb",
+    "example": "We watched a documentary about volcanoes last night.",
+    "exampleDe": "Wir haben gestern Abend eine Dokumentation über Vulkane geschaut.",
+    "cloze": "watched",
+    "usage": "watch TV/films; watch out",
+    "collocations": [
+      "watch TV – fernsehen",
+      "watch a movie – einen Film schauen",
+      "watch out – aufpassen",
+      "watch your step – pass auf, wo du hintrittst"
+    ]
+  },
+  {
+    "id": "verb-open",
+    "english": "to open",
+    "german": "öffnen, aufmachen",
+    "pos": "verb",
+    "example": "What time does the pharmacy open on Sundays?",
+    "exampleDe": "Wann macht die Apotheke sonntags auf?",
+    "cloze": "open",
+    "usage": "open sth; sth opens",
+    "collocations": [
+      "open a window – ein Fenster öffnen",
+      "open an account – ein Konto eröffnen",
+      "open at nine – um neun öffnen"
+    ]
+  },
+  {
+    "id": "verb-close",
+    "english": "to close",
+    "german": "schließen, zumachen",
+    "pos": "verb",
+    "example": "Could you close the window? It's freezing in here.",
+    "exampleDe": "Könntest du das Fenster schließen? Es ist eiskalt hier.",
+    "cloze": "close",
+    "usage": "close sth; sth closes",
+    "collocations": [
+      "close the door – die Tür schließen",
+      "close at six – um sechs schließen"
+    ],
+    "note": "Aussprache Verb /kləʊz/, Adjektiv close /kləʊs/ (nah)."
+  },
+  {
+    "id": "verb-build",
+    "english": "to build",
+    "german": "bauen",
+    "pos": "verb",
+    "example": "They're building a new shopping centre across the street.",
+    "exampleDe": "Sie bauen gegenüber ein neues Einkaufszentrum.",
+    "cloze": "building",
+    "usage": "build sth",
+    "collocations": [
+      "build a house – ein Haus bauen",
+      "build trust – Vertrauen aufbauen",
+      "build a career – eine Karriere aufbauen"
+    ],
+    "note": "Unregelmäßig: built – built."
+  },
+  {
+    "id": "verb-spend",
+    "english": "to spend",
+    "german": "ausgeben, verbringen",
+    "pos": "verb",
+    "example": "How much did you spend on the trip?",
+    "exampleDe": "Wie viel hast du für die Reise ausgegeben?",
+    "cloze": "spend",
+    "usage": "spend money/time on sth; spend time doing sth",
+    "collocations": [
+      "spend money – Geld ausgeben",
+      "spend time – Zeit verbringen",
+      "spend the night – übernachten"
+    ],
+    "note": "Unregelmäßig: spent – spent."
+  },
+  {
+    "id": "verb-cost",
+    "english": "to cost",
+    "german": "kosten",
+    "pos": "verb",
+    "example": "How much does a ticket to the airport cost?",
+    "exampleDe": "Wie viel kostet ein Ticket zum Flughafen?",
+    "cloze": "cost",
+    "usage": "cost + Betrag; cost sb sth",
+    "collocations": [
+      "cost a fortune – ein Vermögen kosten",
+      "cost money – Geld kosten",
+      "at all costs – um jeden Preis"
+    ],
+    "note": "Unregelmäßig: cost – cost."
+  },
+  {
+    "id": "verb-change",
+    "english": "to change",
+    "german": "ändern, wechseln, umsteigen",
+    "pos": "verb",
+    "example": "You have to change trains at Munich.",
+    "exampleDe": "Sie müssen in München umsteigen.",
+    "cloze": "change trains",
+    "usage": "change sth; change into/from",
+    "collocations": [
+      "change your mind – es sich anders überlegen",
+      "change trains – umsteigen",
+      "change clothes – sich umziehen",
+      "change money – Geld wechseln"
+    ]
+  },
+  {
+    "id": "verb-send",
+    "english": "to send",
+    "german": "schicken, senden",
+    "pos": "verb",
+    "example": "Could you send me the details by email?",
+    "exampleDe": "Könntest du mir die Einzelheiten per E-Mail schicken?",
+    "cloze": "send me",
+    "usage": "send sb sth; send sth to sb",
+    "collocations": [
+      "send an email – eine E-Mail senden",
+      "send a message – eine Nachricht schicken",
+      "send back – zurückschicken"
+    ],
+    "note": "Unregelmäßig: sent – sent."
+  },
+  {
+    "id": "verb-receive",
+    "english": "to receive",
+    "german": "erhalten, bekommen",
+    "pos": "verb",
+    "example": "Did you receive my message from yesterday?",
+    "exampleDe": "Hast du meine Nachricht von gestern erhalten?",
+    "cloze": "receive",
+    "usage": "receive sth (from sb)",
+    "collocations": [
+      "receive an email – eine E-Mail erhalten",
+      "receive a call – einen Anruf erhalten"
+    ],
+    "note": "receive ist eher formell; im Alltag sagt man meist get: Did you get my message?"
+  },
+  {
+    "id": "verb-travel",
+    "english": "to travel",
+    "german": "reisen",
+    "pos": "verb",
+    "example": "She travels a lot for work, mostly in Asia.",
+    "exampleDe": "Sie ist beruflich viel unterwegs, meistens in Asien.",
+    "cloze": "travels",
+    "usage": "travel to/by/around",
+    "collocations": [
+      "travel abroad – ins Ausland reisen",
+      "travel light – mit leichtem Gepäck reisen",
+      "travel by train – mit dem Zug reisen"
+    ],
+    "note": "UK: travelled, US: traveled."
+  },
+  {
+    "id": "verb-visit",
+    "english": "to visit",
+    "german": "besuchen",
+    "pos": "verb",
+    "example": "We're visiting my parents this weekend.",
+    "exampleDe": "Wir besuchen dieses Wochenende meine Eltern.",
+    "cloze": "visiting",
+    "usage": "visit sb/sth",
+    "collocations": [
+      "visit a friend – einen Freund besuchen",
+      "visit a website – eine Webseite besuchen"
+    ],
+    "note": "Kein 'to': I visit my aunt."
+  },
+  {
+    "id": "verb-choose",
+    "english": "to choose",
+    "german": "wählen, aussuchen",
+    "pos": "verb",
+    "example": "It's hard to choose between so many options.",
+    "exampleDe": "Es ist schwer, bei so vielen Optionen zu wählen.",
+    "cloze": "choose",
+    "usage": "choose sth; choose between ...",
+    "collocations": [
+      "choose between – wählen zwischen",
+      "choose carefully – sorgfältig wählen",
+      "choose to do sth – sich entscheiden"
+    ],
+    "note": "Unregelmäßig: chose – chosen."
+  },
+  {
+    "id": "verb-offer",
+    "english": "to offer",
+    "german": "anbieten",
+    "pos": "verb",
+    "example": "They offered me a job right after the interview.",
+    "exampleDe": "Sie haben mir direkt nach dem Vorstellungsgespräch einen Job angeboten.",
+    "cloze": "offered me",
+    "usage": "offer sb sth; offer to do sth",
+    "collocations": [
+      "offer help – Hilfe anbieten",
+      "offer a discount – Rabatt anbieten",
+      "job offer – Jobangebot"
+    ]
+  },
+  {
+    "id": "verb-accept",
+    "english": "to accept",
+    "german": "akzeptieren, annehmen",
+    "pos": "verb",
+    "example": "Do you accept credit cards here?",
+    "exampleDe": "Akzeptieren Sie hier Kreditkarten?",
+    "cloze": "accept",
+    "usage": "accept sth",
+    "collocations": [
+      "accept an offer – ein Angebot annehmen",
+      "accept an invitation – eine Einladung annehmen",
+      "accept responsibility – Verantwortung übernehmen"
+    ]
+  },
+  {
+    "id": "verb-refuse",
+    "english": "to refuse",
+    "german": "ablehnen, sich weigern",
+    "pos": "verb",
+    "example": "He refused to admit that he was wrong.",
+    "exampleDe": "Er weigerte sich zuzugeben, dass er unrecht hatte.",
+    "cloze": "refused to",
+    "usage": "refuse to do sth; refuse sth",
+    "collocations": [
+      "refuse to – sich weigern",
+      "refuse an offer – ein Angebot ablehnen"
+    ]
+  },
+  {
+    "id": "verb-invite",
+    "english": "to invite",
+    "german": "einladen",
+    "pos": "verb",
+    "example": "They invited us to their wedding in June.",
+    "exampleDe": "Sie haben uns zu ihrer Hochzeit im Juni eingeladen.",
+    "cloze": "invited us",
+    "usage": "invite sb (to sth)",
+    "collocations": [
+      "invite sb over – jdn zu sich einladen",
+      "invite sb for dinner – zum Essen einladen"
+    ]
+  },
+  {
+    "id": "verb-join",
+    "english": "to join",
+    "german": "beitreten, sich anschließen",
+    "pos": "verb",
+    "example": "Would you like to join us for lunch?",
+    "exampleDe": "Willst du mit uns zum Mittagessen kommen?",
+    "cloze": "join us",
+    "usage": "join sb/sth",
+    "collocations": [
+      "join a gym – sich im Fitnessstudio anmelden",
+      "join a club – einem Verein beitreten",
+      "join the team – zum Team dazukommen"
+    ],
+    "note": "Kein 'to': join us (nicht: join to us)."
+  },
+  {
+    "id": "verb-follow",
+    "english": "to follow",
+    "german": "folgen, befolgen",
+    "pos": "verb",
+    "example": "Just follow this road until you reach the bridge.",
+    "exampleDe": "Folgen Sie einfach dieser Straße, bis Sie zur Brücke kommen.",
+    "cloze": "follow",
+    "usage": "follow sb/sth",
+    "collocations": [
+      "follow instructions – Anweisungen befolgen",
+      "follow the rules – Regeln befolgen",
+      "as follows – wie folgt"
+    ]
+  },
+  {
+    "id": "verb-include",
+    "english": "to include",
+    "german": "enthalten, einschließen",
+    "pos": "verb",
+    "example": "Does the price include breakfast?",
+    "exampleDe": "Ist das Frühstück im Preis enthalten?",
+    "cloze": "include",
+    "usage": "include sth",
+    "collocations": [
+      "included – inklusive",
+      "including – einschließlich",
+      "include everyone – alle einbeziehen"
+    ]
+  },
+  {
+    "id": "verb-consider",
+    "english": "to consider",
+    "german": "in Betracht ziehen, überlegen",
+    "pos": "verb",
+    "example": "We're considering buying a house outside the city.",
+    "exampleDe": "Wir überlegen, ein Haus außerhalb der Stadt zu kaufen.",
+    "cloze": "considering",
+    "usage": "consider + -ing; consider sth",
+    "collocations": [
+      "consider doing – erwägen",
+      "all things considered – alles in allem",
+      "consider carefully – genau abwägen"
+    ],
+    "note": "Folgt ein Verb, dann mit -ing: consider buying (nicht: consider to buy)."
+  },
+  {
+    "id": "verb-continue",
+    "english": "to continue",
+    "german": "weitermachen, fortfahren, andauern",
+    "pos": "verb",
+    "example": "If the pain continues, you should see a doctor.",
+    "exampleDe": "Wenn die Schmerzen anhalten, solltest du zum Arzt gehen.",
+    "cloze": "continues",
+    "usage": "continue to do/doing sth",
+    "collocations": [
+      "continue with – fortsetzen",
+      "to be continued – Fortsetzung folgt"
+    ]
+  },
+  {
+    "id": "verb-stop",
+    "english": "to stop",
+    "german": "aufhören, anhalten",
+    "pos": "verb",
+    "example": "It finally stopped raining, so we went outside.",
+    "exampleDe": "Es hat endlich aufgehört zu regnen, also sind wir rausgegangen.",
+    "cloze": "stopped raining",
+    "usage": "stop doing sth (aufhören); stop to do sth (anhalten um)",
+    "collocations": [
+      "stop by – vorbeischauen",
+      "stop it – hör auf",
+      "stop talking – aufhören zu reden"
+    ],
+    "note": "stop doing = aufhören, stop to do = anhalten, um etwas zu tun."
+  },
+  {
+    "id": "verb-finish",
+    "english": "to finish",
+    "german": "beenden, fertigstellen",
+    "pos": "verb",
+    "example": "I'll call you back when I finish this meeting.",
+    "exampleDe": "Ich rufe dich zurück, wenn ich mit dem Meeting fertig bin.",
+    "cloze": "finish",
+    "usage": "finish + -ing; finish sth",
+    "collocations": [
+      "finish work – Feierabend machen",
+      "finish a book – ein Buch zu Ende lesen",
+      "finish up – abschließen"
+    ],
+    "note": "Folgt ein Verb, dann mit -ing: finish eating (nicht: finish to eat)."
+  },
+  {
+    "id": "verb-wear",
+    "english": "to wear",
+    "german": "tragen (Kleidung)",
+    "pos": "verb",
+    "example": "What should I wear to the interview tomorrow?",
+    "exampleDe": "Was soll ich morgen zum Vorstellungsgespräch anziehen?",
+    "cloze": "wear",
+    "usage": "wear sth",
+    "collocations": [
+      "wear a suit – einen Anzug tragen",
+      "wear glasses – eine Brille tragen",
+      "wear out – abnutzen"
+    ],
+    "note": "Unregelmäßig: wore – worn."
+  },
+  {
+    "id": "verb-carry",
+    "english": "to carry",
+    "german": "tragen, bei sich haben",
+    "pos": "verb",
+    "example": "I don't usually carry cash anymore.",
+    "exampleDe": "Ich habe normalerweise kein Bargeld mehr dabei.",
+    "cloze": "carry",
+    "usage": "carry sth",
+    "collocations": [
+      "carry a bag – eine Tasche tragen",
+      "carry on – weitermachen",
+      "carry out – durchführen"
+    ],
+    "note": "carry = in der Hand/auf dem Körper tragen, wear = Kleidung."
+  },
+  {
+    "id": "verb-drive",
+    "english": "to drive",
+    "german": "fahren (Auto)",
+    "pos": "verb",
+    "example": "Do you drive to work or take the train?",
+    "exampleDe": "Fährst du mit dem Auto zur Arbeit oder nimmst du den Zug?",
+    "cloze": "drive",
+    "usage": "drive (a car); drive to + Ort",
+    "collocations": [
+      "drive to work – zur Arbeit fahren",
+      "drive sb crazy – jdn verrückt machen",
+      "go for a drive – eine Spritztour machen"
+    ],
+    "note": "Unregelmäßig: drove – driven."
+  },
+  {
+    "id": "verb-ride",
+    "english": "to ride",
+    "german": "reiten, fahren (Rad)",
+    "pos": "verb",
+    "example": "She rides her bike to school every day.",
+    "exampleDe": "Sie fährt jeden Tag mit dem Fahrrad zur Schule.",
+    "cloze": "rides her bike",
+    "usage": "ride a bike/horse; ride in a car",
+    "collocations": [
+      "ride a bike – Rad fahren",
+      "ride a horse – reiten",
+      "give sb a ride (US) – jdn mitnehmen"
+    ],
+    "note": "Unregelmäßig: rode – ridden."
+  },
+  {
+    "id": "verb-fly",
+    "english": "to fly",
+    "german": "fliegen",
+    "pos": "verb",
+    "example": "We're flying to Rome on Friday morning.",
+    "exampleDe": "Wir fliegen Freitagmorgen nach Rom.",
+    "cloze": "flying to",
+    "usage": "fly to + Ort; fly with + Airline",
+    "collocations": [
+      "fly home – nach Hause fliegen",
+      "fly direct – direkt fliegen"
+    ],
+    "note": "Unregelmäßig: flew – flown."
+  },
+  {
+    "id": "verb-walk",
+    "english": "to walk",
+    "german": "gehen, zu Fuß gehen",
+    "pos": "verb",
+    "example": "It's only ten minutes, so let's walk.",
+    "exampleDe": "Es sind nur zehn Minuten, also lass uns zu Fuß gehen.",
+    "cloze": "walk",
+    "usage": "walk to + Ort; walk the dog",
+    "collocations": [
+      "walk the dog – mit dem Hund Gassi gehen",
+      "walk home – nach Hause laufen",
+      "walk away – weggehen"
+    ]
+  },
+  {
+    "id": "verb-arrive",
+    "english": "to arrive",
+    "german": "ankommen",
+    "pos": "verb",
+    "example": "What time does your train arrive in Hamburg?",
+    "exampleDe": "Wann kommt dein Zug in Hamburg an?",
+    "cloze": "arrive",
+    "usage": "arrive in + Stadt; arrive at + Ort",
+    "collocations": [
+      "arrive late – verspätet ankommen",
+      "arrive in – ankommen in (Stadt)",
+      "arrive at – ankommen an (Ort)"
+    ],
+    "note": "arrive in + Stadt/Land, arrive at + kleinerer Ort."
+  },
+  {
+    "id": "verb-return",
+    "english": "to return",
+    "german": "zurückkehren, zurückgeben",
+    "pos": "verb",
+    "example": "When do you have to return the rental car?",
+    "exampleDe": "Wann musst du den Mietwagen zurückgeben?",
+    "cloze": "return",
+    "usage": "return to + Ort; return sth",
+    "collocations": [
+      "return home – nach Hause zurückkehren",
+      "return a call – zurückrufen",
+      "return an item – einen Artikel zurückgeben"
+    ]
+  },
+  {
+    "id": "verb-pick",
+    "english": "to pick",
+    "german": "aussuchen, pflücken",
+    "pos": "verb",
+    "example": "Pick a card, any card.",
+    "exampleDe": "Zieh eine Karte, irgendeine.",
+    "cloze": "Pick",
+    "usage": "pick sth; pick sb up",
+    "collocations": [
+      "pick up – abholen",
+      "pick a date – ein Datum aussuchen",
+      "pick one – eins auswählen"
+    ]
+  },
+  {
+    "id": "verb-put",
+    "english": "to put",
+    "german": "legen, stellen, setzen",
+    "pos": "verb",
+    "example": "Where did you put the car keys?",
+    "exampleDe": "Wo hast du die Autoschlüssel hingelegt?",
+    "cloze": "put",
+    "usage": "put sth + Ort",
+    "collocations": [
+      "put on – anziehen",
+      "put away – wegräumen",
+      "put off – verschieben",
+      "put up with – ertragen"
+    ],
+    "note": "Unregelmäßig: put – put."
+  },
+  {
+    "id": "verb-set",
+    "english": "to set",
+    "german": "stellen, einstellen, festlegen, decken (Tisch)",
+    "pos": "verb",
+    "example": "Can you set the table? Dinner's almost ready.",
+    "exampleDe": "Kannst du den Tisch decken? Das Essen ist fast fertig.",
+    "cloze": "set the table",
+    "usage": "set sth; set a date/goal",
+    "collocations": [
+      "set an alarm – einen Wecker stellen",
+      "set the table – den Tisch decken",
+      "set a goal – ein Ziel setzen",
+      "set up – einrichten"
+    ],
+    "note": "Unregelmäßig: set – set."
+  },
+  {
+    "id": "verb-hold",
+    "english": "to hold",
+    "german": "halten",
+    "pos": "verb",
+    "example": "Can you hold this for a second while I find my keys?",
+    "exampleDe": "Kannst du das kurz halten, während ich meine Schlüssel suche?",
+    "cloze": "hold",
+    "usage": "hold sth; hold on",
+    "collocations": [
+      "hold on – warten, einen Moment",
+      "hold a meeting – ein Meeting abhalten",
+      "hold your breath – die Luft anhalten"
+    ],
+    "note": "Unregelmäßig: held – held."
+  },
+  {
+    "id": "verb-hope",
+    "english": "to hope",
+    "german": "hoffen",
+    "pos": "verb",
+    "example": "I hope you feel better soon.",
+    "exampleDe": "Ich hoffe, es geht dir bald besser.",
+    "cloze": "hope",
+    "usage": "hope (that) ...; hope to do sth",
+    "collocations": [
+      "hope so – hoffentlich",
+      "hope for the best – das Beste hoffen"
+    ],
+    "note": "hope so / hope not als Kurzantwort."
+  },
+  {
+    "id": "verb-love",
+    "english": "to love",
+    "german": "lieben, sehr mögen",
+    "pos": "verb",
+    "example": "I love this song! Can you turn it up?",
+    "exampleDe": "Ich liebe diesen Song! Kannst du ihn lauter machen?",
+    "cloze": "love",
+    "usage": "love sth; love doing sth; would love to",
+    "collocations": [
+      "would love to – sehr gern",
+      "love it – es lieben",
+      "fall in love – sich verlieben"
+    ],
+    "note": "Im Alltag auch für Dinge: I love pizza."
+  },
+  {
+    "id": "verb-hate",
+    "english": "to hate",
+    "german": "hassen, nicht ausstehen können",
+    "pos": "verb",
+    "example": "I hate it when people talk during a movie.",
+    "exampleDe": "Ich hasse es, wenn Leute während eines Films reden.",
+    "cloze": "hate it",
+    "usage": "hate sth; hate doing sth",
+    "collocations": [
+      "hate it when – hassen, wenn",
+      "hate doing – etwas ungern tun"
+    ],
+    "note": "Oft weniger stark als deutsch 'hassen'."
+  },
+  {
+    "id": "verb-enjoy",
+    "english": "to enjoy",
+    "german": "genießen, Spaß haben an",
+    "pos": "verb",
+    "example": "Did you enjoy the concert last night?",
+    "exampleDe": "Hat dir das Konzert gestern Abend gefallen?",
+    "cloze": "enjoy",
+    "usage": "enjoy sth; enjoy doing sth",
+    "collocations": [
+      "enjoy yourself – viel Spaß",
+      "enjoy your meal – guten Appetit",
+      "enjoy doing – gern tun"
+    ],
+    "note": "Folgt ein Verb, dann mit -ing: enjoy cooking (nicht: enjoy to cook)."
+  },
+  {
+    "id": "verb-prefer",
+    "english": "to prefer",
+    "german": "bevorzugen, lieber mögen",
+    "pos": "verb",
+    "example": "I'd prefer to stay home tonight, if that's okay.",
+    "exampleDe": "Ich würde heute Abend lieber zu Hause bleiben, wenn das okay ist.",
+    "cloze": "prefer to",
+    "usage": "prefer A to B; would prefer to do sth",
+    "collocations": [
+      "prefer tea to coffee – Tee lieber mögen als Kaffee",
+      "would prefer – lieber hätte / lieber würde"
+    ],
+    "note": "prefer A to B, nicht 'than'."
+  },
+  {
+    "id": "verb-miss",
+    "english": "to miss",
+    "german": "vermissen, verpassen",
+    "pos": "verb",
+    "example": "I missed the last bus, so I walked home.",
+    "exampleDe": "Ich habe den letzten Bus verpasst, also bin ich nach Hause gelaufen.",
+    "cloze": "missed",
+    "usage": "miss sb/sth",
+    "collocations": [
+      "miss the bus – den Bus verpassen",
+      "miss sb – jdn vermissen",
+      "miss a deadline – eine Frist verpassen"
+    ]
+  },
+  {
+    "id": "verb-wish",
+    "english": "to wish",
+    "german": "wünschen",
+    "pos": "verb",
+    "example": "I wish I had more time to travel.",
+    "exampleDe": "Ich wünschte, ich hätte mehr Zeit zum Reisen.",
+    "cloze": "wish",
+    "usage": "wish + Vergangenheit (Irrealis); wish sb sth",
+    "collocations": [
+      "wish sb luck – jdm Glück wünschen",
+      "wish I could – ich wünschte, ich könnte"
+    ],
+    "note": "Nach wish: I wish I were/had (Vergangenheitsform)."
+  },
+  {
+    "id": "verb-add",
+    "english": "to add",
+    "german": "hinzufügen, addieren",
+    "pos": "verb",
+    "example": "Could you add my name to the list, please?",
+    "exampleDe": "Könnten Sie bitte meinen Namen auf die Liste setzen?",
+    "cloze": "add",
+    "usage": "add sth (to sth)",
+    "collocations": [
+      "add sugar – Zucker hinzufügen",
+      "add up – zusammenzählen",
+      "add sb to a group – jdn zu einer Gruppe hinzufügen"
+    ]
+  },
+  {
+    "id": "verb-allow",
+    "english": "to allow",
+    "german": "erlauben, zulassen",
+    "pos": "verb",
+    "example": "They don't allow dogs in the restaurant.",
+    "exampleDe": "Hunde sind im Restaurant nicht erlaubt.",
+    "cloze": "allow",
+    "usage": "allow sb to do sth; be allowed to",
+    "collocations": [
+      "be allowed to – dürfen",
+      "allow time – Zeit einplanen"
+    ],
+    "note": "allow sb to do sth (mit to) – anders als let sb do sth."
+  },
+  {
+    "id": "verb-appear",
+    "english": "to appear",
+    "german": "erscheinen, scheinen",
+    "pos": "verb",
+    "example": "A message appeared on my screen out of nowhere.",
+    "exampleDe": "Eine Nachricht erschien aus dem Nichts auf meinem Bildschirm.",
+    "cloze": "appeared",
+    "usage": "appear + Ort; appear to be",
+    "collocations": [
+      "appear to be – scheinen zu sein",
+      "appear on TV – im Fernsehen auftreten"
+    ],
+    "note": "Unterschied zu seem: appear kann auch 'auftauchen' heißen."
+  },
+  {
+    "id": "verb-break",
+    "english": "to break",
+    "german": "brechen, kaputtmachen",
+    "pos": "verb",
+    "example": "Be careful, you'll break the glass.",
+    "exampleDe": "Pass auf, du machst das Glas noch kaputt.",
+    "cloze": "break",
+    "usage": "break sth; sth breaks",
+    "collocations": [
+      "break a promise – ein Versprechen brechen",
+      "break the rules – Regeln brechen",
+      "break down – eine Panne haben",
+      "take a break – eine Pause machen"
+    ],
+    "note": "Unregelmäßig: broke – broken."
+  },
+  {
+    "id": "verb-catch",
+    "english": "to catch",
+    "german": "fangen, erwischen",
+    "pos": "verb",
+    "example": "If we hurry, we can still catch the 5:15 train.",
+    "exampleDe": "Wenn wir uns beeilen, erwischen wir noch den Zug um 17:15.",
+    "cloze": "catch",
+    "usage": "catch sth; catch sb doing sth",
+    "collocations": [
+      "catch a cold – sich erkälten",
+      "catch a bus – einen Bus nehmen",
+      "catch up – aufholen",
+      "catch sb's eye – jdm auffallen"
+    ],
+    "note": "Unregelmäßig: caught /kɔːt/ – caught."
+  },
+  {
+    "id": "verb-cause",
+    "english": "to cause",
+    "german": "verursachen",
+    "pos": "verb",
+    "example": "The heavy rain caused a lot of delays this morning.",
+    "exampleDe": "Der starke Regen hat heute Morgen viele Verspätungen verursacht.",
+    "cloze": "caused",
+    "usage": "cause sth; cause sb to do sth",
+    "collocations": [
+      "cause problems – Probleme verursachen",
+      "cause trouble – Ärger machen",
+      "cause an accident – einen Unfall verursachen"
+    ]
+  },
+  {
+    "id": "verb-check",
+    "english": "to check",
+    "german": "prüfen, nachsehen, kontrollieren",
+    "pos": "verb",
+    "example": "Let me check my calendar and get back to you.",
+    "exampleDe": "Ich schaue kurz in meinen Kalender und melde mich bei dir.",
+    "cloze": "check",
+    "usage": "check sth; check if/whether ...",
+    "collocations": [
+      "check in – einchecken",
+      "check out – auschecken",
+      "check the time – auf die Uhr schauen",
+      "double-check – nochmal prüfen"
+    ]
+  },
+  {
+    "id": "verb-clean",
+    "english": "to clean",
+    "german": "putzen, reinigen",
+    "pos": "verb",
+    "example": "I need to clean the kitchen before the guests arrive.",
+    "exampleDe": "Ich muss die Küche putzen, bevor die Gäste kommen.",
+    "cloze": "clean",
+    "usage": "clean sth",
+    "collocations": [
+      "clean up – aufräumen",
+      "clean the house – das Haus putzen",
+      "clean your teeth – Zähne putzen"
+    ]
+  },
+  {
+    "id": "verb-cook",
+    "english": "to cook",
+    "german": "kochen",
+    "pos": "verb",
+    "example": "Who's cooking tonight, you or me?",
+    "exampleDe": "Wer kocht heute Abend, du oder ich?",
+    "cloze": "cooking",
+    "usage": "cook sth; cook for sb",
+    "collocations": [
+      "cook dinner – Abendessen kochen",
+      "cook from scratch – frisch kochen",
+      "well cooked – gut durch"
+    ]
+  },
+  {
+    "id": "verb-cut",
+    "english": "to cut",
+    "german": "schneiden, kürzen",
+    "pos": "verb",
+    "example": "He cut his finger while chopping onions.",
+    "exampleDe": "Er hat sich beim Zwiebelschneiden in den Finger geschnitten.",
+    "cloze": "cut",
+    "usage": "cut sth; cut yourself",
+    "collocations": [
+      "cut costs – Kosten senken",
+      "cut in line – sich vordrängeln (US)",
+      "cut short – vorzeitig beenden",
+      "cut off – abschneiden"
+    ],
+    "note": "Unregelmäßig: cut – cut."
+  },
+  {
+    "id": "verb-die",
+    "english": "to die",
+    "german": "sterben",
+    "pos": "verb",
+    "example": "Our plant died because nobody watered it.",
+    "exampleDe": "Unsere Pflanze ist eingegangen, weil niemand sie gegossen hat.",
+    "cloze": "died",
+    "usage": "die of/from sth",
+    "collocations": [
+      "die of – sterben an",
+      "die out – aussterben",
+      "be dying to – unbedingt wollen"
+    ],
+    "note": "die = sterben (Vorgang), be dead = tot sein."
+  },
+  {
+    "id": "verb-draw",
+    "english": "to draw",
+    "german": "zeichnen, ziehen",
+    "pos": "verb",
+    "example": "Can you draw me a quick map of how to get there?",
+    "exampleDe": "Kannst du mir kurz einen Plan zeichnen, wie man dahin kommt?",
+    "cloze": "draw",
+    "usage": "draw sth; draw attention",
+    "collocations": [
+      "draw a picture – ein Bild zeichnen",
+      "draw attention to – Aufmerksamkeit lenken auf",
+      "draw a conclusion – einen Schluss ziehen"
+    ],
+    "note": "Unregelmäßig: drew – drawn."
+  },
+  {
+    "id": "verb-enter",
+    "english": "to enter",
+    "german": "betreten, eingeben",
+    "pos": "verb",
+    "example": "Please enter your PIN and press OK.",
+    "exampleDe": "Bitte geben Sie Ihre PIN ein und drücken Sie OK.",
+    "cloze": "enter",
+    "usage": "enter sth (kein 'into' bei Orten)",
+    "collocations": [
+      "enter a room – einen Raum betreten",
+      "enter data – Daten eingeben",
+      "enter a competition – an einem Wettbewerb teilnehmen"
+    ],
+    "note": "enter + Ort ohne Präposition."
+  },
+  {
+    "id": "verb-fall",
+    "english": "to fall",
+    "german": "fallen, stürzen",
+    "pos": "verb",
+    "example": "Careful on the stairs, my grandma fell last week.",
+    "exampleDe": "Vorsicht auf der Treppe, meine Oma ist letzte Woche gestürzt.",
+    "cloze": "fell",
+    "usage": "fall + Richtung",
+    "collocations": [
+      "fall asleep – einschlafen",
+      "fall in love – sich verlieben",
+      "fall down – hinfallen",
+      "fall behind – zurückfallen"
+    ],
+    "note": "Unregelmäßig: fell – fallen."
+  },
+  {
+    "id": "verb-fill",
+    "english": "to fill",
+    "german": "füllen",
+    "pos": "verb",
+    "example": "Can you fill the jug with water?",
+    "exampleDe": "Kannst du die Kanne mit Wasser füllen?",
+    "cloze": "fill",
+    "usage": "fill sth (with sth); fill in/out a form",
+    "collocations": [
+      "fill in a form – ein Formular ausfüllen",
+      "fill up – volltanken",
+      "fill with – füllen mit"
+    ]
+  },
+  {
+    "id": "verb-fit",
+    "english": "to fit",
+    "german": "passen",
+    "pos": "verb",
+    "example": "These jeans don't fit me anymore.",
+    "exampleDe": "Diese Jeans passen mir nicht mehr.",
+    "cloze": "fit",
+    "usage": "fit (sb); fit into sth",
+    "collocations": [
+      "fit in – dazupassen, sich einfügen",
+      "fit well – gut passen",
+      "fit into – (hinein)passen in"
+    ],
+    "note": "fit = Größe passt; suit = steht jdm."
+  },
+  {
+    "id": "verb-grow",
+    "english": "to grow",
+    "german": "wachsen, anbauen",
+    "pos": "verb",
+    "example": "Tomatoes grow really well on our balcony.",
+    "exampleDe": "Tomaten wachsen auf unserem Balkon richtig gut.",
+    "cloze": "grow",
+    "usage": "grow + Adjektiv; grow sth",
+    "collocations": [
+      "grow up – aufwachsen",
+      "grow a beard – sich einen Bart wachsen lassen",
+      "grow old – alt werden"
+    ],
+    "note": "Unregelmäßig: grew – grown."
+  },
+  {
+    "id": "verb-hit",
+    "english": "to hit",
+    "german": "schlagen, treffen",
+    "pos": "verb",
+    "example": "The ball hit the window and broke it.",
+    "exampleDe": "Der Ball hat das Fenster getroffen und es kaputt gemacht.",
+    "cloze": "hit",
+    "usage": "hit sb/sth",
+    "collocations": [
+      "hit the road – losfahren",
+      "hit a deadline – Frist einhalten",
+      "hit it off – sich gut verstehen"
+    ],
+    "note": "Unregelmäßig: hit – hit."
+  },
+  {
+    "id": "verb-hurt",
+    "english": "to hurt",
+    "german": "wehtun, verletzen",
+    "pos": "verb",
+    "example": "Does your back still hurt after the fall?",
+    "exampleDe": "Tut dir der Rücken nach dem Sturz noch weh?",
+    "cloze": "hurt",
+    "usage": "hurt (sb); sth hurts",
+    "collocations": [
+      "hurt yourself – sich verletzen",
+      "hurt sb's feelings – jds Gefühle verletzen",
+      "it hurts – es tut weh"
+    ],
+    "note": "Unregelmäßig: hurt – hurt."
+  },
+  {
+    "id": "verb-increase",
+    "english": "to increase",
+    "german": "steigen, erhöhen",
+    "pos": "verb",
+    "example": "Prices have increased a lot over the last year.",
+    "exampleDe": "Die Preise sind im letzten Jahr stark gestiegen.",
+    "cloze": "increased",
+    "usage": "increase (by + Betrag)",
+    "collocations": [
+      "increase prices – Preise erhöhen",
+      "increase by 10 percent – um 10 Prozent steigen",
+      "on the increase – im Steigen begriffen"
+    ],
+    "note": "Aussprache: Verb /ɪnˈkriːs/, Nomen /ˈɪnkriːs/."
+  },
+  {
+    "id": "verb-jump",
+    "english": "to jump",
+    "german": "springen",
+    "pos": "verb",
+    "example": "The kids love jumping into the pool.",
+    "exampleDe": "Die Kinder lieben es, in den Pool zu springen.",
+    "cloze": "jumping",
+    "usage": "jump + Richtung",
+    "collocations": [
+      "jump in – hineinspringen",
+      "jump the queue – sich vordrängeln",
+      "jump to conclusions – voreilige Schlüsse ziehen"
+    ]
+  },
+  {
+    "id": "verb-laugh",
+    "english": "to laugh",
+    "german": "lachen",
+    "pos": "verb",
+    "example": "We laughed so much at dinner last night.",
+    "exampleDe": "Wir haben gestern beim Abendessen so viel gelacht.",
+    "cloze": "laughed",
+    "usage": "laugh at/about sth",
+    "collocations": [
+      "laugh at – lachen über",
+      "laugh out loud – laut lachen",
+      "make sb laugh – jdn zum Lachen bringen"
+    ],
+    "note": "laugh at = auslachen/lachen über; smile = lächeln."
+  },
+  {
+    "id": "verb-lie",
+    "english": "to lie",
+    "german": "liegen, lügen",
+    "pos": "verb",
+    "example": "Don't lie to me, I know what happened.",
+    "exampleDe": "Lüg mich nicht an, ich weiß, was passiert ist.",
+    "cloze": "lie",
+    "usage": "lie (to sb); lie down",
+    "collocations": [
+      "lie down – sich hinlegen",
+      "tell a lie – lügen",
+      "lie about – lügen über"
+    ],
+    "note": "Zwei Verben: lie – lay – lain (liegen), lie – lied – lied (lügen)."
+  },
+  {
+    "id": "verb-lift",
+    "english": "to lift",
+    "german": "heben, hochheben",
+    "pos": "verb",
+    "example": "This box is too heavy for me to lift on my own.",
+    "exampleDe": "Die Kiste ist zu schwer, um sie allein hochzuheben.",
+    "cloze": "lift",
+    "usage": "lift sth",
+    "collocations": [
+      "lift a finger – einen Finger rühren",
+      "lift sb's spirits – jdn aufmuntern",
+      "give sb a lift (UK) – jdn mitnehmen"
+    ]
+  },
+  {
+    "id": "verb-measure",
+    "english": "to measure",
+    "german": "messen",
+    "pos": "verb",
+    "example": "We need to measure the room before buying a sofa.",
+    "exampleDe": "Wir müssen das Zimmer ausmessen, bevor wir ein Sofa kaufen.",
+    "cloze": "measure",
+    "usage": "measure sth",
+    "collocations": [
+      "measure the length – die Länge messen",
+      "measure up – mithalten"
+    ]
+  },
+  {
+    "id": "verb-notice",
+    "english": "to notice",
+    "german": "bemerken",
+    "pos": "verb",
+    "example": "Did you notice how quiet it got when he walked in?",
+    "exampleDe": "Hast du bemerkt, wie still es wurde, als er hereinkam?",
+    "cloze": "notice",
+    "usage": "notice sth; notice that ...",
+    "collocations": [
+      "notice a difference – einen Unterschied bemerken",
+      "hardly notice – kaum bemerken"
+    ],
+    "note": "Als Nomen: Aushang, Hinweis; give notice = kündigen."
+  },
+  {
+    "id": "verb-order",
+    "english": "to order",
+    "german": "bestellen, anordnen",
+    "pos": "verb",
+    "example": "I'll order a pizza while you're getting changed.",
+    "exampleDe": "Ich bestelle eine Pizza, während du dich umziehst.",
+    "cloze": "order",
+    "usage": "order sth (from sb); order sb to do sth",
+    "collocations": [
+      "order food – Essen bestellen",
+      "order online – online bestellen",
+      "order a drink – ein Getränk bestellen"
+    ]
+  },
+  {
+    "id": "verb-own",
+    "english": "to own",
+    "german": "besitzen",
+    "pos": "verb",
+    "example": "He owns three restaurants in the city.",
+    "exampleDe": "Ihm gehören drei Restaurants in der Stadt.",
+    "cloze": "owns",
+    "usage": "own sth",
+    "collocations": [
+      "own a house – ein Haus besitzen",
+      "on your own – allein",
+      "own up to – zugeben"
+    ],
+    "note": "Auch Adjektiv: my own car."
+  },
+  {
+    "id": "verb-pass",
+    "english": "to pass",
+    "german": "reichen, bestehen, vorbeigehen",
+    "pos": "verb",
+    "example": "Could you pass me the salt, please?",
+    "exampleDe": "Könntest du mir bitte das Salz reichen?",
+    "cloze": "pass me",
+    "usage": "pass sb sth; pass an exam; pass by",
+    "collocations": [
+      "pass an exam – eine Prüfung bestehen",
+      "pass by – vorbeikommen",
+      "pass on – weitergeben",
+      "pass the time – die Zeit vertreiben"
+    ]
+  },
+  {
+    "id": "verb-plan",
+    "english": "to plan",
+    "german": "planen",
+    "pos": "verb",
+    "example": "We're planning a trip to Scotland next spring.",
+    "exampleDe": "Wir planen im nächsten Frühling eine Reise nach Schottland.",
+    "cloze": "planning",
+    "usage": "plan to do sth; plan on doing sth",
+    "collocations": [
+      "plan ahead – vorausplanen",
+      "plan a trip – eine Reise planen",
+      "change of plans – Planänderung"
+    ]
+  },
+  {
+    "id": "verb-pull",
+    "english": "to pull",
+    "german": "ziehen",
+    "pos": "verb",
+    "example": "You have to pull the door, not push it.",
+    "exampleDe": "Du musst die Tür ziehen, nicht drücken.",
+    "cloze": "pull",
+    "usage": "pull sth",
+    "collocations": [
+      "pull over – rechts ranfahren",
+      "pull out – herausziehen",
+      "pull a muscle – sich eine Zerrung holen"
+    ]
+  },
+  {
+    "id": "verb-push",
+    "english": "to push",
+    "german": "drücken, schieben",
+    "pos": "verb",
+    "example": "Push the button and wait for the light to turn green.",
+    "exampleDe": "Drück auf den Knopf und warte, bis es grün wird.",
+    "cloze": "Push",
+    "usage": "push sth",
+    "collocations": [
+      "push the button – den Knopf drücken",
+      "push through – durchsetzen",
+      "push yourself – sich antreiben"
+    ]
+  },
+  {
+    "id": "verb-reach",
+    "english": "to reach",
+    "german": "erreichen, ankommen",
+    "pos": "verb",
+    "example": "We should reach the hotel by around ten.",
+    "exampleDe": "Wir sollten das Hotel gegen zehn erreichen.",
+    "cloze": "reach",
+    "usage": "reach sth/sb",
+    "collocations": [
+      "reach a decision – zu einer Entscheidung kommen",
+      "reach out – sich melden",
+      "out of reach – außer Reichweite"
+    ],
+    "note": "Kein 'to' nach reach: reach London."
+  },
+  {
+    "id": "verb-realize",
+    "english": "to realize",
+    "german": "erkennen, merken, begreifen",
+    "pos": "verb",
+    "example": "I just realized I left my wallet at home.",
+    "exampleDe": "Mir ist gerade klar geworden, dass ich mein Portemonnaie zu Hause vergessen habe.",
+    "cloze": "realized",
+    "usage": "realize (that) ...",
+    "collocations": [
+      "realize a mistake – einen Fehler erkennen",
+      "suddenly realize – plötzlich merken"
+    ],
+    "note": "UK auch: realise. Im Alltag fast immer = merken, begreifen; ein Projekt 'realisieren' heißt eher carry out."
+  },
+  {
+    "id": "verb-reduce",
+    "english": "to reduce",
+    "german": "verringern, senken",
+    "pos": "verb",
+    "example": "The shop reduced its prices by twenty percent.",
+    "exampleDe": "Das Geschäft hat seine Preise um zwanzig Prozent gesenkt.",
+    "cloze": "reduced",
+    "usage": "reduce sth (by + Betrag)",
+    "collocations": [
+      "reduce costs – Kosten senken",
+      "reduce stress – Stress verringern",
+      "at a reduced price – zu einem reduzierten Preis"
+    ]
+  },
+  {
+    "id": "verb-replace",
+    "english": "to replace",
+    "german": "ersetzen",
+    "pos": "verb",
+    "example": "The old batteries need to be replaced.",
+    "exampleDe": "Die alten Batterien müssen ersetzt werden.",
+    "cloze": "replaced",
+    "usage": "replace sth (with sth)",
+    "collocations": [
+      "replace a battery – eine Batterie wechseln",
+      "replace A with B – A durch B ersetzen"
+    ]
+  },
+  {
+    "id": "verb-report",
+    "english": "to report",
+    "german": "berichten, melden",
+    "pos": "verb",
+    "example": "You should report the damage to the hotel staff.",
+    "exampleDe": "Sie sollten den Schaden dem Hotelpersonal melden.",
+    "cloze": "report",
+    "usage": "report sth (to sb)",
+    "collocations": [
+      "report a problem – ein Problem melden",
+      "report to sb – jdm unterstellt sein",
+      "news report – Nachrichtenbericht"
+    ]
+  },
+  {
+    "id": "verb-save",
+    "english": "to save",
+    "german": "sparen, retten, speichern",
+    "pos": "verb",
+    "example": "We're saving money for a trip to Japan.",
+    "exampleDe": "Wir sparen Geld für eine Reise nach Japan.",
+    "cloze": "saving money",
+    "usage": "save sth; save sb sth",
+    "collocations": [
+      "save money – Geld sparen",
+      "save time – Zeit sparen",
+      "save a file – eine Datei speichern",
+      "save sb's life – jdm das Leben retten"
+    ]
+  },
+  {
+    "id": "verb-search",
+    "english": "to search",
+    "german": "suchen, durchsuchen",
+    "pos": "verb",
+    "example": "I searched everywhere, but I couldn't find my glasses.",
+    "exampleDe": "Ich habe überall gesucht, aber ich konnte meine Brille nicht finden.",
+    "cloze": "searched",
+    "usage": "search (a place) for sth",
+    "collocations": [
+      "search for – suchen nach",
+      "search online – online suchen",
+      "search engine – Suchmaschine"
+    ]
+  },
+  {
+    "id": "verb-share",
+    "english": "to share",
+    "german": "teilen",
+    "pos": "verb",
+    "example": "Do you want to share a dessert with me?",
+    "exampleDe": "Willst du dir mit mir einen Nachtisch teilen?",
+    "cloze": "share",
+    "usage": "share sth (with sb)",
+    "collocations": [
+      "share a room – ein Zimmer teilen",
+      "share an opinion – eine Meinung teilen",
+      "share a photo – ein Foto teilen"
+    ]
+  },
+  {
+    "id": "verb-sing",
+    "english": "to sing",
+    "german": "singen",
+    "pos": "verb",
+    "example": "She sings in a choir every Wednesday evening.",
+    "exampleDe": "Sie singt jeden Mittwochabend in einem Chor.",
+    "cloze": "sings",
+    "usage": "sing (a song)",
+    "collocations": [
+      "sing along – mitsingen",
+      "sing in a choir – im Chor singen",
+      "sing karaoke – Karaoke singen"
+    ],
+    "note": "Unregelmäßig: sang – sung."
+  },
+  {
+    "id": "verb-smile",
+    "english": "to smile",
+    "german": "lächeln",
+    "pos": "verb",
+    "example": "She smiled and said thanks.",
+    "exampleDe": "Sie lächelte und sagte danke.",
+    "cloze": "smiled",
+    "usage": "smile at sb",
+    "collocations": [
+      "smile at – anlächeln",
+      "smile back – zurücklächeln",
+      "big smile – breites Lächeln"
+    ]
+  },
+  {
+    "id": "verb-solve",
+    "english": "to solve",
+    "german": "lösen",
+    "pos": "verb",
+    "example": "We need to solve this problem before Friday.",
+    "exampleDe": "Wir müssen dieses Problem vor Freitag lösen.",
+    "cloze": "solve",
+    "usage": "solve a problem/puzzle",
+    "collocations": [
+      "solve a problem – ein Problem lösen",
+      "solve a puzzle – ein Rätsel lösen"
+    ]
+  },
+  {
+    "id": "verb-sound",
+    "english": "to sound",
+    "german": "klingen, sich anhören",
+    "pos": "verb",
+    "example": "That sounds like a great idea!",
+    "exampleDe": "Das klingt nach einer tollen Idee!",
+    "cloze": "sounds like",
+    "usage": "sound + Adjektiv; sound like + Nomen",
+    "collocations": [
+      "sounds good – klingt gut",
+      "sound tired – müde klingen",
+      "sounds like fun – klingt nach Spaß"
+    ],
+    "note": "Nach sound kein Adverb: sounds good, nicht 'sounds well'."
+  },
+  {
+    "id": "verb-support",
+    "english": "to support",
+    "german": "unterstützen",
+    "pos": "verb",
+    "example": "My parents have always supported my decisions.",
+    "exampleDe": "Meine Eltern haben meine Entscheidungen immer unterstützt.",
+    "cloze": "supported",
+    "usage": "support sb/sth",
+    "collocations": [
+      "support a team – Fan einer Mannschaft sein",
+      "financial support – finanzielle Unterstützung",
+      "support each other – sich gegenseitig unterstützen"
+    ]
+  },
+  {
+    "id": "verb-suppose",
+    "english": "to suppose",
+    "german": "annehmen, vermuten",
+    "pos": "verb",
+    "example": "I suppose you're right, but I'm still not sure.",
+    "exampleDe": "Ich nehme an, du hast recht, aber ich bin mir trotzdem nicht sicher.",
+    "cloze": "suppose",
+    "usage": "suppose (that) ...; be supposed to",
+    "collocations": [
+      "be supposed to – sollen",
+      "I suppose so – ich nehme es an",
+      "suppose we ... – angenommen, wir ..."
+    ],
+    "note": "be supposed to = sollen (Erwartung)."
+  },
+  {
+    "id": "verb-throw",
+    "english": "to throw",
+    "german": "werfen",
+    "pos": "verb",
+    "example": "Don't throw your jacket on the floor.",
+    "exampleDe": "Wirf deine Jacke nicht auf den Boden.",
+    "cloze": "throw",
+    "usage": "throw sth (to/at sb)",
+    "collocations": [
+      "throw away – wegwerfen",
+      "throw a party – eine Party schmeißen",
+      "throw up – sich übergeben"
+    ],
+    "note": "Unregelmäßig: threw – thrown."
+  },
+  {
+    "id": "verb-touch",
+    "english": "to touch",
+    "german": "berühren, anfassen",
+    "pos": "verb",
+    "example": "Please don't touch the paintings.",
+    "exampleDe": "Bitte berühren Sie die Gemälde nicht.",
+    "cloze": "touch",
+    "usage": "touch sth",
+    "collocations": [
+      "keep in touch – in Kontakt bleiben",
+      "get in touch – sich melden",
+      "touch down – landen"
+    ]
+  },
+  {
+    "id": "verb-train",
+    "english": "to train",
+    "german": "trainieren, ausbilden",
+    "pos": "verb",
+    "example": "She trains five days a week for the marathon.",
+    "exampleDe": "Sie trainiert fünf Tage die Woche für den Marathon.",
+    "cloze": "trains",
+    "usage": "train for sth; train sb",
+    "collocations": [
+      "train for – trainieren für",
+      "train staff – Personal schulen"
+    ],
+    "note": "Auch Nomen: Zug."
+  },
+  {
+    "id": "verb-trust",
+    "english": "to trust",
+    "german": "vertrauen",
+    "pos": "verb",
+    "example": "I don't trust people who never listen.",
+    "exampleDe": "Ich vertraue Leuten nicht, die nie zuhören.",
+    "cloze": "trust",
+    "usage": "trust sb/sth",
+    "collocations": [
+      "trust me – vertrau mir",
+      "trust your gut – auf den Bauch hören",
+      "trust sb with sth – jdm etwas anvertrauen"
+    ]
+  },
+  {
+    "id": "verb-understand",
+    "english": "to understand",
+    "german": "verstehen",
+    "pos": "verb",
+    "example": "Sorry, I don't understand. Could you say that again?",
+    "exampleDe": "Entschuldigung, ich verstehe das nicht. Könnten Sie das noch einmal sagen?",
+    "cloze": "understand",
+    "usage": "understand sth; understand why ...",
+    "collocations": [
+      "understand each other – sich verstehen",
+      "I understand – ich verstehe",
+      "make yourself understood – sich verständlich machen"
+    ],
+    "note": "Unregelmäßig: understood – understood."
+  },
+  {
+    "id": "verb-win",
+    "english": "to win",
+    "german": "gewinnen",
+    "pos": "verb",
+    "example": "Our team won the match three to one.",
+    "exampleDe": "Unser Team hat das Spiel drei zu eins gewonnen.",
+    "cloze": "won",
+    "usage": "win sth; win against sb",
+    "collocations": [
+      "win a prize – einen Preis gewinnen",
+      "win an argument – eine Diskussion gewinnen",
+      "win or lose – gewinnen oder verlieren"
+    ],
+    "note": "Unregelmäßig: won /wʌn/ – won."
+  },
+  {
+    "id": "verb-worry",
+    "english": "to worry",
+    "german": "sich Sorgen machen",
+    "pos": "verb",
+    "example": "Don't worry, I'll take care of everything.",
+    "exampleDe": "Keine Sorge, ich kümmere mich um alles.",
+    "cloze": "worry",
+    "usage": "worry about sth/sb",
+    "collocations": [
+      "worry about – sich Sorgen machen um",
+      "don't worry – keine Sorge",
+      "be worried – besorgt sein"
+    ]
+  },
+  {
+    "id": "verb-wash",
+    "english": "to wash",
+    "german": "waschen",
+    "pos": "verb",
+    "example": "Could you wash the dishes while I make coffee?",
+    "exampleDe": "Könntest du abwaschen, während ich Kaffee mache?",
+    "cloze": "wash the dishes",
+    "usage": "wash sth",
+    "collocations": [
+      "wash your hands – Hände waschen",
+      "wash up – abspülen (UK)",
+      "do the washing – Wäsche waschen"
+    ]
+  },
+  {
+    "id": "verb-fix",
+    "english": "to fix",
+    "german": "reparieren, beheben",
+    "pos": "verb",
+    "example": "Can you fix my bike, or do I need a mechanic?",
+    "exampleDe": "Kannst du mein Fahrrad reparieren, oder brauche ich einen Mechaniker?",
+    "cloze": "fix",
+    "usage": "fix sth",
+    "collocations": [
+      "fix a problem – ein Problem beheben",
+      "fix a meeting – ein Treffen vereinbaren",
+      "fix dinner – Abendessen zubereiten (US)"
+    ]
+  },
+  {
+    "id": "verb-charge",
+    "english": "to charge",
+    "german": "aufladen, berechnen",
+    "pos": "verb",
+    "example": "Do you know where I can charge my phone?",
+    "exampleDe": "Weißt du, wo ich mein Handy aufladen kann?",
+    "cloze": "charge",
+    "usage": "charge sth; charge sb (an amount)",
+    "collocations": [
+      "charge a phone – ein Handy aufladen",
+      "charge a fee – eine Gebühr verlangen",
+      "in charge of – verantwortlich für"
+    ],
+    "note": "charge kann auch 'anklagen' heißen."
+  },
+  {
+    "id": "verb-count",
+    "english": "to count",
+    "german": "zählen",
+    "pos": "verb",
+    "example": "Count to ten before you answer him.",
+    "exampleDe": "Zähl bis zehn, bevor du ihm antwortest.",
+    "cloze": "Count",
+    "usage": "count (sth); count on sb",
+    "collocations": [
+      "count on – sich verlassen auf",
+      "count the days – die Tage zählen",
+      "count me in – ich bin dabei"
+    ]
+  },
+  {
+    "id": "verb-depend",
+    "english": "to depend",
+    "german": "abhängen, ankommen auf",
+    "pos": "verb",
+    "example": "It depends on how much time we have.",
+    "exampleDe": "Das hängt davon ab, wie viel Zeit wir haben.",
+    "cloze": "depends on",
+    "usage": "depend on sth/sb",
+    "collocations": [
+      "it depends – es kommt darauf an",
+      "depend on – abhängen von",
+      "you can depend on me – du kannst dich auf mich verlassen"
+    ],
+    "note": "Immer depend on: nicht 'depend of'."
+  },
+  {
+    "id": "verb-discuss",
+    "english": "to discuss",
+    "german": "besprechen, diskutieren",
+    "pos": "verb",
+    "example": "We need to discuss the budget at the next meeting.",
+    "exampleDe": "Wir müssen das Budget beim nächsten Meeting besprechen.",
+    "cloze": "discuss",
+    "usage": "discuss sth (with sb)",
+    "collocations": [
+      "discuss a problem – ein Problem besprechen",
+      "discuss a plan – einen Plan besprechen"
+    ],
+    "note": "Kein 'about' nach discuss."
+  },
+  {
+    "id": "verb-develop",
+    "english": "to develop",
+    "german": "entwickeln",
+    "pos": "verb",
+    "example": "The company is developing a new app for travellers.",
+    "exampleDe": "Das Unternehmen entwickelt eine neue App für Reisende.",
+    "cloze": "developing",
+    "usage": "develop sth; sth develops",
+    "collocations": [
+      "develop skills – Fähigkeiten entwickeln",
+      "develop a habit – eine Gewohnheit entwickeln",
+      "develop an app – eine App entwickeln"
+    ]
+  },
+  {
+    "id": "verb-earn",
+    "english": "to earn",
+    "german": "verdienen",
+    "pos": "verb",
+    "example": "How much do you earn in your new job?",
+    "exampleDe": "Wie viel verdienst du in deinem neuen Job?",
+    "cloze": "earn",
+    "usage": "earn money/a living",
+    "collocations": [
+      "earn a living – seinen Lebensunterhalt verdienen",
+      "earn money – Geld verdienen",
+      "earn respect – sich Respekt verdienen"
+    ],
+    "note": "earn = durch Arbeit verdienen; deserve = verdienen im Sinne von 'wert sein'."
+  },
+  {
+    "id": "verb-fail",
+    "english": "to fail",
+    "german": "scheitern, durchfallen",
+    "pos": "verb",
+    "example": "I failed my driving test the first time.",
+    "exampleDe": "Ich bin beim ersten Mal durch die Fahrprüfung gefallen.",
+    "cloze": "failed",
+    "usage": "fail sth; fail to do sth",
+    "collocations": [
+      "fail an exam – durch eine Prüfung fallen",
+      "fail to – es nicht schaffen",
+      "without fail – ganz bestimmt, ausnahmslos"
+    ]
+  },
+  {
+    "id": "verb-hide",
+    "english": "to hide",
+    "german": "verstecken, sich verstecken",
+    "pos": "verb",
+    "example": "Where did you hide the presents?",
+    "exampleDe": "Wo hast du die Geschenke versteckt?",
+    "cloze": "hide",
+    "usage": "hide sth; hide from sb",
+    "collocations": [
+      "hide and seek – Verstecken spielen",
+      "hide the truth – die Wahrheit verbergen"
+    ],
+    "note": "Unregelmäßig: hid – hidden."
+  },
+  {
+    "id": "verb-ignore",
+    "english": "to ignore",
+    "german": "ignorieren, nicht beachten",
+    "pos": "verb",
+    "example": "Just ignore him, he's only trying to annoy you.",
+    "exampleDe": "Ignorier ihn einfach, er will dich nur nerven.",
+    "cloze": "ignore",
+    "usage": "ignore sb/sth",
+    "collocations": [
+      "ignore a message – eine Nachricht ignorieren",
+      "ignore the rules – Regeln missachten"
+    ]
+  },
+  {
+    "id": "verb-introduce",
+    "english": "to introduce",
+    "german": "vorstellen, einführen",
+    "pos": "verb",
+    "example": "Let me introduce you to my sister.",
+    "exampleDe": "Darf ich dich meiner Schwester vorstellen?",
+    "cloze": "introduce you",
+    "usage": "introduce sb to sb; introduce yourself",
+    "collocations": [
+      "introduce yourself – sich vorstellen",
+      "introduce a rule – eine Regel einführen"
+    ]
+  },
+  {
+    "id": "verb-involve",
+    "english": "to involve",
+    "german": "beinhalten, betreffen",
+    "pos": "verb",
+    "example": "The job involves a lot of travelling.",
+    "exampleDe": "Der Job bringt viele Reisen mit sich.",
+    "cloze": "involves",
+    "usage": "involve sth; involve sb in sth",
+    "collocations": [
+      "be involved in – beteiligt sein an",
+      "involve doing – mit sich bringen, dass man",
+      "get involved – sich engagieren, mitmachen"
+    ]
+  },
+  {
+    "id": "verb-matter",
+    "english": "to matter",
+    "german": "wichtig sein, ausmachen",
+    "pos": "verb",
+    "example": "It doesn't matter if we're a few minutes late.",
+    "exampleDe": "Es macht nichts, wenn wir ein paar Minuten zu spät sind.",
+    "cloze": "matter",
+    "usage": "matter (to sb)",
+    "collocations": [
+      "it doesn't matter – das macht nichts",
+      "what's the matter? – was ist los?",
+      "no matter what – egal was"
+    ],
+    "note": "Auch Nomen: Angelegenheit."
+  },
+  {
+    "id": "verb-mind",
+    "english": "to mind",
+    "german": "etwas dagegen haben",
+    "pos": "verb",
+    "example": "Do you mind if I open the window?",
+    "exampleDe": "Hast du etwas dagegen, wenn ich das Fenster öffne?",
+    "cloze": "mind if",
+    "usage": "mind + -ing; mind if ...",
+    "collocations": [
+      "do you mind – stört es dich",
+      "never mind – schon gut, egal",
+      "mind your head – Kopf einziehen",
+      "I don't mind – macht mir nichts aus"
+    ],
+    "note": "Antwort 'Not at all' = gerne, kein Problem."
+  },
+  {
+    "id": "verb-pack",
+    "english": "to pack",
+    "german": "packen",
+    "pos": "verb",
+    "example": "Have you packed your swimsuit for the trip?",
+    "exampleDe": "Hast du deinen Badeanzug für die Reise eingepackt?",
+    "cloze": "packed",
+    "usage": "pack sth; pack for sth",
+    "collocations": [
+      "pack a bag – eine Tasche packen",
+      "pack up – zusammenpacken",
+      "pack light – wenig Gepäck mitnehmen"
+    ]
+  },
+  {
+    "id": "verb-park",
+    "english": "to park",
+    "german": "parken",
+    "pos": "verb",
+    "example": "You can't park here, it's a loading zone.",
+    "exampleDe": "Hier darfst du nicht parken, das ist eine Ladezone.",
+    "cloze": "park",
+    "usage": "park + Ort",
+    "collocations": [
+      "park the car – das Auto parken",
+      "parking space – Parkplatz",
+      "parking ticket – Strafzettel"
+    ],
+    "note": "Auch Nomen: Park."
+  },
+  {
+    "id": "verb-prepare",
+    "english": "to prepare",
+    "german": "vorbereiten",
+    "pos": "verb",
+    "example": "I need to prepare for tomorrow's presentation.",
+    "exampleDe": "Ich muss mich auf die Präsentation morgen vorbereiten.",
+    "cloze": "prepare",
+    "usage": "prepare sth; prepare for sth",
+    "collocations": [
+      "prepare for – sich vorbereiten auf",
+      "prepare a meal – eine Mahlzeit zubereiten",
+      "be prepared – vorbereitet sein"
+    ]
+  },
+  {
+    "id": "verb-promise",
+    "english": "to promise",
+    "german": "versprechen",
+    "pos": "verb",
+    "example": "I promise I won't be late this time.",
+    "exampleDe": "Ich verspreche, dass ich diesmal nicht zu spät komme.",
+    "cloze": "promise",
+    "usage": "promise (sb) (that) ...; promise to do sth",
+    "collocations": [
+      "keep a promise – ein Versprechen halten",
+      "break a promise – ein Versprechen brechen",
+      "I promise – ich verspreche es"
+    ]
+  },
+  {
+    "id": "verb-protect",
+    "english": "to protect",
+    "german": "schützen",
+    "pos": "verb",
+    "example": "Wear sunscreen to protect your skin from the sun.",
+    "exampleDe": "Trag Sonnencreme, um deine Haut vor der Sonne zu schützen.",
+    "cloze": "protect",
+    "usage": "protect sb/sth (from/against sth)",
+    "collocations": [
+      "protect your data – Daten schützen",
+      "protect from – schützen vor",
+      "protect the environment – die Umwelt schützen"
+    ]
+  },
+  {
+    "id": "verb-provide",
+    "english": "to provide",
+    "german": "bereitstellen, bieten",
+    "pos": "verb",
+    "example": "The hotel provides free breakfast for all guests.",
+    "exampleDe": "Das Hotel bietet allen Gästen ein kostenloses Frühstück.",
+    "cloze": "provides",
+    "usage": "provide sth (for sb); provide sb with sth",
+    "collocations": [
+      "provide information – Informationen bereitstellen",
+      "provide a service – eine Dienstleistung anbieten",
+      "provide for – sorgen für"
+    ]
+  },
+  {
+    "id": "verb-remind",
+    "english": "to remind",
+    "german": "erinnern",
+    "pos": "verb",
+    "example": "Can you remind me to call the dentist tomorrow?",
+    "exampleDe": "Kannst du mich morgen daran erinnern, den Zahnarzt anzurufen?",
+    "cloze": "remind me",
+    "usage": "remind sb to do sth; remind sb of sth",
+    "collocations": [
+      "remind sb to – jdn erinnern",
+      "remind sb of – jdn erinnern an",
+      "that reminds me – dabei fällt mir ein"
+    ],
+    "note": "remind = jdn erinnern, remember = sich erinnern."
+  },
+  {
+    "id": "verb-repeat",
+    "english": "to repeat",
+    "german": "wiederholen",
+    "pos": "verb",
+    "example": "Sorry, could you repeat that? I didn't catch it.",
+    "exampleDe": "Entschuldigung, könnten Sie das wiederholen? Ich habe es nicht verstanden.",
+    "cloze": "repeat",
+    "usage": "repeat sth",
+    "collocations": [
+      "repeat after me – sprich mir nach",
+      "repeat yourself – sich wiederholen",
+      "history repeats itself – die Geschichte wiederholt sich"
+    ]
+  },
+  {
+    "id": "verb-rest",
+    "english": "to rest",
+    "german": "sich ausruhen",
+    "pos": "verb",
+    "example": "You should rest for a few days until your cold is gone.",
+    "exampleDe": "Du solltest dich ein paar Tage ausruhen, bis die Erkältung weg ist.",
+    "cloze": "rest",
+    "usage": "rest (up)",
+    "collocations": [
+      "take a rest – sich ausruhen",
+      "rest up – sich erholen",
+      "the rest – der Rest"
+    ],
+    "note": "Auch Nomen: Pause, Rest."
+  },
+  {
+    "id": "verb-require",
+    "english": "to require",
+    "german": "erfordern, brauchen",
+    "pos": "verb",
+    "example": "This job requires a lot of patience.",
+    "exampleDe": "Dieser Job erfordert viel Geduld.",
+    "cloze": "requires",
+    "usage": "require sth; be required to do sth",
+    "collocations": [
+      "be required – erforderlich sein",
+      "require attention – Aufmerksamkeit erfordern",
+      "as required – wie erforderlich"
+    ],
+    "note": "Formeller als need."
+  },
+  {
+    "id": "verb-shout",
+    "english": "to shout",
+    "german": "schreien, rufen",
+    "pos": "verb",
+    "example": "There's no need to shout, I'm right here.",
+    "exampleDe": "Du musst nicht schreien, ich bin ja direkt hier.",
+    "cloze": "shout",
+    "usage": "shout (at sb)",
+    "collocations": [
+      "shout at – anschreien",
+      "shout out – laut rufen",
+      "shout for help – um Hilfe rufen"
+    ],
+    "note": "shout at sb = jdn (wütend) anschreien; shout to sb = jdm etwas zurufen."
+  },
+  {
+    "id": "verb-smell",
+    "english": "to smell",
+    "german": "riechen",
+    "pos": "verb",
+    "example": "Something smells really good in the kitchen.",
+    "exampleDe": "In der Küche riecht etwas wirklich gut.",
+    "cloze": "smells",
+    "usage": "smell + Adjektiv; smell of sth",
+    "collocations": [
+      "smell like – riechen nach",
+      "smell of – riechen nach",
+      "smell good – gut riechen"
+    ]
+  },
+  {
+    "id": "verb-taste",
+    "english": "to taste",
+    "german": "schmecken",
+    "pos": "verb",
+    "example": "This soup tastes a bit too salty to me.",
+    "exampleDe": "Diese Suppe schmeckt mir ein bisschen zu salzig.",
+    "cloze": "tastes",
+    "usage": "taste + Adjektiv; taste of sth",
+    "collocations": [
+      "taste good – gut schmecken",
+      "taste like – schmecken wie",
+      "taste of – schmecken nach"
+    ]
+  },
+  {
+    "id": "verb-steal",
+    "english": "to steal",
+    "german": "stehlen",
+    "pos": "verb",
+    "example": "Someone stole my bike outside the supermarket.",
+    "exampleDe": "Jemand hat mein Fahrrad vor dem Supermarkt gestohlen.",
+    "cloze": "stole",
+    "usage": "steal sth (from sb)",
+    "collocations": [
+      "steal sth from sb – etwas von jdm stehlen",
+      "steal the show – allen die Schau stehlen"
+    ],
+    "note": "Unregelmäßig: stole – stolen. rob = Person/Ort ausrauben."
+  },
+  {
+    "id": "verb-sign",
+    "english": "to sign",
+    "german": "unterschreiben",
+    "pos": "verb",
+    "example": "Could you sign here and here, please?",
+    "exampleDe": "Könnten Sie hier und hier bitte unterschreiben?",
+    "cloze": "sign",
+    "usage": "sign sth",
+    "collocations": [
+      "sign a contract – einen Vertrag unterschreiben",
+      "sign up – sich anmelden",
+      "sign in – sich einloggen"
+    ],
+    "note": "Auch Nomen: Schild, Zeichen."
+  },
+  {
+    "id": "verb-suffer",
+    "english": "to suffer",
+    "german": "leiden",
+    "pos": "verb",
+    "example": "He suffers from back pain after sitting all day.",
+    "exampleDe": "Er leidet unter Rückenschmerzen, wenn er den ganzen Tag sitzt.",
+    "cloze": "suffers from",
+    "usage": "suffer from sth",
+    "collocations": [
+      "suffer from – leiden an",
+      "suffer a loss – einen Verlust erleiden",
+      "suffer in silence – schweigend leiden"
+    ]
+  },
+  {
+    "id": "verb-surprise",
+    "english": "to surprise",
+    "german": "überraschen",
+    "pos": "verb",
+    "example": "Her answer really surprised me.",
+    "exampleDe": "Ihre Antwort hat mich wirklich überrascht.",
+    "cloze": "surprised me",
+    "usage": "surprise sb; be surprised",
+    "collocations": [
+      "be surprised – überrascht sein",
+      "surprise party – Überraschungsparty",
+      "it surprises me – es überrascht mich"
+    ]
+  },
+  {
+    "id": "verb-tend",
+    "english": "to tend",
+    "german": "neigen, dazu tendieren",
+    "pos": "verb",
+    "example": "I tend to forget people's names right after I meet them.",
+    "exampleDe": "Ich neige dazu, Namen gleich wieder zu vergessen, wenn ich jemanden kennenlerne.",
+    "cloze": "tend to forget",
+    "usage": "tend to do sth",
+    "collocations": [
+      "tend to – dazu neigen",
+      "tends to be – ist meist"
+    ]
+  },
+  {
+    "id": "verb-thank",
+    "english": "to thank",
+    "german": "danken",
+    "pos": "verb",
+    "example": "I can't thank you enough for your help.",
+    "exampleDe": "Ich kann dir gar nicht genug für deine Hilfe danken.",
+    "cloze": "thank you",
+    "usage": "thank sb (for sth)",
+    "collocations": [
+      "thank you – danke",
+      "thank sb for – jdm danken für",
+      "thanks to – dank"
+    ]
+  },
+  {
+    "id": "verb-warn",
+    "english": "to warn",
+    "german": "warnen",
+    "pos": "verb",
+    "example": "I warned him that the road would be icy.",
+    "exampleDe": "Ich habe ihn gewarnt, dass die Straße vereist sein würde.",
+    "cloze": "warned",
+    "usage": "warn sb (about/of sth); warn sb to do sth",
+    "collocations": [
+      "warn sb about – jdn warnen vor",
+      "fair warning – Vorwarnung",
+      "warning sign – Warnzeichen"
+    ]
+  },
+  {
+    "id": "verb-waste",
+    "english": "to waste",
+    "german": "verschwenden, vergeuden",
+    "pos": "verb",
+    "example": "Let's not waste any more time arguing about it.",
+    "exampleDe": "Lass uns nicht noch mehr Zeit damit verschwenden, darüber zu streiten.",
+    "cloze": "waste",
+    "usage": "waste time/money on sth",
+    "collocations": [
+      "waste time – Zeit verschwenden",
+      "waste money – Geld verschwenden",
+      "waste of time – Zeitverschwendung"
+    ]
+  },
+  {
+    "id": "verb-apply",
+    "english": "to apply",
+    "german": "sich bewerben, anwenden",
+    "pos": "verb",
+    "example": "I'm applying for a new job at a tech company.",
+    "exampleDe": "Ich bewerbe mich auf eine neue Stelle bei einer Tech-Firma.",
+    "cloze": "applying for",
+    "usage": "apply for sth; apply to sth/sb",
+    "collocations": [
+      "apply for a job – sich bewerben",
+      "apply for a visa – ein Visum beantragen",
+      "apply to – gelten für",
+      "apply sunscreen – Sonnencreme auftragen"
+    ],
+    "note": "Achtung: sich bewerben = apply for; 'bewerben' im Sinne von Werbung machen = advertise, promote."
+  },
+  {
+    "id": "verb-belong",
+    "english": "to belong",
+    "german": "gehören, dazugehören",
+    "pos": "verb",
+    "example": "Does this jacket belong to you, or is it his?",
+    "exampleDe": "Gehört dir diese Jacke, oder ist es seine?",
+    "cloze": "belong to",
+    "usage": "belong to sb; belong in/with",
+    "collocations": [
+      "belong to – gehören",
+      "belong together – zusammengehören",
+      "feel like you belong – sich zugehörig fühlen"
+    ],
+    "note": "Keine Verlaufsform: not 'is belonging'."
+  },
+  {
+    "id": "verb-bother",
+    "english": "to bother",
+    "german": "stören, belästigen",
+    "pos": "verb",
+    "example": "Sorry to bother you, but do you have the time?",
+    "exampleDe": "Entschuldigen Sie die Störung, aber wissen Sie, wie spät es ist?",
+    "cloze": "bother",
+    "usage": "bother sb; bother to do sth",
+    "collocations": [
+      "sorry to bother you – entschuldige die Störung",
+      "can't be bothered – keine Lust haben",
+      "don't bother – lass es"
+    ],
+    "note": "I can't be bothered (UK) = ich habe keine Lust."
+  },
+  {
+    "id": "verb-compare",
+    "english": "to compare",
+    "german": "vergleichen",
+    "pos": "verb",
+    "example": "Compare a few prices before you decide.",
+    "exampleDe": "Vergleich ein paar Preise, bevor du dich entscheidest.",
+    "cloze": "Compare",
+    "usage": "compare A with/to B",
+    "collocations": [
+      "compare prices – Preise vergleichen",
+      "compared to – im Vergleich zu",
+      "compare notes – sich austauschen"
+    ]
+  },
+  {
+    "id": "verb-connect",
+    "english": "to connect",
+    "german": "verbinden, anschließen",
+    "pos": "verb",
+    "example": "How do I connect my laptop to the wifi?",
+    "exampleDe": "Wie verbinde ich meinen Laptop mit dem WLAN?",
+    "cloze": "connect",
+    "usage": "connect A to/with B",
+    "collocations": [
+      "connect to wifi – sich mit dem WLAN verbinden",
+      "connect with sb – sich mit jdm verbinden",
+      "connecting flight – Anschlussflug"
+    ]
+  },
+  {
+    "id": "verb-contain",
+    "english": "to contain",
+    "german": "enthalten",
+    "pos": "verb",
+    "example": "Does this sauce contain any nuts?",
+    "exampleDe": "Enthält diese Soße Nüsse?",
+    "cloze": "contain",
+    "usage": "contain sth",
+    "collocations": [
+      "contain nuts – Nüsse enthalten",
+      "contain information – Informationen enthalten"
+    ],
+    "note": "Keine Verlaufsform."
+  },
+  {
+    "id": "verb-create",
+    "english": "to create",
+    "german": "erstellen, schaffen",
+    "pos": "verb",
+    "example": "You need to create an account before you can order.",
+    "exampleDe": "Du musst ein Konto erstellen, bevor du bestellen kannst.",
+    "cloze": "create",
+    "usage": "create sth",
+    "collocations": [
+      "create an account – ein Konto erstellen",
+      "create a document – ein Dokument erstellen",
+      "create jobs – Arbeitsplätze schaffen"
+    ]
+  },
+  {
+    "id": "verb-deliver",
+    "english": "to deliver",
+    "german": "liefern, zustellen",
+    "pos": "verb",
+    "example": "They promised to deliver the sofa on Thursday.",
+    "exampleDe": "Sie haben versprochen, das Sofa am Donnerstag zu liefern.",
+    "cloze": "deliver",
+    "usage": "deliver sth (to sb)",
+    "collocations": [
+      "deliver a package – ein Paket zustellen",
+      "deliver a speech – eine Rede halten",
+      "free delivery – kostenlose Lieferung"
+    ]
+  },
+  {
+    "id": "verb-destroy",
+    "english": "to destroy",
+    "german": "zerstören",
+    "pos": "verb",
+    "example": "The storm destroyed half of the old town.",
+    "exampleDe": "Der Sturm hat die halbe Altstadt zerstört.",
+    "cloze": "destroyed",
+    "usage": "destroy sth",
+    "collocations": [
+      "destroy evidence – Beweise vernichten",
+      "completely destroyed – völlig zerstört"
+    ]
+  },
+  {
+    "id": "verb-forgive",
+    "english": "to forgive",
+    "german": "verzeihen",
+    "pos": "verb",
+    "example": "Please forgive me, I didn't mean to hurt you.",
+    "exampleDe": "Bitte verzeih mir, ich wollte dich nicht verletzen.",
+    "cloze": "forgive me",
+    "usage": "forgive sb (for sth)",
+    "collocations": [
+      "forgive and forget – vergeben und vergessen",
+      "forgive me – verzeih mir",
+      "I can't forgive – ich kann nicht verzeihen"
+    ],
+    "note": "Unregelmäßig: forgave – forgiven."
+  },
+  {
+    "id": "verb-handle",
+    "english": "to handle",
+    "german": "bewältigen, handhaben",
+    "pos": "verb",
+    "example": "Can you handle this on your own, or do you need help?",
+    "exampleDe": "Kannst du das allein bewältigen, oder brauchst du Hilfe?",
+    "cloze": "handle",
+    "usage": "handle sth/sb",
+    "collocations": [
+      "handle a situation – eine Situation meistern",
+      "handle with care – vorsichtig behandeln",
+      "I'll handle it – ich kümmere mich darum"
+    ],
+    "note": "Wichtig: Nomen handle = Griff."
+  },
+  {
+    "id": "verb-imagine",
+    "english": "to imagine",
+    "german": "sich vorstellen",
+    "pos": "verb",
+    "example": "Can you imagine living on a boat?",
+    "exampleDe": "Kannst du dir vorstellen, auf einem Boot zu leben?",
+    "cloze": "imagine",
+    "usage": "imagine + -ing; imagine (that) ...",
+    "collocations": [
+      "I can imagine – das kann ich mir vorstellen",
+      "just imagine – stell dir mal vor",
+      "you can't imagine – du kannst dir nicht vorstellen"
+    ],
+    "note": "Folgt ein Verb, dann mit -ing: imagine living (nicht: imagine to live)."
+  },
+  {
+    "id": "verb-lend",
+    "english": "to lend",
+    "german": "leihen, verleihen",
+    "pos": "verb",
+    "example": "Could you lend me twenty euros until Friday?",
+    "exampleDe": "Könntest du mir bis Freitag zwanzig Euro leihen?",
+    "cloze": "lend me",
+    "usage": "lend sb sth; lend sth to sb",
+    "collocations": [
+      "lend a hand – helfen",
+      "lend money – Geld leihen",
+      "lend an ear – zuhören"
+    ],
+    "note": "lend = verleihen, borrow = sich leihen. Unregelmäßig: lent – lent."
+  },
+  {
+    "id": "verb-mix",
+    "english": "to mix",
+    "german": "mischen, vermischen",
+    "pos": "verb",
+    "example": "Mix the flour and the eggs until smooth.",
+    "exampleDe": "Verrühre das Mehl mit den Eiern, bis es glatt ist.",
+    "cloze": "Mix",
+    "usage": "mix A with B; mix up",
+    "collocations": [
+      "mix up – verwechseln",
+      "mix well – gut vermischen",
+      "mix with people – unter Leute gehen"
+    ]
+  },
+  {
+    "id": "verb-pretend",
+    "english": "to pretend",
+    "german": "so tun als ob",
+    "pos": "verb",
+    "example": "Let's pretend we didn't see him.",
+    "exampleDe": "Tun wir so, als hätten wir ihn nicht gesehen.",
+    "cloze": "pretend",
+    "usage": "pretend (that) ...; pretend to do sth",
+    "collocations": [
+      "pretend to be – vorgeben zu sein",
+      "pretend not to see – so tun, als sähe man nichts"
+    ],
+    "note": "pretend heißt: so tun als ob (nicht: behaupten)."
+  },
+  {
+    "id": "verb-prove",
+    "english": "to prove",
+    "german": "beweisen, sich erweisen",
+    "pos": "verb",
+    "example": "The test results proved that he was right.",
+    "exampleDe": "Die Testergebnisse haben bewiesen, dass er recht hatte.",
+    "cloze": "proved",
+    "usage": "prove (that) ...; prove to be",
+    "collocations": [
+      "prove a point – etwas beweisen",
+      "prove wrong – widerlegen",
+      "prove to be – sich erweisen als"
+    ],
+    "note": "Unregelmäßig: proved – proved/proven."
+  }
+]
