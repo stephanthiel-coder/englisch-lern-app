@@ -6,6 +6,8 @@
 //   Within today's session it is asked again soon (see session.ts); each further "hard" in a row
 //   brings it back even sooner.
 // - "mastered" (kann ich sicher): leaves the regular review queue immediately; nothing is deleted.
+// - Known words ("gewusst") stay in review until the user marks them as mastered; the gap between
+//   reviews never exceeds maxIntervalDays (setting, default 30), so nothing disappears for months.
 //
 // Pure functions only – no storage, no UI – so the logic is fully unit-testable.
 
@@ -34,11 +36,14 @@ export interface RateOptions {
   now: number;
   /** the item was already rated "hard" earlier today – a later success must not jump ahead */
   retryToday?: boolean;
+  /** cap for the review gap in days */
+  maxIntervalDays?: number;
 }
 
-export function intervalFor(level: number, difficult: boolean): number {
+export function intervalFor(level: number, difficult: boolean, maxIntervalDays = Infinity): number {
   const base = REVIEW_STEPS[Math.min(level, REVIEW_STEPS.length - 1)];
-  return difficult ? Math.max(1, Math.round(base / 2)) : base;
+  const days = difficult ? Math.max(1, Math.round(base / 2)) : base;
+  return Math.max(1, Math.min(days, maxIntervalDays));
 }
 
 export function applyRating(state: LearningState, rating: Rating, opts: RateOptions): LearningState {
@@ -84,7 +89,7 @@ export function applyRating(state: LearningState, rating: Rating, opts: RateOpti
   if (s.difficult && s.successStreak >= SUCCESSES_TO_CLEAR_DIFFICULT) s.difficult = false;
   // first successful recall of a brand-new item stays at level 0 (= 1 day)
   s.level = state.status === 'new' || state.reps === 0 ? 0 : state.level + 1;
-  s.intervalDays = intervalFor(s.level, s.difficult);
+  s.intervalDays = intervalFor(s.level, s.difficult, opts.maxIntervalDays);
   s.nextReviewDate = addDays(today, s.intervalDays);
   return s;
 }

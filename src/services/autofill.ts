@@ -1,20 +1,11 @@
-// Suggestions for missing fields when adding an own entry.
-// 1. Offline: if the word exists in the built-in vocabulary, its content is offered.
-// 2. Online (optional): Claude API with the user's own API key, entered in the settings.
+// Optional online suggestions when adding an own entry (the offline lookup is in lexicon.ts):
+// Claude API with the user's own API key, entered in the settings.
 //    Without a key this source is simply unavailable – the app stays fully usable manually.
 
-import { findDuplicates } from '../domain/normalize';
-import type { Item, ItemContent, Pos } from '../domain/types';
+import type { ItemContent, Pos } from '../domain/types';
 
 export interface Suggestion extends Partial<ItemContent> {
   source: 'local' | 'ai';
-}
-
-export function localSuggestion(english: string, items: Item[]): Suggestion | null {
-  const match = findDuplicates(english, items.filter((i) => i.source === 'seed'))[0];
-  if (!match) return null;
-  const { german, pos, example, exampleDe, cloze, usage, collocations, note, variant } = match.item;
-  return { source: 'local', english: match.item.english, german, pos, example, exampleDe, cloze, usage, collocations, note, variant };
 }
 
 const POS_VALUES: Pos[] = ['verb', 'phrasal_verb', 'noun', 'adjective', 'adverb', 'phrase', 'collocation', 'other'];

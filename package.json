@@ -11,7 +11,8 @@
     "test": "vitest run",
     "typecheck": "tsc -b",
     "start:lan": "vite build && vite preview --host --port 4173",
-    "build:cefr": "python3 tools/build_cefr.py --raw raw-data"
+    "build:cefr": "python3 tools/build_cefr.py --raw raw-data",
+    "build:lexicon": "python3 tools/build_lexicon.py --raw raw-data"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.135.0",

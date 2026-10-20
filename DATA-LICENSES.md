@@ -10,4 +10,6 @@ Der Programmcode dieser App ist ein privates Projekt. Die mitgelieferten Wortsch
 | `public/data/cefr.json` – Bedeutungen | Ding Wörterbuch Deutsch–Englisch 1.9, Frank Richter, TU Chemnitz (https://dict.tu-chemnitz.de) | GPL v2 oder neuer |
 | `public/data/cefr.json` – Beispielsätze | Tatoeba (https://tatoeba.org) | CC BY 2.0 FR |
 
-`public/data/cefr.json` wird von `tools/build_cefr.py` aus diesen Quellen erzeugt und steht als abgeleitetes Werk unter denselben Bedingungen (Weitergabe unter CC BY-SA 4.0 bzw. GPL, mit Quellenangabe).
+| `public/data/lexicon.json` | Wiktionary (CC BY-SA 4.0), Ding (GPL v2+), Tatoeba (CC BY 2.0 FR) – wie oben | wie die jeweilige Quelle |
+
+`public/data/cefr.json` und `public/data/lexicon.json` werden von `tools/build_cefr.py` bzw. `tools/build_lexicon.py` erzeugt. `public/data/cefr.json` wird von `tools/build_cefr.py` aus diesen Quellen erzeugt und steht als abgeleitetes Werk unter denselben Bedingungen (Weitergabe unter CC BY-SA 4.0 bzw. GPL, mit Quellenangabe).

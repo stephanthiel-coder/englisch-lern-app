@@ -185,6 +185,7 @@ export async function answerCard(
   answer: IntroAction | Rating,
   opts: { durationMs?: number; quizType?: QuizType } = {},
 ): Promise<{ plan: DailyPlan; item: Item }> {
+  const { maxIntervalDays } = await getSettings();
   return db().transaction('rw', db().plans, db().items, db().logs, async () => {
     const plan = await db().plans.get(date);
     if (!plan || !plan.queue.length) throw new Error('Kein offener Lernschritt vorhanden.');
@@ -200,7 +201,7 @@ export async function answerCard(
     const result =
       kind === 'intro'
         ? answerIntro(plan, item, answer as IntroAction, date, now)
-        : answerQuiz(plan, item, answer as Rating, date, now);
+        : answerQuiz(plan, item, answer as Rating, date, now, maxIntervalDays);
     await db().items.put(result.item);
     await db().plans.put(result.plan);
     await log({
@@ -212,6 +213,22 @@ export async function answerCard(
       ts: now,
     });
     return result;
+  });
+}
+
+/**
+ * Caps review gaps that are longer than the setting (e.g. after lowering it): a known word is
+ * then due at most maxIntervalDays after its last review.
+ */
+export async function applyIntervalCap(maxIntervalDays?: number): Promise<number> {
+  const cap = maxIntervalDays ?? (await getSettings()).maxIntervalDays;
+  return db().transaction('rw', db().items, async () => {
+    const learning = await db().items.where('status').equals('learning').toArray();
+    const changed = learning
+      .filter((i) => i.nextReviewDate && i.lastReviewedAt && i.nextReviewDate > addDays(dateKey(i.lastReviewedAt), cap))
+      .map((i) => ({ ...i, nextReviewDate: addDays(dateKey(i.lastReviewedAt!), cap), intervalDays: Math.min(i.intervalDays, cap) }));
+    if (changed.length) await db().items.bulkPut(changed);
+    return changed.length;
   });
 }
 

@@ -34,7 +34,7 @@ from collections import defaultdict
 from pathlib import Path
 
 LEVELS = ("B1", "B2")
-VERSION = 1
+VERSION = 2
 
 POS_MAP = {
     "noun": "noun",
@@ -192,21 +192,32 @@ def load_ding(path: Path):
                     continue
                 tags = ["{" + t + "}" for t in re.findall(r"\{([a-z]+)", de_seg)]
                 pos = next((p for p, t in DING_TAG.items() if any(x in tags for x in t)), None)
-                if seg_no > 0 and not pos:
-                    pos = "adjective"  # participles such as "frustriert :: frustrated"
+                inflection_seg = seg_no > 0 and not pos  # untagged later segment: inflections or sub-phrases
                 if not pos:
-                    continue
+                    pos = "other"  # untagged head entries, e.g. "übrigens :: by the way"
                 # subject-area tags like [techn.] [med.] mark specialist meanings; colloquial/regional ones are fine
                 domain = any(t not in ("[ugs.]", "[Br.]", "[Am.]", "[übtr.]") for t in re.findall(r"\[[^\]]*\]", de_seg + en_seg))
-                german = re.sub(r"\{[^}]*\}|\[[^\]]*\]|\([^)]*\)|\b(jdn|jdm|jds|etw)\.", "", de_alts[0]).strip()
+                # keep jdn./etw. placeholders: "aus jdm./etw. schlau werden" reads wrong without them
+                german = re.sub(r"\{[^}]*\}|\[[^\]]*\]|\([^)]*\)", "", de_alts[0]).strip()
                 german = re.sub(r"\s+", " ", german).strip(" ,")
                 if not german or len(german) > 60:
                     continue
                 for rank, alt in enumerate(en_alts):
-                    key = norm(re.sub(r"\[[^\]]*\]|\([^)]*\)", "", alt)).removeprefix("to ")
-                    key = re.sub(r"\s+", " ", DING_PLACEHOLDER.sub("", key)).strip(" .,")
-                    if key:
-                        index[(key, pos)].append((domain, rank + seg_no * 50, len(de_alts), german))
+                    raw_key = norm(re.sub(r"\[[^\]]*\]|\([^)]*\)", "", alt))
+                    key = re.sub(r"\s+", " ", DING_PLACEHOLDER.sub("", raw_key.removeprefix("to "))).strip(" .,")
+                    if not key:
+                        continue
+                    p = pos
+                    if inflection_seg:
+                        if raw_key.startswith("to ") and " " in key:
+                            p = "verb"  # sub-phrase like "to keep in touch"
+                        elif " " in key and not re.search(r"[.?!]$", alt.strip()):
+                            p = "other"  # fixed expression like "in touch"
+                        elif " " not in key and re.search(r"(ed|ing|en)$", key):
+                            p = "adjective"  # participle like "frustrated"
+                        else:
+                            continue  # "he shields", example sentences …
+                    index[(key, p)].append((domain, rank + seg_no * 50, len(de_alts), german))
     return {k: sorted(v) for k, v in index.items()}
 
 
@@ -268,7 +279,8 @@ def cooccurrence(stem: str, sentences: list[str], pairs) -> int:
 
 
 def simplify_verb(german: str) -> str:
-    """'von einer Sachlage/Notwendigkeit überzeugen' -> 'überzeugen' (keeps a reflexive 'sich')."""
+    """'von einer Sachlage/Notwendigkeit überzeugen' -> 'überzeugen' (keeps a reflexive 'sich').
+    Only for single-word English verbs – idioms keep their full German wording."""
     words = german.split()
     if len(words) <= 3:
         return german
@@ -307,8 +319,9 @@ def choose_german(wiki_senses, ding_rows, sentences, pairs, pos: str = "") -> st
         scored.sort(key=lambda x: (x[2], x[3]))
         picked = [t for t, _, p, _ in scored if p == scored[0][2]][:3]
     out: list[str] = []
+    bare = lambda x: re.sub(r"\b(jdn|jdm|jds|etw|sich)\.?\s*", "", x).strip().lower()
     for t in picked:
-        if all(t.lower() != o.lower() for o in out) and len(", ".join(out + [t])) <= 60:
+        if all(bare(t) != bare(o) for o in out) and len(", ".join(out + [t])) <= 60:
             out.append(t)
     return ", ".join(out)
 

@@ -5,7 +5,7 @@
 import type { CefrLevel, ItemContent } from '../domain/types';
 
 /** Must match "version" in public/data/cefr.json – bump both when the data is rebuilt. */
-export const CEFR_DATA_VERSION = 1;
+export const CEFR_DATA_VERSION = 2;
 
 export interface CefrEntry extends ItemContent {
   id: string;

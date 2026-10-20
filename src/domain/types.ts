@@ -121,6 +121,8 @@ export interface Settings {
   maxReviewsPerDay: number;
   quizTypes: QuizType[];
   levelFocus: LevelFocus;
+  /** largest gap between two reviews – known words keep coming back until marked as mastered */
+  maxIntervalDays: number;
   anthropicApiKey?: string;
   anthropicModel: string;
 }
@@ -131,6 +133,7 @@ export const DEFAULT_SETTINGS: Settings = {
   maxReviewsPerDay: 150,
   quizTypes: ['de-en', 'en-de', 'cloze'],
   levelFocus: 'path',
+  maxIntervalDays: 30,
   anthropicModel: 'claude-opus-5-5',
 };
 

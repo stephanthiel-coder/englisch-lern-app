@@ -110,3 +110,34 @@ export function computeStats(items: Item[], logs: ReviewLog[], today: string, we
     }),
   };
 }
+
+export interface DailySummary {
+  /** new words worked on today for the first time */
+  newLearned: number;
+  /** quiz answers "gewusst" (distinct words) – they stay in review */
+  known: number;
+  /** words rated "fällt mir schwer" today (distinct) */
+  hard: number;
+  /** words marked "kann ich sicher" today (distinct) */
+  mastered: number;
+  /** all words currently in review (gewusst or difficult, not yet mastered) */
+  inReview: number;
+  /** of those: due today or earlier */
+  dueNow: number;
+}
+
+/** Today's evaluation for the home screen, computed from the stored learning history. */
+export function dailySummary(items: Item[], logs: ReviewLog[], today: string): DailySummary {
+  const todays = logs.filter((l) => l.date === today);
+  const distinct = (pred: (l: ReviewLog) => boolean) => new Set(todays.filter(pred).map((l) => l.itemId)).size;
+  const masteredIds = new Set(todays.filter((l) => l.rating === 'mastered').map((l) => l.itemId));
+  const hardIds = new Set(todays.filter((l) => l.rating === 'hard').map((l) => l.itemId));
+  return {
+    newLearned: items.filter((i) => i.firstLearnedAt != null && dateKey(i.firstLearnedAt) === today).length,
+    known: distinct((l) => l.rating === 'good' && !masteredIds.has(l.itemId) && !hardIds.has(l.itemId)),
+    hard: [...hardIds].filter((id) => !masteredIds.has(id)).length,
+    mastered: masteredIds.size,
+    inReview: items.filter((i) => i.status === 'learning').length,
+    dueNow: items.filter((i) => i.status === 'learning' && !!i.nextReviewDate && i.nextReviewDate <= today).length,
+  };
+}

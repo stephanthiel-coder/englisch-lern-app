@@ -204,3 +204,17 @@ describe('own entries', () => {
     expect((await repo.getItem(first.id))!.german).toBe('meine Bedeutung');
   });
 });
+
+describe('interval cap', () => {
+  it('pulls reviews that are scheduled too far ahead back to the cap', async () => {
+    const plan = await repo.getOrCreatePlan();
+    const id = plan.newIds[0];
+    const { getDB } = await import('../src/db/db');
+    const item = (await repo.getItem(id))!;
+    const last = Date.now();
+    await getDB().items.put({ ...item, status: 'learning', lastReviewedAt: last, nextReviewDate: addDays(today(), 90), intervalDays: 90 });
+    expect(await repo.applyIntervalCap(14)).toBe(1);
+    expect((await repo.getItem(id))!.nextReviewDate).toBe(addDays(dateKey(last), 14));
+    expect(await repo.applyIntervalCap(14)).toBe(0);
+  });
+});

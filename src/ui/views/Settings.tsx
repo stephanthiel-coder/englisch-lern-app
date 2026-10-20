@@ -93,6 +93,28 @@ export function Settings() {
             <option value="B1B2">B1 und B2 (erst B1, dann B2)</option>
           </select>
         </label>
+        <label className="settings-full">
+          <span className="label">Gewusste Wörter spätestens wiederholen nach</span>
+          <select
+            value={draft.maxIntervalDays}
+            onChange={async (e) => {
+              const days = Number(e.target.value);
+              await save({ maxIntervalDays: days });
+              const n = await repo.applyIntervalCap(days);
+              if (n) toast(`${n} Wiederholungen vorgezogen`);
+              await refresh();
+            }}
+          >
+            <option value={7}>7 Tagen</option>
+            <option value={14}>14 Tagen</option>
+            <option value={30}>30 Tagen (empfohlen)</option>
+            <option value={60}>60 Tagen</option>
+          </select>
+        </label>
+        <p className="muted small">
+          Gewusste Wörter bleiben „In Wiederholung“ und kommen mit wachsendem Abstand (1, 2, 4, 7, 14 … Tage, höchstens wie hier eingestellt) immer wieder – so lange, bis du sie
+          als „Kann ich sicher“ markierst.
+        </p>
         <p className="muted small">Änderungen gelten ab dem nächsten Lerntag – der heutige Plan bleibt unverändert. Mehr neue Inhalte heute: nach Abschluss „+ 10 weitere“.</p>
         <p className="label">Abfragearten</p>
         <div className="row-actions">

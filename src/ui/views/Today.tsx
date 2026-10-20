@@ -1,12 +1,13 @@
 import { useState } from 'react';
 import { formatDate } from '../../domain/dates';
 import { planProgress } from '../../domain/plan';
+import { dailySummary } from '../../domain/stats';
 import * as repo from '../../services/repo';
 import { ProgressBar } from '../components';
 import { navigate, useApp } from '../store';
 
 export function Today({ onAdd }: { onAdd: () => void }) {
-  const { plan, byId, items, refresh, setPlan, toast, today } = useApp();
+  const { plan, byId, items, logs, refresh, setPlan, toast, today } = useApp();
   const [busy, setBusy] = useState(false);
   if (!plan) return null;
 
@@ -16,6 +17,8 @@ export function Today({ onAdd }: { onAdd: () => void }) {
   const difficultToday = plan.reviewIds.filter((id) => byId.get(id)?.difficult).length;
   const difficultTotal = items.filter((i) => i.difficult && i.status !== 'mastered').length;
   const mastered = items.filter((i) => i.status === 'mastered').length;
+  const summary = dailySummary(items, logs, today);
+  const activeToday = summary.newLearned + summary.known + summary.hard + summary.mastered > 0;
   const newLeft = items.filter((i) => i.source === 'seed' && i.status === 'new').length;
   const started = progress.done > 0 || plan.queue.length < plan.newIds.length * 2 + plan.customIds.length * 2 + plan.reviewIds.length;
   const queuedOwn = items.filter((i) => i.source === 'custom' && i.status === 'new' && i.queuedFrom && i.queuedFrom > today).length;
@@ -88,7 +91,35 @@ export function Today({ onAdd }: { onAdd: () => void }) {
         )}
       </section>
 
+      {activeToday && (
+        <section className="card summary-card">
+          <h2>Tagesauswertung</h2>
+          <div className="summary-grid">
+            <div className="summary-cell">
+              <span className="summary-num">{summary.newLearned}</span>
+              <span className="summary-label">neu gelernt</span>
+            </div>
+            <div className="summary-cell good">
+              <span className="summary-num">{summary.known}</span>
+              <span className="summary-label">gewusst → bleiben in Wiederholung</span>
+            </div>
+            <div className="summary-cell hard">
+              <span className="summary-num">{summary.hard}</span>
+              <span className="summary-label">fielen schwer</span>
+            </div>
+            <div className="summary-cell mastered">
+              <span className="summary-num">{summary.mastered}</span>
+              <span className="summary-label">sicher beherrscht</span>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="tiles">
+        <button className="tile" onClick={() => navigate('dictionary', 'learning')}>
+          <span className="tile-num">{summary.inReview}</span>
+          <span className="tile-label">In Wiederholung</span>
+        </button>
         <button className="tile" onClick={() => navigate('dictionary', 'difficult')}>
           <span className="tile-num">{difficultTotal}</span>
           <span className="tile-label">Schwierige Wörter</span>
@@ -102,6 +133,9 @@ export function Today({ onAdd }: { onAdd: () => void }) {
           <span className="tile-label">Eigene Vokabeln</span>
         </button>
       </section>
+      {summary.inReview > 0 && summary.dueNow === 0 && progress.complete && (
+        <p className="muted small center">Alle {summary.inReview} Wörter in Wiederholung kommen an den nächsten Tagen wieder dran – bis du sie als „sicher“ markierst.</p>
+      )}
 
       <button className="btn btn-add" onClick={onAdd}>
         + Eigene Vokabel hinzufügen

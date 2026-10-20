@@ -153,3 +153,23 @@ describe('stats', () => {
     expect(computeStreak(days, '2026-03-12').current).toBe(0);
   });
 });
+
+describe('daily summary', () => {
+  it('counts today\'s new, known, hard and mastered words and all words in review', async () => {
+    const { dailySummary } = await import('../src/domain/stats');
+    const today = '2026-03-10';
+    const ts = new Date(2026, 2, 10, 9).getTime();
+    const a = makeItem({ id: 'a', status: 'learning', firstLearnedAt: ts, nextReviewDate: '2026-03-11' });
+    const b = makeItem({ id: 'b', status: 'learning', nextReviewDate: '2026-03-10' });
+    const c = makeItem({ id: 'c', status: 'mastered' });
+    const d = makeItem({ id: 'd', status: 'learning', nextReviewDate: '2026-03-12' });
+    const logs = [
+      { itemId: 'a', ts, date: today, kind: 'quiz' as const, rating: 'good' as const },
+      { itemId: 'b', ts, date: today, kind: 'quiz' as const, rating: 'hard' as const },
+      { itemId: 'b', ts, date: today, kind: 'quiz' as const, rating: 'good' as const },
+      { itemId: 'c', ts, date: today, kind: 'quiz' as const, rating: 'mastered' as const },
+      { itemId: 'd', ts, date: '2026-03-09', kind: 'quiz' as const, rating: 'good' as const },
+    ];
+    expect(dailySummary([a, b, c, d], logs, today)).toEqual({ newLearned: 1, known: 1, hard: 1, mastered: 1, inReview: 3, dueNow: 1 });
+  });
+});

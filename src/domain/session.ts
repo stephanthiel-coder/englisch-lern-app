@@ -46,10 +46,10 @@ export function answerIntro(plan: DailyPlan, item: Item, action: IntroAction, to
 }
 
 /** Quiz card: apply spaced repetition and possibly re-insert the card later today. */
-export function answerQuiz(plan: DailyPlan, item: Item, rating: Rating, today: string, now: number): StepResult {
+export function answerQuiz(plan: DailyPlan, item: Item, rating: Rating, today: string, now: number, maxIntervalDays?: number): StepResult {
   const current = plan.queue[0];
   const retryToday = plan.hardTodayIds.includes(item.id);
-  const next: Item = { ...item, ...applyRating(item, rating, { today, now, retryToday }), updatedAt: now };
+  const next: Item = { ...item, ...applyRating(item, rating, { today, now, retryToday, maxIntervalDays }), updatedAt: now };
   let queue = plan.queue.slice(1);
   let doneIds = plan.doneIds;
   let hardTodayIds = plan.hardTodayIds;

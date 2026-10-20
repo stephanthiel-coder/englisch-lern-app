@@ -1,10 +1,12 @@
-// Add / edit an entry. Includes duplicate detection, offline suggestions from the built-in
-// vocabulary and optional AI suggestions (Claude API, only with the user's own key).
+// Add / edit an entry. Quick add: type ONE English or German word – meaning, part of speech and
+// an example sentence are filled in from the offline dictionary (no internet, no AI). Includes
+// duplicate detection and optional AI suggestions (Claude API, only with the user's own key).
 
-import { useMemo, useState, type FormEvent } from 'react';
+import { useDeferredValue, useEffect, useMemo, useState, type FormEvent } from 'react';
 import { findDuplicates } from '../../domain/normalize';
 import { POS_LABELS, STATUS_LABELS, type Item, type Pos } from '../../domain/types';
-import { aiSuggestion, localSuggestion, type Suggestion } from '../../services/autofill';
+import { aiSuggestion, type Suggestion } from '../../services/autofill';
+import { loadLexicon, searchLexicon, type LexiconIndex, type Suggestion as LexSuggestion } from '../../services/lexicon';
 import * as repo from '../../services/repo';
 import { Modal } from '../components';
 import { useApp } from '../store';
@@ -40,7 +42,13 @@ function fromItem(i?: Item, prefill = ''): FormState {
 export function ItemForm({ editId, prefill, onClose, onOpen }: { editId?: string; prefill?: string; onClose: () => void; onOpen: (id: string) => void }) {
   const { byId, items, settings, refresh, toast } = useApp();
   const editing = editId ? byId.get(editId) : undefined;
-  const [f, setF] = useState<FormState>(() => fromItem(editing, prefill));
+  const [f, setF] = useState<FormState>(() => fromItem(editing));
+  // quick add (new entries only)
+  const [query, setQuery] = useState(editing ? '' : (prefill ?? ''));
+  const [picked, setPicked] = useState(false);
+  const [lexicon, setLexicon] = useState<LexiconIndex | null>(null);
+  const [lexError, setLexError] = useState(false);
+  const deferredQuery = useDeferredValue(query);
   const [mode, setMode] = useState<repo.PlanMode>('next');
   const [distinct, setDistinct] = useState(false);
   const [suggestion, setSuggestion] = useState<Suggestion | null>(null);
@@ -53,7 +61,23 @@ export function ItemForm({ editId, prefill, onClose, onOpen }: { editId?: string
   const set = <K extends keyof FormState>(k: K, v: FormState[K]) => setF((s) => ({ ...s, [k]: v }));
   const dups = useMemo(() => (f.english.trim().length > 1 ? findDuplicates(f.english, items, editId) : []), [f.english, items, editId]);
   const exactDup = dups.find((d) => d.exact);
-  const local = useMemo(() => (!editing && f.english.trim().length > 1 ? localSuggestion(f.english, items) : null), [f.english, items, editing]);
+  const lookup = useMemo(() => (editing || picked ? [] : searchLexicon(lexicon, deferredQuery, items)), [editing, picked, lexicon, deferredQuery, items]);
+
+  useEffect(() => {
+    if (editing) return;
+    loadLexicon().then(setLexicon, () => setLexError(true));
+  }, [editing]);
+
+  function pick(s: LexSuggestion) {
+    apply({ ...s, source: 'local' });
+    setPicked(true);
+    setQuery(s.matched === 'en' ? s.english : query);
+  }
+
+  function takeQueryAs(lang: 'en' | 'de') {
+    set(lang === 'en' ? 'english' : 'german', query.trim());
+    setPicked(true);
+  }
 
   function apply(s: Suggestion) {
     setF((cur) => ({
@@ -137,18 +161,86 @@ export function ItemForm({ editId, prefill, onClose, onOpen }: { editId?: string
     <Modal title={editing ? 'Eintrag bearbeiten' : 'Eigene Vokabel hinzufügen'} onClose={onClose}>
       <form className="form" onSubmit={submit}>
         {editing?.source === 'seed' && <p className="info">Dieser Eintrag stammt aus dem App-Wortschatz. Deine Änderungen werden bei künftigen Inhalts-Updates nicht überschrieben.</p>}
+
+        {!editing && (
+          <div className="quick-add">
+            <label>
+              <span>Wort eingeben – Englisch oder Deutsch</span>
+              <input
+                autoFocus
+                className="quick-input"
+                value={query}
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  setPicked(false);
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && lookup[0]) {
+                    e.preventDefault();
+                    pick(lookup[0]);
+                  }
+                }}
+                placeholder="z. B. negotiate oder verhandeln"
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="none"
+                spellCheck={false}
+                enterKeyHint="search"
+              />
+            </label>
+            {!picked && query.trim().length > 1 && (
+              <>
+                {!lexicon && !lexError && <p className="muted small">Wörterbuch wird geladen …</p>}
+                {lexError && <p className="muted small">Das Offline-Wörterbuch konnte nicht geladen werden – bitte Felder selbst ausfüllen.</p>}
+                {lookup.length > 0 ? (
+                  <ul className="lookup-list" role="listbox" aria-label="Vorschläge">
+                    {lookup.map((s, i) => (
+                      <li key={`${s.english}-${s.pos}-${i}`}>
+                        <button type="button" className="lookup" onClick={() => pick(s)}>
+                          <span className="lookup-main">
+                            <strong lang="en">{s.english}</strong> <span className="muted">– {s.german}</span>
+                          </span>
+                          <span className="lookup-meta">
+                            {POS_LABELS[s.pos]}
+                            {s.existingId && <span className="badge badge-learning">schon im Wörterbuch</span>}
+                          </span>
+                          {s.example && (
+                            <span className="lookup-ex" lang="en">
+                              {s.example}
+                            </span>
+                          )}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  lexicon && (
+                    <div className="lookup-none">
+                      <p className="small muted">Nicht im Offline-Wörterbuch gefunden. Übernehmen als:</p>
+                      <div className="row-actions">
+                        <button type="button" className="btn btn-small" onClick={() => takeQueryAs('en')}>
+                          Englisch
+                        </button>
+                        <button type="button" className="btn btn-small" onClick={() => takeQueryAs('de')}>
+                          Deutsch
+                        </button>
+                      </div>
+                    </div>
+                  )
+                )}
+              </>
+            )}
+            {picked && <p className="small ok-text">✓ Ausgefüllt – bitte kurz prüfen und speichern.</p>}
+          </div>
+        )}
+
         <label>
           <span>Englisches Wort oder Ausdruck *</span>
-          <input autoFocus value={f.english} onChange={(e) => set('english', e.target.value)} placeholder="z. B. to figure out" lang="en" required />
+          <input value={f.english} onChange={(e) => set('english', e.target.value)} placeholder="z. B. to figure out" lang="en" required />
         </label>
 
-        {!editing && f.english.trim().length > 1 && (
+        {!editing && f.english.trim().length > 1 && settings.anthropicApiKey && (
           <div className="assist">
-            {local && !exactDup && (
-              <button type="button" className="btn btn-small" onClick={() => apply(local)}>
-                ⤓ Vorschlag aus dem App-Wortschatz übernehmen
-              </button>
-            )}
             {settings.anthropicApiKey ? (
               <button type="button" className="btn btn-small" onClick={askAi} disabled={aiBusy}>
                 {aiBusy ? 'KI ergänzt …' : '✨ Mit KI ergänzen (online)'}

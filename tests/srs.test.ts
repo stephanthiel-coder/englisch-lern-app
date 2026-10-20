@@ -73,3 +73,17 @@ describe('spaced repetition', () => {
     expect(isDue(s, '2026-04-01')).toBe(true);
   });
 });
+
+describe('known words keep coming back until mastered', () => {
+  it('never leaves review and never exceeds the interval cap', () => {
+    let s = applyRating(initialLearningState(), 'good', { ...opts, maxIntervalDays: 30 });
+    for (let i = 0; i < 20; i++) {
+      s = applyRating(s, 'good', { ...opts, maxIntervalDays: 30 });
+      expect(s.status).toBe('learning');
+      expect(s.nextReviewDate).toBeDefined();
+      expect(s.intervalDays).toBeLessThanOrEqual(30);
+    }
+    expect(s.intervalDays).toBe(30);
+    expect(applyRating(s, 'good', { ...opts, maxIntervalDays: 7 }).intervalDays).toBe(7);
+  });
+});

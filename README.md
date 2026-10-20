@@ -92,6 +92,16 @@ Die Qualität ist gut, aber automatisch: Einzelne Bedeutungen oder Beispielsätz
 
 In der App: Wörterbuch-Filter **B1**/**B2**, Stufen-Kennzeichnung an jedem Eintrag, Fortschritt je Stufe in der Statistik und unter Einstellungen → „Neue Wörter aus“ die Wahl zwischen Alltagsenglisch-Pfad (danach B1, dann B2), nur B1, nur B2 oder B1+B2.
 
+## Eigene Vokabeln: ein Wort genügt (offline, ohne KI)
+
+Beim Hinzufügen reicht ein englisches **oder** deutsches Wort bzw. eine Redewendung. Die App schlägt passende Einträge vor (Bedeutung, Wortart, Beispielsatz mit Übersetzung); ein Tipp darauf füllt alle Felder aus, danach kann alles bearbeitet werden. Gesucht wird zuerst im App-Wortschatz (markiert mit „schon im Wörterbuch“), dann im Offline-Nachschlagewerk `public/data/lexicon.json` mit rund 30.800 Einträgen, darunter etwa 10.000 Redewendungen und Phrasal Verbs.
+
+Das Nachschlagewerk erzeugt `tools/build_lexicon.py` aus denselben freien Quellen wie das B1/B2-Wörterbuch. Aufgenommen werden alle englischen Stichwörter aus Wiktionary/Ding, die in Alltagssätzen (Tatoeba) tatsächlich vorkommen: Wörter mindestens 3-mal, Wendungen mindestens 2-mal. Die Datei wird beim ersten Öffnen des Formulars geladen und für die Offline-Nutzung zwischengespeichert. Neu erzeugen: `npm run build:lexicon` (nach `sh tools/download_sources.sh raw-data`).
+
+## Wiederholung bis „sicher“
+
+Gewusste Wörter bleiben „In Wiederholung“ und kommen immer wieder: mit wachsendem Abstand (1, 2, 4, 7, 14 … Tage), aber höchstens nach der eingestellten Zeit (Einstellungen → „Gewusste Wörter spätestens wiederholen nach“, Standard 30 Tage). So geht es weiter, bis du sie als „Kann ich sicher“ markierst. Die Startseite zeigt die Tagesauswertung (neu gelernt, gewusst, schwer, sicher) und die Gesamtzahl „In Wiederholung“.
+
 ## Wortschatz erweitern
 
 Neue Einträge in die passende Datei unter `src/data/seed/` schreiben, prüfen mit `node scripts/validate-seed.mjs src/data/seed/<datei>.json <präfix>`, dann `SEED_VERSION` in `src/data/seed/index.ts` erhöhen. Bestehende Lernstände bleiben erhalten; von dir bearbeitete Einträge werden nicht überschrieben.

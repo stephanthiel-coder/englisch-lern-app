@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { requestPersistentStorage, syncCefr, syncSeed } from './services/repo';
+import { applyIntervalCap, requestPersistentStorage, syncCefr, syncSeed } from './services/repo';
 import { App } from './ui/App';
 import './ui/styles.css';
 
@@ -15,6 +15,11 @@ async function start() {
     await syncCefr();
   } catch (e) {
     console.warn('B1/B2 dictionary not loaded yet', e);
+  }
+  try {
+    await applyIntervalCap();
+  } catch (e) {
+    console.warn(e);
   }
   // ask the browser not to evict our data under storage pressure
   void requestPersistentStorage();
