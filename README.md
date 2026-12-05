@@ -15,7 +15,9 @@ Für die Entwicklung: `npm run dev` (ohne Offline-Modus). Tests: `npm test`. Typ
 
 **Als App installieren:** http://localhost:4173 in Chrome/Edge öffnen → Installieren-Symbol in der Adressleiste (bzw. Menü → „App installieren“). In Safari (macOS): Ablage → „Zum Dock hinzufügen“. Die App läuft dann in einem eigenen Fenster und funktioniert offline. Der lokale Server muss nur beim ersten Öffnen und für Updates laufen.
 
-**Dauerhaft im Internet erreichbar machen (optional, nicht eingerichtet):** Der Ordner `dist/` nach `npm run build` ist eine rein statische Website und kann kostenlos z. B. über GitHub Pages, Netlify oder Cloudflare Pages veröffentlicht werden. Achtung: Die Lerndaten liegen trotzdem nur im jeweiligen Browser – eine andere Adresse bedeutet einen anderen (leeren) Speicher. Vorher Lernstand exportieren und dort wiederherstellen.
+**Online-Version:** https://stephanthiel-coder.github.io/englisch-lern-app/ – aktualisieren mit `npm run deploy` (baut, testet und veröffentlicht `dist/` auf dem Branch `gh-pages`).
+
+**Andere Hosting-Möglichkeiten:** Der Ordner `dist/` nach `npm run build` ist eine rein statische Website und kann kostenlos z. B. über GitHub Pages, Netlify oder Cloudflare Pages veröffentlicht werden. Achtung: Die Lerndaten liegen trotzdem nur im jeweiligen Browser – eine andere Adresse bedeutet einen anderen (leeren) Speicher. Vorher Lernstand exportieren und dort wiederherstellen.
 
 ## Technik
 
