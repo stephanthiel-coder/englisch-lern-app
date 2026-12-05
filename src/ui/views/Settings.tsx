@@ -3,11 +3,12 @@ import { parseBackup, summarizeBackup, type Backup, type BackupSummary } from '.
 import { formatDate, dateKey } from '../../domain/dates';
 import type { MergePlan } from '../../domain/backup';
 import { exportCsv } from '../../domain/csv';
-import type { LevelFocus, QuizType, Settings as S } from '../../domain/types';
+import { LEVEL_OPTIONS, type LevelFocus, type QuizType, type Settings as S } from '../../domain/types';
 import * as repo from '../../services/repo';
 import { downloadFile, Modal, readFile } from '../components';
 import { useApp } from '../store';
 import { CsvImport } from './CsvImport';
+import { SyncSettings } from './SyncSettings';
 
 export function Settings() {
   const { settings, items, refresh, toast } = useApp();
@@ -86,10 +87,18 @@ export function Settings() {
         </div>
         <label className="settings-full">
           <span className="label">Neue Wörter aus</span>
-          <select value={draft.levelFocus} onChange={(e) => save({ levelFocus: e.target.value as LevelFocus })}>
-            <option value="path">Alltagsenglisch, danach B1- und B2-Wortschatz (empfohlen)</option>
-            <option value="B1">Nur B1-Wortschatz</option>
-            <option value="B2">Nur B2-Wortschatz</option>
+          <select
+            value={draft.levelFocus}
+            onChange={async (e) => {
+              await repo.changeLearningFocus({ levelFocus: e.target.value as LevelFocus });
+              await refresh();
+            }}
+          >
+            {LEVEL_OPTIONS.map((o) => (
+              <option key={o.value} value={o.value}>
+                {o.label} – {o.hint}
+              </option>
+            ))}
             <option value="B1B2">B1 und B2 (erst B1, dann B2)</option>
           </select>
         </label>
@@ -115,7 +124,7 @@ export function Settings() {
           Gewusste Wörter bleiben „In Wiederholung“ und kommen mit wachsendem Abstand (1, 2, 4, 7, 14 … Tage, höchstens wie hier eingestellt) immer wieder – so lange, bis du sie
           als „Kann ich sicher“ markierst.
         </p>
-        <p className="muted small">Änderungen gelten ab dem nächsten Lerntag – der heutige Plan bleibt unverändert. Mehr neue Inhalte heute: nach Abschluss „+ 10 weitere“.</p>
+        <p className="muted small">Stufe und Tempo kannst du auch direkt auf der Startseite wählen; sie gelten sofort für die heute noch nicht begonnenen neuen Wörter. Die übrigen Werte gelten ab dem nächsten Lerntag.</p>
         <p className="label">Abfragearten</p>
         <div className="row-actions">
           {(
@@ -132,11 +141,12 @@ export function Settings() {
         </div>
       </section>
 
+      <SyncSettings />
+
       <section className="card">
         <h2>Daten sichern & importieren</h2>
         <div className="notice">
-          <strong>Deine Daten werden ausschließlich lokal in diesem Browser gespeichert</strong> (IndexedDB). Es gibt keine Cloud-Sicherung und keine Synchronisierung zwischen
-          Geräten. Wenn Browserdaten gelöscht werden (z. B. „Verlauf/Websitedaten löschen“), ist der Lernstand ohne Export verloren. Exportiere deshalb regelmäßig eine
+          <strong>Ohne Sync werden deine Daten ausschließlich lokal in diesem Browser gespeichert</strong> (IndexedDB). Mit eingerichtetem Sync liegt zusätzlich eine verschlüsselte Kopie online. Wenn Browserdaten gelöscht werden (z. B. „Verlauf/Websitedaten löschen“), ist der Lernstand ohne Export verloren. Exportiere deshalb regelmäßig eine
           Sicherung.
           <br />
           <span className="small">
@@ -225,13 +235,13 @@ export function Settings() {
       <section className="card">
         <h2>Über diese App</h2>
         <p className="muted small">
-          {items.filter((i) => i.source === 'seed').length} Lerninhalte im App-Wortschatz (davon {items.filter((i) => i.cefr === 'B1').length} B1, {items.filter((i) => i.cefr === 'B2').length} B2) · {items.filter((i) => i.source === 'custom').length} eigene · Version 1.0 · funktioniert offline,
+          {items.filter((i) => i.source === 'seed').length} Lerninhalte im App-Wortschatz (davon {(['A1', 'A2', 'B1', 'B2'] as const).map((l) => `${items.filter((i) => i.cefr === l).length} ${l}`).join(', ')}) · {items.filter((i) => i.source === 'custom').length} eigene · Version 1.0 · funktioniert offline,
           installierbar als App (Browser-Menü „Installieren“ bzw. „Zum Dock/Home-Bildschirm hinzufügen“).
         </p>
       </section>
 
       <section className="card">
-        <h2>Quellen des B1/B2-Wörterbuchs</h2>
+        <h2>Quellen des Stufen-Wörterbuchs (A1–B2)</h2>
         <p className="muted small">
           Ohne KI und ohne Internet erstellt (Skript <code>tools/build_cefr.py</code>) aus freien Daten: CEFR-J Wordlist 1.5 (Yukio Tono, Tokyo University of Foreign Studies) für die
           Stufen · Wiktionary (CC BY-SA 4.0, über kaikki.org) und Ding-Wörterbuch der TU Chemnitz (GPL) für Bedeutungen · Tatoeba (CC BY 2.0 FR) für Beispielsätze. Bedeutungen und

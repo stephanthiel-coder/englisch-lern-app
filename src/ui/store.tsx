@@ -5,6 +5,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { dateKey } from '../domain/dates';
 import type { DailyPlan, Item, ReviewLog, Settings } from '../domain/types';
 import * as repo from '../services/repo';
+import { useAutoSync, type SyncStatus } from './useAutoSync';
 
 interface AppData {
   ready: boolean;
@@ -19,6 +20,7 @@ interface AppData {
   setPlan: (p: DailyPlan) => void;
   toast: (msg: string) => void;
   toastMsg: string | null;
+  sync: { status: SyncStatus; syncNow: () => Promise<void> };
 }
 
 const Ctx = createContext<AppData | null>(null);
@@ -63,6 +65,8 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
     };
   }, [refresh, state.today]);
 
+  const sync = useAutoSync(refresh);
+
   const toast = useCallback((msg: string) => {
     setToastMsg(msg);
     window.setTimeout(() => setToastMsg((m) => (m === msg ? null : m)), 3200);
@@ -82,8 +86,9 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
       setPlan: (plan) => setState((s) => ({ ...s, plan })),
       toast,
       toastMsg,
+      sync,
     }),
-    [state, error, refresh, toast, toastMsg],
+    [state, error, refresh, toast, toastMsg, sync],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

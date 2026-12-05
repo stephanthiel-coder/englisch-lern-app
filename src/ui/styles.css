@@ -1322,6 +1322,100 @@ label.radio input {
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
 }
 
+/* ---------- sync ---------- */
+
+.sync-setup {
+  display: grid;
+  gap: 1.1rem;
+}
+.sync-join {
+  display: flex;
+  gap: 0.5rem;
+}
+.sync-join input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+  font-family: ui-monospace, Menlo, monospace;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.sync-status {
+  margin: 0 0 0.8rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--good);
+}
+.sync-status.error {
+  color: var(--hard);
+}
+.sync-status.syncing {
+  color: var(--muted);
+}
+.sync-code-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.sync-code {
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  padding: 0.4rem 0.7rem;
+  font-family: ui-monospace, Menlo, monospace;
+}
+
+/* ---------- level & pace ---------- */
+
+.level-card {
+  padding: 1rem 1.1rem;
+}
+.level-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+}
+.level-head .label {
+  margin: 0;
+}
+.level-head .muted {
+  text-align: right;
+}
+.pace-head {
+  margin-top: 0.8rem;
+}
+.segmented {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+.seg {
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+.seg.active {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.seg:disabled {
+  cursor: default;
+}
+
 /* ---------- daily summary ---------- */
 
 .summary-grid {

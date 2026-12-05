@@ -16,6 +16,10 @@ describe('cefr.json', () => {
     expect(data.version).toBe(CEFR_DATA_VERSION);
   });
 
+  it('covers all levels A1–B2', () => {
+    for (const level of ['A1', 'A2', 'B1', 'B2'] as const) expect(data.entries.filter((e) => e.level === level).length).toBeGreaterThan(800);
+  });
+
   it('contains thousands of B1 and B2 entries with German meanings', () => {
     const b1 = data.entries.filter((e) => e.level === 'B1').length;
     const b2 = data.entries.filter((e) => e.level === 'B2').length;
@@ -74,5 +78,32 @@ describe('sync into the database', { timeout: 120_000 }, () => {
     const byId = new Map(items.map((i) => [i.id, i]));
     expect(b2.newIds).toHaveLength(25);
     expect(b2.newIds.every((id) => byId.get(id)!.cefr === 'B2')).toBe(true);
+  });
+});
+
+describe('changing level and pace applies to today right away', { timeout: 120_000 }, () => {
+  let n = 0;
+  beforeEach(async () => {
+    setDB(new AppDB(`focus-${++n}`));
+    await repo.syncSeed();
+    await repo.syncCefrData(data);
+  });
+  afterEach(() => setDB(null));
+
+  it('keeps started words and swaps the rest for the chosen level', async () => {
+    const plan = await repo.getOrCreatePlan();
+    expect(plan.newIds).toHaveLength(25);
+    await repo.answerCard(plan.date, 'intro', 'continue'); // first new word started
+    const started = plan.queue[0].itemId;
+
+    const a1 = await repo.changeLearningFocus({ levelFocus: 'A1', newPerDay: 10 });
+    const byId = new Map((await repo.getAllItems()).map((i) => [i.id, i]));
+    expect(a1.newIds).toHaveLength(10);
+    expect(a1.newIds).toContain(started);
+    expect(a1.newIds.filter((id) => id !== started).every((id) => byId.get(id)!.cefr === 'A1')).toBe(true);
+    // every planned new word has its cards, nothing from the old selection is left over
+    for (const id of a1.newIds) expect(a1.queue.some((q) => q.itemId === id)).toBe(true);
+    expect(a1.queue.every((q) => a1.newIds.includes(q.itemId) || a1.reviewIds.includes(q.itemId) || a1.customIds.includes(q.itemId))).toBe(true);
+    expect((await repo.getSettings()).levelFocus).toBe('A1');
   });
 });

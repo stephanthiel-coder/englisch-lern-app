@@ -4,7 +4,7 @@ import { isPhrase, type Item } from '../../domain/types';
 import { PosTag, StatusBadge } from '../components';
 import { navigate, useApp } from '../store';
 
-type Filter = 'all' | 'new' | 'learning' | 'difficult' | 'mastered' | 'custom' | 'b1' | 'b2' | 'verb' | 'noun' | 'adjective' | 'phrase';
+type Filter = 'all' | 'new' | 'learning' | 'difficult' | 'mastered' | 'custom' | 'a1' | 'a2' | 'b1' | 'b2' | 'verb' | 'noun' | 'adjective' | 'phrase';
 
 const FILTERS: { id: Filter; label: string; test: (i: Item) => boolean }[] = [
   { id: 'all', label: 'Alle', test: () => true },
@@ -13,6 +13,8 @@ const FILTERS: { id: Filter; label: string; test: (i: Item) => boolean }[] = [
   { id: 'difficult', label: 'Schwierig', test: (i) => i.difficult && i.status !== 'mastered' },
   { id: 'mastered', label: 'Sicher beherrscht', test: (i) => i.status === 'mastered' },
   { id: 'custom', label: 'Eigene', test: (i) => i.source === 'custom' },
+  { id: 'a1', label: 'A1', test: (i) => i.cefr === 'A1' },
+  { id: 'a2', label: 'A2', test: (i) => i.cefr === 'A2' },
   { id: 'b1', label: 'B1', test: (i) => i.cefr === 'B1' },
   { id: 'b2', label: 'B2', test: (i) => i.cefr === 'B2' },
   { id: 'verb', label: 'Verben', test: (i) => i.pos === 'verb' || i.pos === 'phrasal_verb' },

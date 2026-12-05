@@ -33,8 +33,8 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-LEVELS = ("B1", "B2")
-VERSION = 2
+LEVELS = ("A1", "A2", "B1", "B2")
+VERSION = 3
 
 POS_MAP = {
     "noun": "noun",

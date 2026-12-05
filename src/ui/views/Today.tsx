@@ -2,12 +2,13 @@ import { useState } from 'react';
 import { formatDate } from '../../domain/dates';
 import { planProgress } from '../../domain/plan';
 import { dailySummary } from '../../domain/stats';
+import { LEVEL_OPTIONS, PACE_OPTIONS, type LevelFocus } from '../../domain/types';
 import * as repo from '../../services/repo';
 import { ProgressBar } from '../components';
 import { navigate, useApp } from '../store';
 
 export function Today({ onAdd }: { onAdd: () => void }) {
-  const { plan, byId, items, logs, refresh, setPlan, toast, today } = useApp();
+  const { plan, byId, items, logs, settings, refresh, setPlan, toast, today } = useApp();
   const [busy, setBusy] = useState(false);
   if (!plan) return null;
 
@@ -22,6 +23,20 @@ export function Today({ onAdd }: { onAdd: () => void }) {
   const newLeft = items.filter((i) => i.source === 'seed' && i.status === 'new').length;
   const started = progress.done > 0 || plan.queue.length < plan.newIds.length * 2 + plan.customIds.length * 2 + plan.reviewIds.length;
   const queuedOwn = items.filter((i) => i.source === 'custom' && i.status === 'new' && i.queuedFrom && i.queuedFrom > today).length;
+
+  async function changeFocus(patch: { levelFocus?: LevelFocus; newPerDay?: number }) {
+    setBusy(true);
+    try {
+      setPlan(await repo.changeLearningFocus(patch));
+      await refresh();
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const levelHint = LEVEL_OPTIONS.find((o) => o.value === settings.levelFocus)?.hint ?? 'B1 und B2';
+  const levelLeft = (focus: LevelFocus) =>
+    items.filter((i) => i.source === 'seed' && i.status === 'new' && (focus === 'path' ? true : focus === 'B1B2' ? i.cefr === 'B1' || i.cefr === 'B2' : i.cefr === focus)).length;
 
   async function more(n: number) {
     setBusy(true);
@@ -40,6 +55,46 @@ export function Today({ onAdd }: { onAdd: () => void }) {
         <p className="eyebrow">{formatDate(today)}</p>
         <h1>Today's English</h1>
       </header>
+
+      <section className="card level-card" aria-label="Lernstufe und Tempo">
+        <div className="level-head">
+          <span className="label">Niveau</span>
+          <span className="muted small">{levelHint}</span>
+        </div>
+        <div className="segmented" role="radiogroup" aria-label="Niveau">
+          {LEVEL_OPTIONS.map((o) => (
+            <button
+              key={o.value}
+              role="radio"
+              aria-checked={settings.levelFocus === o.value}
+              className={`seg ${settings.levelFocus === o.value ? 'active' : ''}`}
+              disabled={busy}
+              onClick={() => settings.levelFocus !== o.value && changeFocus({ levelFocus: o.value })}
+              title={`${o.hint} – noch ${levelLeft(o.value)} neue Wörter`}
+            >
+              {o.label}
+            </button>
+          ))}
+        </div>
+        <div className="level-head pace-head">
+          <span className="label">Tempo</span>
+          <span className="muted small">neue Wörter pro Tag</span>
+        </div>
+        <div className="segmented" role="radiogroup" aria-label="Neue Wörter pro Tag">
+          {PACE_OPTIONS.map((n) => (
+            <button
+              key={n}
+              role="radio"
+              aria-checked={settings.newPerDay === n}
+              className={`seg ${settings.newPerDay === n ? 'active' : ''}`}
+              disabled={busy}
+              onClick={() => settings.newPerDay !== n && changeFocus({ newPerDay: n })}
+            >
+              {n}
+            </button>
+          ))}
+        </div>
+      </section>
 
       <section className="card plan-card">
         <ul className="plan-list">

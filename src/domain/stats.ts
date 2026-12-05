@@ -4,7 +4,7 @@
 //   Sicher   = user explicitly marked it as mastered (status === 'mastered')
 
 import { addDays, dateKey, diffDays, weekStart } from './dates';
-import { isPhrase, isVerb, type Item, type ReviewLog } from './types';
+import { isPhrase, isVerb, type CefrLevel, type Item, type ReviewLog } from './types';
 
 export interface Stats {
   total: number;
@@ -27,7 +27,7 @@ export interface Stats {
   weekly: { week: string; learned: number; mastered: number }[];
   daily: { date: string; minutes: number; reviews: number }[];
   growth: { week: string; learned: number; mastered: number }[];
-  levels: { level: 'B1' | 'B2'; total: number; learned: number; mastered: number }[];
+  levels: { level: CefrLevel; total: number; learned: number; mastered: number }[];
 }
 
 const isLearned = (i: Item) => i.firstLearnedAt != null || i.status === 'learning';
@@ -104,7 +104,7 @@ export function computeStats(items: Item[], logs: ReviewLog[], today: string, we
     weekly,
     daily,
     growth,
-    levels: (['B1', 'B2'] as const).map((level) => {
+    levels: (['A1', 'A2', 'B1', 'B2'] as const).map((level) => {
       const of = items.filter((i) => i.cefr === level);
       return { level, total: of.length, learned: of.filter(isLearned).length, mastered: of.filter((i) => i.status === 'mastered').length };
     }),

@@ -37,6 +37,8 @@ export async function getSettings(): Promise<Settings> {
 export async function saveSettings(patch: Partial<Settings>): Promise<Settings> {
   const next = { ...(await getSettings()), ...patch };
   await db().meta.put({ key: 'settings', value: next });
+  // lets device sync decide which settings are newer
+  await db().meta.put({ key: 'settingsUpdatedAt', value: Date.now() });
   return next;
 }
 
@@ -255,6 +257,30 @@ export async function addMoreNewToToday(count: number): Promise<DailyPlan> {
     const settings = await getSettings();
     const fresh = selectNewSeedItems(items, count, exclude, settings.levelFocus).map((i) => i.id);
     const next = extendPlan(plan, { newIds: fresh });
+    await db().plans.put(next);
+    return next;
+  });
+}
+
+/**
+ * Changes level or pace and applies it to today right away: new words of today's plan that were
+ * not started yet are swapped for words matching the new setting. Started words, reviews and own
+ * entries stay untouched.
+ */
+export async function changeLearningFocus(patch: Partial<Pick<Settings, 'levelFocus' | 'newPerDay'>>): Promise<DailyPlan> {
+  const settings = await saveSettings(patch);
+  return db().transaction('rw', db().plans, db().items, db().meta, async () => {
+    const plan = await getOrCreatePlan();
+    const items = await db().items.toArray();
+    const byId = new Map(items.map((i) => [i.id, i]));
+    const notStarted = new Set(
+      plan.newIds.filter((id) => byId.get(id)?.status === 'new' && plan.queue.some((q) => q.itemId === id && q.kind === 'intro')),
+    );
+    const kept = plan.newIds.filter((id) => !notStarted.has(id));
+    const base: DailyPlan = { ...plan, newIds: kept, queue: plan.queue.filter((q) => !notStarted.has(q.itemId)) };
+    const need = Math.max(0, settings.newPerDay - kept.length);
+    const fresh = selectNewSeedItems(items, need, new Set([...kept, ...plan.customIds]), settings.levelFocus).map((i) => i.id);
+    const next = extendPlan(base, { newIds: fresh });
     await db().plans.put(next);
     return next;
   });

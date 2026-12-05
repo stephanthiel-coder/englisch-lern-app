@@ -18,8 +18,18 @@ export type Source = 'seed' | 'custom';
 
 export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2';
 
-/** Which new words the daily plan takes: the curated path (then B1, B2), or only one level. */
-export type LevelFocus = 'path' | 'B1' | 'B2' | 'B1B2';
+/** Which new words the daily plan takes: the curated everyday path (then A1–B2), or one CEFR level. */
+export type LevelFocus = 'path' | CefrLevel | 'B1B2';
+
+export const LEVEL_OPTIONS: { value: LevelFocus; label: string; hint: string }[] = [
+  { value: 'path', label: 'Alltag', hint: 'Alltagsenglisch: häufige Wörter, Verben und Redewendungen' },
+  { value: 'A1', label: 'A1', hint: 'Einstieg: Grundwortschatz' },
+  { value: 'A2', label: 'A2', hint: 'Grundlagen: einfache Alltagssituationen' },
+  { value: 'B1', label: 'B1', hint: 'Mittelstufe: selbstständig im Alltag und auf Reisen' },
+  { value: 'B2', label: 'B2', hint: 'Fortgeschritten: Beruf, Diskussionen, Nachrichten' },
+];
+
+export const PACE_OPTIONS = [10, 15, 25, 40];
 
 export interface ItemContent {
   english: string;

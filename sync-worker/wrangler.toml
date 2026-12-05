@@ -1,0 +1,8 @@
+name = "my-english-sync"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# filled in by: npx wrangler kv namespace create STORE
+# [[kv_namespaces]]
+# binding = "STORE"
+# id = "..."
