@@ -48,7 +48,7 @@ tests/         Unit- und Integrationstests
 
 ## Wo liegen die Daten?
 
-Ausschließlich lokal im Browser (IndexedDB der Adresse `localhost:4173`). Keine Cloud, kein Konto, keine Synchronisierung zwischen Geräten. Werden die Browserdaten gelöscht, ist der Lernstand ohne Export verloren. Die App bittet den Browser um „dauerhaften Speicher“; ob er das gewährt, steht in den Einstellungen.
+Lokal im Browser (IndexedDB der Adresse `localhost:4173`). Kein Konto; optional ein verschlüsselter Abgleich zwischen Geräten (siehe unten). Werden die Browserdaten gelöscht, ist der Lernstand ohne Export verloren. Die App bittet den Browser um „dauerhaften Speicher“; ob er das gewährt, steht in den Einstellungen.
 
 **Sichern:** Einstellungen → „Lernstand exportieren“ (JSON mit allem: Vokabeln, Status, Wiederholungsdaten, Notizen, Historie). Der API-Schlüssel wird nie exportiert.
 **Wiederherstellen:** Einstellungen → „Lernstand wiederherstellen …“ → Vorschau → *Zusammenführen* (nichts wird gelöscht, neuerer Lernstand gewinnt, Duplikate werden übersprungen) oder *Vollständig ersetzen* (nur nach Eingabe von „ERSETZEN“).
@@ -72,7 +72,7 @@ Vollständig umgesetzt: Tagesplan, Lerneinheit mit drei Abfragetypen und optiona
 
 **Datenquellen-Lizenzen:** siehe Abschnitt B1/B2-Wörterbuch.
 
-**Noch nicht umgesetzt:** Aussprache/Audio, Spracherkennung, Themenlisten (Travel, Work …), Schwierigkeitsstufen, Grammatik, Mini-Dialoge, Synchronisierung zwischen Geräten, automatische Cloud-Sicherung.
+**Noch nicht umgesetzt:** Aussprache/Audio, Spracherkennung, Themenlisten (Travel, Work …), Schwierigkeitsstufen, Grammatik, Mini-Dialoge.
 
 ## B1/B2-Wörterbuch (ohne KI erzeugt)
 
@@ -103,6 +103,12 @@ Das Nachschlagewerk erzeugt `tools/build_lexicon.py` aus denselben freien Quelle
 ## Wiederholung bis „sicher“
 
 Gewusste Wörter bleiben „In Wiederholung“ und kommen immer wieder: mit wachsendem Abstand (1, 2, 4, 7, 14 … Tage), aber höchstens nach der eingestellten Zeit (Einstellungen → „Gewusste Wörter spätestens wiederholen nach“, Standard 30 Tage). So geht es weiter, bis du sie als „Kann ich sicher“ markierst. Die Startseite zeigt die Tagesauswertung (neu gelernt, gewusst, schwer, sicher) und die Gesamtzahl „In Wiederholung“.
+
+## Geräte synchronisieren
+
+Einstellungen → „Geräte synchronisieren“: auf dem ersten Gerät „Sync einrichten“, auf weiteren den angezeigten Code eingeben. Abgeglichen wird beim Öffnen, alle 3 Minuten bei Änderungen und beim Verlassen. Der Lernstand wird im Browser verschlüsselt (AES-GCM, Schlüssel aus dem Code); der Server (`sync-worker/`, Cloudflare Worker + KV, kostenloser Plan) speichert nur den verschlüsselten Block. Bei Unterschieden gilt je Wort die letzte Änderung, beim Tagesplan der mit mehr Fortschritt. Geht der Code verloren und gibt es kein verbundenes Gerät mehr, sind die Online-Daten nicht wiederherstellbar.
+
+Live-Test gegen den Server: `SYNC_URL=<Adresse> npx vitest run --config vitest.live.config.ts`.
 
 ## Wortschatz erweitern
 
