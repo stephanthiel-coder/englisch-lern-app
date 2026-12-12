@@ -4,11 +4,13 @@
 set -e
 npm test
 npm run build
-cd dist
-touch .nojekyll
-git init -q -b gh-pages
-git add -A
-git -c user.name="$(git -C .. config user.name)" -c user.email="$(git -C .. config user.email)" commit -q -m "Deploy $(date '+%Y-%m-%d %H:%M')"
-git push -f "$(git -C .. remote get-url origin)" gh-pages
-rm -rf .git
+touch dist/.nojekyll
+rm -rf dist/.git
+git init -q -b gh-pages dist
+git -C dist add -A
+git -C dist -c user.name="$(git config user.name)" -c user.email="$(git config user.email)" commit -q -m "Deploy $(date '+%Y-%m-%d %H:%M')"
+# push from the main repository, so its own GitHub account settings apply
+git fetch -q ./dist gh-pages
+git push -f origin FETCH_HEAD:refs/heads/gh-pages
+rm -rf dist/.git
 echo "Deployed to gh-pages"
